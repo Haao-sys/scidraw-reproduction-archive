@@ -1,0 +1,140 @@
+{
+  "note": "数值为模拟示例，图中 p、q 标注只展示排版。",
+  "items": [
+    {
+      "id": "D",
+      "title": "治疗前后免疫细胞比例",
+      "kind": "箱线图",
+      "edit": "d_box_data() 中四类细胞的样本比例",
+      "inputs": [],
+      "terms": "boxplot 箱形图",
+      "refs": [
+        {
+          "file": "figure_layout.py",
+          "name": "draw_d",
+          "start": 143,
+          "end": 168
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1206,
+        708
+      ],
+      "sha256": {
+        "export_D.py": "9874fb754fe70e1fc9a7dfc25283577a4565471978e350420f869538a6c705e3",
+        "D.png": "7ffeaa4f937396c958353373b90d6f40dfbadeb4bd7677cd418aa4590b27a9fe",
+        "D.thumb.png": "c16e54346b6dcd4008dbe44ae117193852b9f63a8d409528a0f9137443fe37e8",
+        "D.pdf": "315a176928dcffb8480dc54d7a273f575d2188fbbe7454108b2d8da4cadcd244"
+      }
+    },
+    {
+      "id": "E",
+      "title": "配对样本组成与临床注释",
+      "kind": "堆叠柱图",
+      "edit": "e_composition_data() 中的组成与分层轨道",
+      "inputs": [],
+      "terms": "stacked bar 细胞比例 组成 柱状图",
+      "refs": [
+        {
+          "file": "figure_layout.py",
+          "name": "draw_e",
+          "start": 234,
+          "end": 313
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        2502,
+        662
+      ],
+      "sha256": {
+        "export_E.py": "3263020ca8583d7a817497b3b7115edbccaac91ac3a960b77921e30e75eb8b43",
+        "E.png": "cbd780dff0a5fda62f6511defa9e1b85207fef38d1fa25c02ef85daccfafaf5d",
+        "E.thumb.png": "9f2b101438ef7b3ef039c3c32ec6d902e1dc94b8b802a44ed30db5af223fdafc",
+        "E.pdf": "125ca32b7b20dc406d81c8cccaea2f75287ef1a76049459b4fe924c172f52dcc"
+      }
+    },
+    {
+      "id": "F",
+      "title": "免疫细胞分群",
+      "kind": "嵌入图",
+      "edit": "f_embedding_data() 的二维坐标和细胞名称",
+      "inputs": [],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "figure_layout.py",
+          "name": "draw_f",
+          "start": 316,
+          "end": 338
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        971,
+        1268
+      ],
+      "sha256": {
+        "export_F.py": "b1344cc6598c01eceb9c102394af1a5b420636aea2ef7b2da836b2f0aa6de09e",
+        "F.png": "566b63c9fd2588dc1f1cfd5f4e92ab0df9f2630bf44b1aafb9ac2df6ff60cbfd",
+        "F.thumb.png": "f24e48b6796a2eaeb1c758e4d79939cc1782d661f062db7fb5db691265e157b0",
+        "F.pdf": "3e778289299e81d8fce8e5d4f80aae0f3a2c9e5f6e0d1ab9e3b42b2bd9b56235"
+      }
+    },
+    {
+      "id": "G",
+      "title": "治疗组与免疫亚群",
+      "kind": "箱线图",
+      "edit": "g_box_data() 中八个亚群的分组数值",
+      "inputs": [],
+      "terms": "boxplot 箱形图",
+      "refs": [
+        {
+          "file": "figure_layout.py",
+          "name": "draw_g",
+          "start": 341,
+          "end": 364
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        2015,
+        645
+      ],
+      "sha256": {
+        "export_G.py": "c5c6b0f9dc82f9cf5b89041d1847e104511591cb7f25a00c419a9bf969469b9e",
+        "G.png": "ad4fbcf823ccf2a3333d8212b3c718f053927c94114695fbcb228a8fbc44f167",
+        "G.thumb.png": "c2d667b0cf4b2c49b3479302e01c3e35bbae6d5e254c2b63b19a5ad37658a007",
+        "G.pdf": "17db767519a8b347a0e713d288e5ffb89379d0e68fffbfedfa016c93fcd80260"
+      }
+    },
+    {
+      "id": "H",
+      "title": "预测指数与治疗指数",
+      "kind": "排序点图",
+      "edit": "h_index_data() 中治疗、细胞类型和指数",
+      "inputs": [],
+      "terms": "",
+      "refs": [
+        {
+          "file": "figure_layout.py",
+          "name": "draw_h",
+          "start": 171,
+          "end": 219
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1315,
+        695
+      ],
+      "sha256": {
+        "export_H.py": "7a3a9c966c57cafac1ea7bb1407028510dc3011f205f70210fc05b94161bb08e",
+        "H.png": "802c26530578048a3e16837da364317f52fa03a3333b03841232e9d91b871f06",
+        "H.thumb.png": "57d99332105b584ef7bbafbc7b0647f61990d6a9b9ce328da83b04e676d4126f",
+        "H.pdf": "ae732fa7ace5671037b0fb5afb061cea6bd5f9e9df788f46b94c11f91f8cdf9c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "note": "示例来自既有工作簿，图标与显微图取自参考图。替换图片时请核对比例尺。",
+  "items": [
+    {
+      "id": "A",
+      "title": "类脑器官与单细胞测序",
+      "kind": "流程图",
+      "edit": "A_clusters、Captions、Images",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "workflow schematic 示意图",
+      "refs": [
+        {
+          "file": "panels_expression.py",
+          "name": "schematic_a",
+          "start": 17,
+          "end": 36
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        714,
+        1048
+      ],
+      "sha256": {
+        "export_A.py": "434c15c3ddf02241df336525c0b15878c4dbebee19b7d53fe7a34a091a240254",
+        "A.png": "23769d96db505663e7db4c565470311943f8deae456305e39eac4f20761a65a3",
+        "A.thumb.png": "69caea5a3adc7c1e4e9eb686af70564fd20d779168d586e11119ede38521a922",
+        "A.pdf": "66d1f05aadfc3217485fe5ab724a89961227d543984a842ef7a207e34fc1b53f"
+      }
+    },
+    {
+      "id": "B",
+      "title": "类脑器官细胞分群",
+      "kind": "嵌入图",
+      "edit": "B_UMAP 与 Cell_types",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "panels_expression.py",
+          "name": "embedding",
+          "start": 39,
+          "end": 75
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1134,
+        1045
+      ],
+      "sha256": {
+        "export_B.py": "75ce0afb760beacd2cc4da2474d0018e7439b8b54c1fcdfd77e1ad02f199bbc8",
+        "B.png": "b9c29083d11bbffedc267b7b7c7858c554bc8ed46e817f66bbb861f299961aba",
+        "B.thumb.png": "6c60f046840cc05e03e7e252a69f92a733b49ed98c0df5beadeb33d529e2dfe3",
+        "B.pdf": "ff11aea05178cd5e5ae5d4149313367793feb2e2297f496e9bdb06ad1489e2a2"
+      }
+    },
+    {
+      "id": "C",
+      "title": "敲低组差异基因分布",
+      "kind": "差异散点图",
+      "edit": "C_DEG 中的 cell_type、gene、log2FC、label",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "",
+      "refs": [
+        {
+          "file": "panels_expression.py",
+          "name": "deg_strip",
+          "start": 89,
+          "end": 137
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1297,
+        1062
+      ],
+      "sha256": {
+        "export_C.py": "c62c776fe06095c0986b550e29d9e365bb6a930551660ca2e83b74868cec848b",
+        "C.png": "938fa7e48ce0dc8aeef46f735261466c1c9f3d6c69c2efa8ee09dc9618e9cb73",
+        "C.thumb.png": "63c412f220cdbff483b23046340aebeac72facb09fee569d7745876b3e7f2a3f",
+        "C.pdf": "ed92e03b7215d454e7f46b88f21775f879f767fdd7de3476cd17df15b4b250ae"
+      }
+    },
+    {
+      "id": "D",
+      "title": "细胞类型与标记基因",
+      "kind": "气泡图",
+      "edit": "D_markers 中的 log2FC 和 neglog10_FDR",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "dotplot bubble 点图",
+      "refs": [
+        {
+          "file": "panels_expression.py",
+          "name": "matrix",
+          "start": 140,
+          "end": 176
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        3012,
+        730
+      ],
+      "sha256": {
+        "export_D.py": "0ecb62879efa99fe62907a28b7fb1945b0d9e1f9cfb732940f3a06b326a3befb",
+        "D.png": "1a62e85177f55a0d3b68c65d05345db094e2dc72a064067bc68eade2667fb7ea",
+        "D.thumb.png": "2ece595964844eb6608ef82c0170699fe662053cbe0ace4f889df30d592948f2",
+        "D.pdf": "90b843ce6563cde244722ae8b89c773c5e1989ea303478b824b715e211cf2ad5"
+      }
+    },
+    {
+      "id": "E",
+      "title": "SFARI 基因与差异基因交集",
+      "kind": "韦恩图",
+      "edit": "E_counts 中七个互斥区域的计数",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "venn 交集",
+      "refs": [
+        {
+          "file": "panels_expression.py",
+          "name": "overlap",
+          "start": 179,
+          "end": 193
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        702,
+        793
+      ],
+      "sha256": {
+        "export_E.py": "1dd2e9fe54b01e434132f1049023aee660a80040bf2caefda0cba33a20472c97",
+        "E.png": "70e5faef55573cec6b6bca2925ced1b3d6a9790af96fc704323b01b0ac41b22b",
+        "E.thumb.png": "b1fd23a8c18b3784887515f85701c83953d784ab5e1c57c65587c3d8bcfd372e",
+        "E.pdf": "57fc00ad74ad900677033426e04d835ce57222fad88060fbb3fbd5ac4acbbfd3"
+      }
+    },
+    {
+      "id": "F",
+      "title": "差异基因与评分基因交叠",
+      "kind": "气泡图",
+      "edit": "F_overlap 中的 log2FC 和 neglog10_FDR",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "dotplot bubble 点图",
+      "refs": [
+        {
+          "file": "panels_expression.py",
+          "name": "matrix",
+          "start": 140,
+          "end": 176
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        2410,
+        817
+      ],
+      "sha256": {
+        "export_F.py": "3ee5cb11205ed0d1834b9e489dc45dca17edae082becf16e1c1898e52fb81e15",
+        "F.png": "80d822cdf296269faf07d23165833fb74ae3212112a55a5f09d75904057e210c",
+        "F.thumb.png": "9efa87265cbfabe727ab72b7275b5561d44ccb14db1094c19cdfb86c1fa80173",
+        "F.pdf": "fa4ca1fa88314e8c451875865baa9a65b68dd471b27289ef589728d9983249d2"
+      }
+    },
+    {
+      "id": "G",
+      "title": "下调基因的 GO 富集",
+      "kind": "气泡图",
+      "edit": "G_GO 中的 term、gene_ratio、gene_count、p_value",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "dotplot bubble 点图",
+      "refs": [
+        {
+          "file": "panels_expression.py",
+          "name": "enrichment",
+          "start": 196,
+          "end": 221
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1054,
+        754
+      ],
+      "sha256": {
+        "export_G.py": "225d64b336045888b7d9e6efef06c5b2cfcfc61736e8fc988053f7a0d5e1b42d",
+        "G.png": "4e1c7d0301129c6b5b14eebdaff82cc03a92acd11a31c4bb8bc22f558b06681d",
+        "G.thumb.png": "5f5e3efcb5cdad48936eacec2224cbf190dfebb9acd5c6adb07f68cf084c6331",
+        "G.pdf": "0788630f25ae82de53a44d2de72b40c03faf73733df132be70938d4b349ce18c"
+      }
+    },
+    {
+      "id": "H",
+      "title": "对照与 ASD 类脑器官",
+      "kind": "流程图",
+      "edit": "Captions 与 Images 中的 H 组图位",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "workflow schematic 示意图",
+      "refs": [
+        {
+          "file": "panels_validation.py",
+          "name": "workflow",
+          "start": 10,
+          "end": 21
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        650,
+        750
+      ],
+      "sha256": {
+        "export_H.py": "c4ef2fd542fa716d29f3b89eda6fc61fcddda0175bdb3ad3d9d8393ccdfbb5f0",
+        "H.png": "f61e0b15cf87f80d5e91e81546bbd425bf4dce89efddbbaa30601bb3d7e6214d",
+        "H.thumb.png": "4ed20f8ede7c93bf190a33a25afe6aa588cc6710bacd4a1ed1dcd4bdef9053c4",
+        "H.pdf": "8640c08102dc75602539026cebac664fe590da634cc91c0661d522bca75d3db2"
+      }
+    },
+    {
+      "id": "I",
+      "title": "GFP 纤维分割与长度",
+      "kind": "显微图与定量",
+      "edit": "Images、Measurements、Samples、Charts 的 I 组",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "荧光 microscopy",
+      "refs": [
+        {
+          "file": "panels_validation.py",
+          "name": "micrographs",
+          "start": 30,
+          "end": 68
+        },
+        {
+          "file": "panels_validation.py",
+          "name": "quantification",
+          "start": 88,
+          "end": 148
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1496,
+        825
+      ],
+      "sha256": {
+        "export_I.py": "734a97bfaa33cbdb18a8b05f2946603ca6fe73f9b15027b9caaf5fcbe544e3ba",
+        "I.png": "9af80485df13e2191af241ffbc1d8a9873d3db36084e87b85d369f86efb00fea",
+        "I.thumb.png": "1037b37c46513ef7edb9b5c8eebf5efa778238a61c03c67b4141bb8c702ffcaa",
+        "I.pdf": "c4dd11c49b71c9315770c6d1d504665668377c3a2e43bf944f8cb044c9d78eda"
+      }
+    },
+    {
+      "id": "J",
+      "title": "NESTIN 与纤维长度",
+      "kind": "显微图与定量",
+      "edit": "Images、Measurements、Samples、Charts 的 J 组",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "荧光 microscopy",
+      "refs": [
+        {
+          "file": "panels_validation.py",
+          "name": "micrographs",
+          "start": 30,
+          "end": 68
+        },
+        {
+          "file": "panels_validation.py",
+          "name": "quantification",
+          "start": 88,
+          "end": 148
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1049,
+        851
+      ],
+      "sha256": {
+        "export_J.py": "eb42fa9162f87550ab6d6a137710cb6d5305830b17c639d040eba98e25ca8753",
+        "J.png": "1149acd9ea80a18a2b00f3b50507fd7da703242fd1edfc1fc49634c7a5bab168",
+        "J.thumb.png": "efe82691d12c5fd10b6a2099ded78860e2c7ede5d55bb9820c02d5fb571172e5",
+        "J.pdf": "65a0be7173bf1bb1a8387529e3133606c8be7d9800e492fccf8ac21ab989a426"
+      }
+    },
+    {
+      "id": "K",
+      "title": "SOX2 与 Ki67 共标",
+      "kind": "显微图与定量",
+      "edit": "Images、Measurements、Samples、Charts 的 K 组",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "荧光 microscopy",
+      "refs": [
+        {
+          "file": "panels_validation.py",
+          "name": "micrographs",
+          "start": 30,
+          "end": 68
+        },
+        {
+          "file": "panels_validation.py",
+          "name": "quantification",
+          "start": 88,
+          "end": 148
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1182,
+        851
+      ],
+      "sha256": {
+        "export_K.py": "12cfdb05e561c4d3102a7022bd673eac09fe8d509fd45578fd16fc51faf22e04",
+        "K.png": "9bb7ccc4a09e124c2260119fefd26df00e0721c7c39e46a41d3fb67aa374910c",
+        "K.thumb.png": "559381eb5bd05ea95af2fa779f71d9aca3bd8f8ed7aed0f43b7cdb24a52f28b0",
+        "K.pdf": "a54a998f23da242e13135bbef69c5c02ccb8392671834082e9db5632a65f809c"
+      }
+    },
+    {
+      "id": "L",
+      "title": "SOX2 与 TBR1 共标",
+      "kind": "显微图与定量",
+      "edit": "Images、Measurements、Samples、Charts 的 L 组",
+      "inputs": [
+        "Figure_data.xlsx",
+        "images/"
+      ],
+      "terms": "荧光 microscopy",
+      "refs": [
+        {
+          "file": "panels_validation.py",
+          "name": "micrographs",
+          "start": 30,
+          "end": 68
+        },
+        {
+          "file": "panels_validation.py",
+          "name": "quantification",
+          "start": 88,
+          "end": 148
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1146,
+        851
+      ],
+      "sha256": {
+        "export_L.py": "9c25006df0b401f91d085e4d4c480f8c7800181091f6807dcc7e8395f7c41bdb",
+        "L.png": "b9f2d79af37e6f04ccfb3ad4aaf3ceac74b1f05bc64452e9e9f4320b87b0cd39",
+        "L.thumb.png": "c44b69969f5e03daed7221cbcedf19eb1b9a2feffe4deec3f51cf027ac306581",
+        "L.pdf": "8365a3b80f9ac1a06a5054c5450e4b94129b30f9f6d516fdaea67763dc378ab0"
+      }
+    }
+  ]
+}

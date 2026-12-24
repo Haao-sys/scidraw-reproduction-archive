@@ -2,9 +2,9 @@
 from html import escape as esc
 import json
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
-from build_cns import build as build_cns
+from build_cns import build as build_cns, favorite
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
@@ -32,7 +32,7 @@ def languages(tutorial):
 
 
 def html(title, description, prefix, content, script=None, *, section="scidraw"):
-    js = f'<script src="{prefix}{script}" defer></script>' if script else ""
+    js = f'<script src="{prefix}{script}?v=panels2" defer></script>' if script else ""
     if section=="cns":
         credit="CNS 模板来自 Haao-sys 的既有复现库。"
         sources=f'<a href="{prefix}index.html">SciDraw 原图与源码</a><a href="{REPO}">本站仓库</a>'
@@ -46,15 +46,16 @@ def html(title, description, prefix, content, script=None, *, section="scidraw")
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{esc(description)}">
 <title>{esc(title)}</title>
-<link rel="stylesheet" href="{prefix}site.css">
+<link rel="stylesheet" href="{prefix}site.css?v=panels2">
 <script src="{prefix}reference-images.js" defer></script>
+<script src="{prefix}saved.js" defer></script>
 {js}
 </head>
 <body>
 <a class="skip" href="#main">跳至内容</a>
 <header class="top"><div class="frame top-inner">
 <a class="wordmark" href="{prefix}index.html">科研绘图<span>档案</span></a>
-<nav aria-label="主导航"><a href="{prefix}index.html#catalog">SciDraw</a><a href="{prefix}cns/index.html">CNS 模板</a><a href="{FORK}">源码仓库</a></nav>
+<nav aria-label="主导航"><a href="{prefix}index.html#catalog">SciDraw</a><a href="{prefix}cns/index.html">CNS 分图</a><a href="{REPO}">本站仓库</a></nav>
 </div></header>
 <main id="main" class="frame">{content}</main>
 <footer class="frame footer">
@@ -91,13 +92,13 @@ def card(d):
     status_label = SOURCE_LABELS[status]
     search = " ".join([key, str(int(key)), caption, category, d["template"], badges, status_label]).lower()
     return f"""<li class="entry" data-key="{key}" data-query="{esc(search)}" data-category="{esc(category)}" data-language="{' '.join(langs)}" data-source="{status}">
-<a href="cases/{key}/" class="tile">
+<a href="cases/{key}/index.html" class="tile">
 <div class="tile-plot">{original_picture(d)}</div>
 <div class="tile-meta"><span class="number">{key}</span><span>{esc(category)}</span><span class="tile-status">{esc(badges or status_label)}</span></div>
 <h3>{esc(caption)}</h3></a>
 <nav class="tile-links" aria-label="{key} 的来源">
 <a class="tile-reference" href="{esc(d['image_url'])}" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/{key}/#tutorial">{esc(status_label)}</a>
+<a href="cases/{key}/index.html#tutorial">{esc(status_label)}</a>{favorite("scidraw-"+key)}
 </nav>
 </li>"""
 
@@ -111,8 +112,8 @@ def index(cases):
     content = f"""<section class="intro" aria-labelledby="title">
 <div><h1 id="title">SciDraw<br>原图与源码</h1>
 <p>查找 {count} 张 SciDraw 原图。{archived} 个案例关联作者教程代码，可在站内查看、复制和下载。</p>
-<nav aria-label="快速入口"><a class="button" href="#catalog">浏览原图 <span aria-hidden="true">↓</span></a><a class="text-link" href="cns/index.html">CNS 模板 <span aria-hidden="true">→</span></a><a class="text-link" href="{ARCHIVE_DOWNLOAD}">下载 SciDraw 归档 <span aria-hidden="true">↗</span></a></nav>
-</div><a href="cases/007/" class="featured">
+<nav aria-label="快速入口"><a class="button" href="#catalog">浏览原图 <span aria-hidden="true">↓</span></a><a class="text-link" href="cns/index.html">CNS 分图模板 <span aria-hidden="true">→</span></a><a class="text-link" href="{ARCHIVE_DOWNLOAD}">下载 SciDraw 归档 <span aria-hidden="true">↗</span></a></nav>
+</div><a href="cases/007/index.html" class="featured">
 <div class="featured-picture">{original_picture(hero,eager=True)}</div>
 <span><b class="number">007</b> 基础云雨图 · SciDraw 原图 <span aria-hidden="true">↗</span></span>
 </a></section>
@@ -124,7 +125,10 @@ def index(cases):
 <label>语言<select id="language"><option value="">全部语言</option><option value="r">R</option><option value="python">Python</option></select></label>
 <label>源码<select id="source"><option value="">全部来源</option><option value="archive">有归档代码</option><option value="direct">对应本图代码</option><option value="shared">同篇教程代码</option><option value="no-archive">暂无归档代码</option></select></label>
 </form>
-<p id="empty" hidden>没有匹配的案例。<button class="reset" type="button" id="reset">清除筛选</button></p>
+<div class="catalog-bar"><button type="button" id="saved-only" aria-pressed="false">只看收藏</button>
+<button class="reset" type="button" id="reset">清除筛选</button>
+<a id="other-library" href="cns/index.html#catalog">在 CNS 分图中查找 ↗</a></div>
+<p id="empty" hidden>没有匹配的案例。试试减少关键词或清除筛选。</p>
 <ul class="entries" id="entries">{cards}</ul>
 </section>"""
     return html("SciDraw 原图与源码", "172 张 SciDraw 原图和作者 R、Python 教程代码索引。", "", content, "catalog.js")
@@ -207,7 +211,7 @@ def detail(d):
 <h2>原图与教程</h2>
 <p>来源为 MsTt 笔记与 SciDraw。</p>
 {article}
-<nav>{tutorial_link}{archive_link}</nav>
+<nav>{tutorial_link}{archive_link}{favorite("scidraw-"+key)}</nav>
 {action}
 </aside></div>
 {source_panel(d)}"""

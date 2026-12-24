@@ -10,8 +10,25 @@
 
 ## CNS 复现模板
 
-收录 11 套已保存的模板，包含 53 个脚本及样式、依赖和说明文件。每套模板提供代码 ZIP。项目需要的参考图、数据表和其他源数据按各自说明在本地提供。
+收录 11 套模板的 53 个原脚本。沿用原图字母，按绘图逻辑拆出 [88 个分图](https://haao-sys.github.io/scidraw-reproduction-archive/cns/)，涵盖 22 种图型。可搜索图名、函数、输入和英文关键词，按图型、项目与运行条件筛选。收藏保存在当前浏览器中。
+
+每个分图页面提供 PNG、PDF、实际导出的 Python 分图脚本、原函数及整套源码。若多图共用同一个函数，分图脚本只调用对应分支。四区聚类热图 B 按从左到右编号 B1 至 B4，各自保留色标。H3K36me3 的分图单独调整了标题、标签、图例或色标位置。完整源文件仍按原字节保存。
+
+下载整套分图 ZIP 并解压，使用 Python 3.12，在包内运行 `python -m pip install -r requirements-panels.txt`。例如脑细胞模板的 [B 图](https://haao-sys.github.io/scidraw-reproduction-archive/cns/brain_cell_figure_aesthetic/panel-B.html) 对应 `python export_B.py`。在副本中运行，部分原函数会更新演示表。
+
+45 个分图可使用包内示例。其余 43 个按页面清单补充输入。查看 [分图索引](docs/cns/panels.tsv)。公开包不含原始数据、参考图或工作簿。模板使用模拟值、图像估值或参考素材，个别显微图和条带保留参考图内容。图示及统计标记仅供版式参考。
 
 ## 维护
 
-运行 python build_site.py 生成 SciDraw 和 CNS 栏目的页面。SciDraw 条目来自 docs/catalog.json。CNS 文件及清单来自 docs/cns/，在 Windows 端可用 python import_cns_templates.py <模板目录> 重新导入。GitHub Pages 从 main 分支的 docs/ 发布。
+运行 `python build_site.py` 根据已归档的文件和清单生成页面，同时核对分图脚本与图片哈希。GitHub Pages 从 main 分支的 docs/ 发布。
+
+如需更新模板，先核对 `panel_specs.py` 的输入清单与 `split_panels.py` 的源函数和行范围。使用受信任的本地模板，按顺序执行以下命令。渲染过程在临时目录中分图运行，原始文件单独保管。
+
+```powershell
+python import_cns_templates.py "<原模板目录>"
+python render_panels.py "<原模板目录>"
+python build_site.py
+python make_local.py "<原模板目录>" "<站点仓库以外的新目录>" --verify
+```
+
+最后一步按分图生成本地工作副本、配置相对导入路径、复制所需示例输入，重新运行每个脚本并核对 PNG。此目录仅用于本地复用。

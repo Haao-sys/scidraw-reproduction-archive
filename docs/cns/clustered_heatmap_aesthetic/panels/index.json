@@ -1,0 +1,177 @@
+{
+  "note": "原图 B 的四个矩阵按从左到右编号，分图共用原色标。色格为图像估值。",
+  "items": [
+    {
+      "id": "B1",
+      "title": "下调基因 · Inter vs Low",
+      "kind": "热图",
+      "edit": "down_inter_low 矩阵、行树与 log₂FC 色标",
+      "inputs": [
+        "source_data/image_estimates.csv",
+        "source_data/palette.json",
+        "source_data/dendrogram_traces.json"
+      ],
+      "terms": "heatmap 聚类",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_heatmap",
+          "start": 158,
+          "end": 187
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_reference_tree",
+          "start": 108,
+          "end": 126
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_computed_tree",
+          "start": 129,
+          "end": 155
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        839,
+        1109
+      ],
+      "sha256": {
+        "export_B1.py": "dfaa384ffaa79acfe7b7794402dea5baf183f1c385bdaefcd25bb6f73b842723",
+        "B1.png": "8c7c25d522d241add9bb95523e3f80ec75a6c0946f31e682fc8bd6fd55d68ff0",
+        "B1.thumb.png": "365c4696f32804ed438b5565f9ad6dc1c9c56f74ca03fd55f9cd7727d99e0263",
+        "B1.pdf": "290f43b562018677e4a0d2ee63ef3b4f0e9bb260502899c4b711863144542b85"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "下调基因 · High vs Inter",
+      "kind": "热图",
+      "edit": "down_high_inter 矩阵、行树与 log₂FC 色标",
+      "inputs": [
+        "source_data/image_estimates.csv",
+        "source_data/palette.json",
+        "source_data/dendrogram_traces.json"
+      ],
+      "terms": "heatmap 聚类",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_heatmap",
+          "start": 158,
+          "end": 187
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_reference_tree",
+          "start": 108,
+          "end": 126
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_computed_tree",
+          "start": 129,
+          "end": 155
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        839,
+        1109
+      ],
+      "sha256": {
+        "export_B2.py": "783b0d833ef24ff14d8a2b93c3014ac76513da7a46d14f5613d1d9ae46c3fd7b",
+        "B2.png": "2acd1e36b9150bc62132123fd41923e729ce721b1b5028a401c3a22cad8ef2a1",
+        "B2.thumb.png": "3c911ba050c9a0bb8ce0493c1fd8b34ecc48f07ee6f042742d0feaa0799b0cdf",
+        "B2.pdf": "f7edfc8ba52eb4f2cd8dff511736f42ec61a525381410826138c727b8faadb61"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "上调基因 · Inter vs Low",
+      "kind": "热图",
+      "edit": "up_inter_low 矩阵、行树与 log₂FC 色标",
+      "inputs": [
+        "source_data/image_estimates.csv",
+        "source_data/palette.json",
+        "source_data/dendrogram_traces.json"
+      ],
+      "terms": "heatmap 聚类",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_heatmap",
+          "start": 158,
+          "end": 187
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_reference_tree",
+          "start": 108,
+          "end": 126
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_computed_tree",
+          "start": 129,
+          "end": 155
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        839,
+        1109
+      ],
+      "sha256": {
+        "export_B3.py": "25fad64ba8e6d951ccd8eec1130e5d9bf81cfe5c4d3984e50fc362223ac0961b",
+        "B3.png": "a5c990e8901fa3f201f58a83200aed6b72cedc0beeedb6441d041e63d4eee0fb",
+        "B3.thumb.png": "a39521be72c7e8c935edac91e8571d83dead2d8bcd746970b6bf6af570d6d1a4",
+        "B3.pdf": "4f0d749036affb5716d27dc179cba80826a6864f19f26d67e45584a7082baf87"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "上调基因 · High vs Inter",
+      "kind": "热图",
+      "edit": "up_high_inter 矩阵、行树与 log₂FC 色标",
+      "inputs": [
+        "source_data/image_estimates.csv",
+        "source_data/palette.json",
+        "source_data/dendrogram_traces.json"
+      ],
+      "terms": "heatmap 聚类",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_heatmap",
+          "start": 158,
+          "end": 187
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_reference_tree",
+          "start": 108,
+          "end": 126
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_computed_tree",
+          "start": 129,
+          "end": 155
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        839,
+        1109
+      ],
+      "sha256": {
+        "export_B4.py": "b44ecb9ef8752ce034652c08fe0997e56b5f896a0642336580f3169061cd11d3",
+        "B4.png": "e9420cfd5db9bb61a54e3b6285f49b8d513f2d38c3ca1b710834421c75066832",
+        "B4.thumb.png": "85f3a340d61e29f1dd8d97c9f224b9d045cd040a3e5dcbc6614672f8ce8bf621",
+        "B4.pdf": "494940bb2ec3c015f9ca607450feb6bdda588c1d908f0a6a64699a612f1b324a"
+      }
+    }
+  ]
+}

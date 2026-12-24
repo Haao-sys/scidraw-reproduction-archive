@@ -3,82 +3,479 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="CNS 绘图模板，提供入口脚本、说明和代码压缩包。">
-<title>CNS 复现模板 · 绘图档案</title>
-<link rel="stylesheet" href="../site.css">
+<meta name="description" content="查找分图、绘图脚本、原函数与输入要求。">
+<title>CNS 分图模板 · 科研绘图档案</title>
+<link rel="stylesheet" href="../site.css?v=panels2">
 <script src="../reference-images.js" defer></script>
-
+<script src="../saved.js" defer></script>
+<script src="../catalog.js?v=panels2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳至内容</a>
 <header class="top"><div class="frame top-inner">
 <a class="wordmark" href="../index.html">科研绘图<span>档案</span></a>
-<nav aria-label="主导航"><a href="../index.html#catalog">SciDraw</a><a href="../cns/index.html">CNS 模板</a><a href="https://github.com/Haao-sys/scidraw-gallery">源码仓库</a></nav>
+<nav aria-label="主导航"><a href="../index.html#catalog">SciDraw</a><a href="../cns/index.html">CNS 分图</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">本站仓库</a></nav>
 </div></header>
-<main id="main" class="frame"><header class="case-head cns-head">
-<h1>CNS 复现模板</h1>
-<p>此前保存的 11 套模板，含 53 个代码文件和相关配置。</p>
-<a class="text-link" href="files/figure_aesthetic_style_notes.md" download>下载通用绘图说明 ↓</a>
+<main id="main" class="frame"><header class="gallery-head">
+<div><h1>CNS 分图模板</h1><p>11 套图 · 88 个分图 · 22 种图型</p></div>
+<nav><a href="#bundles">按套下载</a><a href="panels.tsv" download>分图索引 TSV</a><a href="files/figure_aesthetic_style_notes.md" download>绘图说明</a></nav>
 </header>
-<section class="catalog" aria-labelledby="cns-catalog">
-<div class="catalog-heading"><h2 id="cns-catalog">模板目录</h2><p>11 套模板</p></div>
-<ul class="cns-list"><li class="cns-card">
-<h3><a href="adipose_figure_aesthetic/index.html">脂肪组织多面板图</a></h3>
-<p>队列矩阵、细胞亚群网络、分组比例和雷达图。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 3 个代码文件</p>
-<nav aria-label="脂肪组织多面板图资料"><a href="adipose_figure_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/adipose_figure_aesthetic-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="atf4_figure_aesthetic/index.html">ATF4 多面板图</a></h3>
-<p>小提琴图、表达矩阵、富集气泡、基因网络和火山图。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 7 个代码文件</p>
-<nav aria-label="ATF4 多面板图资料"><a href="atf4_figure_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/atf4_figure_aesthetic-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="brain_cell_figure_aesthetic/index.html">脑细胞单细胞图</a></h3>
-<p>嵌入散点、marker 气泡、空间散点和细胞组成。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 4 个代码文件</p>
-<nav aria-label="脑细胞单细胞图资料"><a href="brain_cell_figure_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/brain_cell_figure_aesthetic-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="clustered_heatmap_aesthetic/index.html">四区聚类热图</a></h3>
-<p>分块聚类热图、树状轨道和矢量导出。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 2 个代码文件</p>
-<nav aria-label="四区聚类热图资料"><a href="clustered_heatmap_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/clustered_heatmap_aesthetic-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="cns_figure_aesthetic/index.html">CNS 单细胞综合图</a></h3>
-<p>组成、嵌入、箱线图和指标面板的固定画布。</p>
-<p class="cns-meta"><code>Fig_reproduce.py</code> · 3 个代码文件</p>
-<nav aria-label="CNS 单细胞综合图资料"><a href="cns_figure_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/cns_figure_aesthetic-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="fabp7_organoid_figure/index.html">FABP7 类脑器官图</a></h3>
-<p>A–L 面板与 Excel 驱动的数据输入。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 5 个代码文件</p>
-<nav aria-label="FABP7 类脑器官图资料"><a href="fabp7_organoid_figure/index.html">查看模板代码</a>
-<a href="downloads/fabp7_organoid_figure-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="h3k36me3_figure_aesthetic/index.html">H3K36me3 多面板图</a></h3>
-<p>热图、实验流程示意和成图脚本。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 2 个代码文件</p>
-<nav aria-label="H3K36me3 多面板图资料"><a href="h3k36me3_figure_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/h3k36me3_figure_aesthetic-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="myt1l_figure_aesthetic/index.html">MYT1L 胚胎脑单核图</a></h3>
-<p>A–J 拼版、质控、嵌入散点和组别对照。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 8 个代码文件</p>
-<nav aria-label="MYT1L 胚胎脑单核图资料"><a href="myt1l_figure_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/myt1l_figure_aesthetic-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="myt1l_neuron_figure_aesthetic/index.html">MYT1L 神经元图</a></h3>
-<p>A–G 拼版、嵌入、GO 气泡、箱线和伪时间。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 8 个代码文件</p>
-<nav aria-label="MYT1L 神经元图资料"><a href="myt1l_neuron_figure_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/myt1l_neuron_figure_aesthetic-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="singlecell_style/index.html">单细胞画图样式模板</a></h3>
-<p>模拟分组、嵌入散点、marker 与真实 H5AD 输入入口。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 3 个代码文件</p>
-<nav aria-label="单细胞画图样式模板资料"><a href="singlecell_style/index.html">查看模板代码</a>
-<a href="downloads/singlecell_style-code.zip" download>下载 ZIP</a></nav></li><li class="cns-card">
-<h3><a href="zbtb10_figure_aesthetic/index.html">ZBTB10 多面板图</a></h3>
-<p>A–J 布局、富集条形、热图和启动子示意。</p>
-<p class="cns-meta"><code>Fig1.py</code> · 8 个代码文件</p>
-<nav aria-label="ZBTB10 多面板图资料"><a href="zbtb10_figure_aesthetic/index.html">查看模板代码</a>
-<a href="downloads/zbtb10_figure_aesthetic-code.zip" download>下载 ZIP</a></nav></li></ul>
-</section></main>
+<section id="catalog" class="catalog panel-gallery" aria-label="分图目录">
+<form class="filters" role="search" autocomplete="off">
+<label>搜索分图<input type="search" id="query" placeholder="如 MYT1L、GO、拟时序、UMAP"></label>
+<label>图型<select id="category"><option value="">全部图型</option><option>信号曲线</option><option>基因组轨道</option><option>堆叠柱图</option><option>密度图</option><option>小提琴图</option><option>嵌入图</option><option>差异散点图</option><option>排序点图</option><option>显微图与定量</option><option>条形图</option><option>气泡图</option><option>流程图</option><option>火山图</option><option>热图</option><option>矩阵</option><option>箱线图</option><option>网络图</option><option>蛋白印迹</option><option>表达图</option><option>质控图</option><option>雷达图</option><option>韦恩图</option></select></label>
+<label>模板<select id="project"><option value="">全部模板</option><option value="adipose_figure_aesthetic">脂肪组织多面板图</option><option value="atf4_figure_aesthetic">ATF4 多面板图</option><option value="brain_cell_figure_aesthetic">脑细胞单细胞图</option><option value="clustered_heatmap_aesthetic">四区聚类热图</option><option value="cns_figure_aesthetic">CNS 单细胞综合图</option><option value="fabp7_organoid_figure">FABP7 类脑器官图</option><option value="h3k36me3_figure_aesthetic">H3K36me3 多面板图</option><option value="myt1l_figure_aesthetic">MYT1L 胚胎脑单核图</option><option value="myt1l_neuron_figure_aesthetic">MYT1L 神经元图</option><option value="singlecell_style">单细胞画图样式模板</option><option value="zbtb10_figure_aesthetic">ZBTB10 多面板图</option></select></label>
+<label>运行条件<select id="source"><option value="">全部分图</option><option value="included">包内自带示例</option><option value="inputs">需补充输入</option></select></label>
+</form>
+<div class="catalog-bar"><p id="visible-count" aria-live="polite">88 个分图</p>
+<button type="button" id="saved-only" aria-pressed="false">只看收藏</button><button id="reset" type="button" class="reset">清除筛选</button>
+<a id="other-library" href="../index.html#catalog">在 SciDraw 中查找 ↗</a></div>
+<p class="gallery-note">点击分图查看对应脚本、原函数及输入要求。图中数据和统计标注仅作版式示例。</p>
+<p id="empty" hidden>没有匹配的分图。试试减少关键词或清除筛选。</p>
+<ul class="entries" id="entries"><li class="entry panel-entry" data-query="脑细胞单细胞图 brain_cell_figure_aesthetic panel b 七类脑细胞的 marker 表达 气泡图 dotplot bubble 点图 marker_demo.csv 中的表达比例和平均表达量 panel_quant.py draw_panel_b" data-project="brain_cell_figure_aesthetic" data-category="气泡图" data-source="included">
+<a class="tile" href="brain_cell_figure_aesthetic/panel-B.html">
+<div class="tile-plot"><img src="brain_cell_figure_aesthetic/panels/B.thumb.png" alt="七类脑细胞的 marker 表达 · Panel B" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B</b><span>脑细胞单细胞图</span></div>
+<h3>七类脑细胞的 marker 表达</h3></a>
+<div class="tile-links"><a href="brain_cell_figure_aesthetic/panel-B.html">图与代码</a><a href="brain_cell_figure_aesthetic/panels/B.pdf" download="brain_cell_figure_aesthetic-B.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="brain_cell_figure_aesthetic-B" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 神经元图 myt1l_neuron_figure_aesthetic panel e 兴奋性神经元拟时序 嵌入图 umap tsne 降维 聚类 细胞注释 scatter pseudotime 轨迹 轨迹坐标、拟时序色阶与放大区域 panel_embeddings.py draw_panel_e panel_embeddings.py points source_data/display_geometry.npz" data-project="myt1l_neuron_figure_aesthetic" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="myt1l_neuron_figure_aesthetic/panel-E.html">
+<div class="tile-plot"><img src="myt1l_neuron_figure_aesthetic/panels/E.thumb.png" alt="兴奋性神经元拟时序 · Panel E" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel E</b><span>MYT1L 神经元图</span></div>
+<h3>兴奋性神经元拟时序</h3></a>
+<div class="tile-links"><a href="myt1l_neuron_figure_aesthetic/panel-E.html">图与代码</a><a href="myt1l_neuron_figure_aesthetic/panels/E.pdf" download="myt1l_neuron_figure_aesthetic-E.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_neuron_figure_aesthetic-E" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel c 敲低组差异基因分布 差异散点图  c_deg 中的 cell_type、gene、log2fc、label panels_expression.py deg_strip figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="差异散点图" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-C.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/C.thumb.png" alt="敲低组差异基因分布 · Panel C" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel C</b><span>FABP7 类脑器官图</span></div>
+<h3>敲低组差异基因分布</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-C.html">图与代码</a><a href="fabp7_organoid_figure/panels/C.pdf" download="fabp7_organoid_figure-C.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-C" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="单细胞画图样式模板 singlecell_style panel c 淋巴细胞功能评分 小提琴图 violin vlnplot lymphoid 的 signature、cluster、group 和 score fig1.py plot_scores" data-project="singlecell_style" data-category="小提琴图" data-source="included">
+<a class="tile" href="singlecell_style/panel-c.html">
+<div class="tile-plot"><img src="singlecell_style/panels/c.thumb.png" alt="淋巴细胞功能评分 · Panel c" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel c</b><span>单细胞画图样式模板</span></div>
+<h3>淋巴细胞功能评分</h3></a>
+<div class="tile-links"><a href="singlecell_style/panel-c.html">图与代码</a><a href="singlecell_style/panels/c.pdf" download="singlecell_style-c.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="singlecell_style-c" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel b go 功能分类与富集程度 条形图 bar 柱状图 bp、cc、mf 分组、校正 p 值和基因计数 panel_discovery.py draw_enrichment" data-project="zbtb10_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-B.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/B.thumb.png" alt="GO 功能分类与富集程度 · Panel B" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B</b><span>ZBTB10 多面板图</span></div>
+<h3>GO 功能分类与富集程度</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-B.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/B.pdf" download="zbtb10_figure_aesthetic-B.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-B" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="cns 单细胞综合图 cns_figure_aesthetic panel d 治疗前后免疫细胞比例 箱线图 boxplot 箱形图 d_box_data() 中四类细胞的样本比例 figure_layout.py draw_d" data-project="cns_figure_aesthetic" data-category="箱线图" data-source="included">
+<a class="tile" href="cns_figure_aesthetic/panel-D.html">
+<div class="tile-plot"><img src="cns_figure_aesthetic/panels/D.thumb.png" alt="治疗前后免疫细胞比例 · Panel D" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel D</b><span>CNS 单细胞综合图</span></div>
+<h3>治疗前后免疫细胞比例</h3></a>
+<div class="tile-links"><a href="cns_figure_aesthetic/panel-D.html">图与代码</a><a href="cns_figure_aesthetic/panels/D.pdf" download="cns_figure_aesthetic-D.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="cns_figure_aesthetic-D" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel k 基因功能模块网络 网络图 network node_spec、hubs 与节点颜色 panel_network.py draw_network source_data/reference.png" data-project="atf4_figure_aesthetic" data-category="网络图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-k.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/k.thumb.png" alt="基因功能模块网络 · Panel k" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel k</b><span>ATF4 多面板图</span></div>
+<h3>基因功能模块网络</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-k.html">图与代码</a><a href="atf4_figure_aesthetic/panels/k.pdf" download="atf4_figure_aesthetic-k.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-k" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="脂肪组织多面板图 adipose_figure_aesthetic panel b 细胞亚群关联网络 网络图 network 节点、分类、坐标、节点大小和边 panel_b.py draw_panel_b" data-project="adipose_figure_aesthetic" data-category="网络图" data-source="included">
+<a class="tile" href="adipose_figure_aesthetic/panel-b.html">
+<div class="tile-plot"><img src="adipose_figure_aesthetic/panels/b.thumb.png" alt="细胞亚群关联网络 · Panel b" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel b</b><span>脂肪组织多面板图</span></div>
+<h3>细胞亚群关联网络</h3></a>
+<div class="tile-links"><a href="adipose_figure_aesthetic/panel-b.html">图与代码</a><a href="adipose_figure_aesthetic/panels/b.pdf" download="adipose_figure_aesthetic-b.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="adipose_figure_aesthetic-b" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel g cul1、tra2a 与 gars 位点 基因组轨道 genome track 浏览器 draw_tracks() 中的坐标、信号与基因模型 fig1.py panel_g fig1.py draw_tracks" data-project="h3k36me3_figure_aesthetic" data-category="基因组轨道" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-g.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/g.thumb.png" alt="Cul1、Tra2a 与 Gars 位点 · Panel g" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel g</b><span>H3K36me3 多面板图</span></div>
+<h3>Cul1、Tra2a 与 Gars 位点</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-g.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/g.pdf" download="h3k36me3_figure_aesthetic-g.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-g" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel g 祖细胞和神经元 marker 表达图 featureplot 表达 基因 umap marker genes 中八个基因的显示颜色 panel_embeddings.py draw_embeddings panel_embeddings.py embedding source_data/embedding_display.npz" data-project="myt1l_figure_aesthetic" data-category="表达图" data-source="inputs">
+<a class="tile" href="myt1l_figure_aesthetic/panel-G.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/G.thumb.png" alt="祖细胞和神经元 marker · Panel G" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel G</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>祖细胞和神经元 marker</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-G.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/G.pdf" download="myt1l_figure_aesthetic-G.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-G" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="四区聚类热图 clustered_heatmap_aesthetic panel b1 下调基因 · inter vs low 热图 heatmap 聚类 down_inter_low 矩阵、行树与 log₂fc 色标 fig1.py draw_heatmap fig1.py draw_reference_tree fig1.py draw_computed_tree source_data/image_estimates.csv source_data/palette.json source_data/dendrogram_traces.json" data-project="clustered_heatmap_aesthetic" data-category="热图" data-source="inputs">
+<a class="tile" href="clustered_heatmap_aesthetic/panel-B1.html">
+<div class="tile-plot"><img src="clustered_heatmap_aesthetic/panels/B1.thumb.png" alt="下调基因 · Inter vs Low · Panel B1" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B1</b><span>四区聚类热图</span></div>
+<h3>下调基因 · Inter vs Low</h3></a>
+<div class="tile-links"><a href="clustered_heatmap_aesthetic/panel-B1.html">图与代码</a><a href="clustered_heatmap_aesthetic/panels/B1.pdf" download="clustered_heatmap_aesthetic-B1.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="clustered_heatmap_aesthetic-B1" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="脂肪组织多面板图 adipose_figure_aesthetic panel a 队列特征与测序方法 矩阵  队列、组织来源、年龄、bmi、测序方法与整合指标 panel_a.py draw_panel_a" data-project="adipose_figure_aesthetic" data-category="矩阵" data-source="included">
+<a class="tile" href="adipose_figure_aesthetic/panel-a.html">
+<div class="tile-plot"><img src="adipose_figure_aesthetic/panels/a.thumb.png" alt="队列特征与测序方法 · Panel a" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel a</b><span>脂肪组织多面板图</span></div>
+<h3>队列特征与测序方法</h3></a>
+<div class="tile-links"><a href="adipose_figure_aesthetic/panel-a.html">图与代码</a><a href="adipose_figure_aesthetic/panels/a.pdf" download="adipose_figure_aesthetic-a.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="adipose_figure_aesthetic-a" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="脂肪组织多面板图 adipose_figure_aesthetic panel c 不同测序方法的细胞比例 条形图 bar 柱状图 按细胞类型和测序方法分组的样本比例 fig1.py draw_panel_c" data-project="adipose_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="adipose_figure_aesthetic/panel-c.html">
+<div class="tile-plot"><img src="adipose_figure_aesthetic/panels/c.thumb.png" alt="不同测序方法的细胞比例 · Panel c" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel c</b><span>脂肪组织多面板图</span></div>
+<h3>不同测序方法的细胞比例</h3></a>
+<div class="tile-links"><a href="adipose_figure_aesthetic/panel-c.html">图与代码</a><a href="adipose_figure_aesthetic/panels/c.pdf" download="adipose_figure_aesthetic-c.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="adipose_figure_aesthetic-c" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="脂肪组织多面板图 adipose_figure_aesthetic panel d 不同脂肪部位的细胞比例 条形图 bar 柱状图 按细胞类型和组织部位分组的样本比例 fig1.py draw_panel_d" data-project="adipose_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="adipose_figure_aesthetic/panel-d.html">
+<div class="tile-plot"><img src="adipose_figure_aesthetic/panels/d.thumb.png" alt="不同脂肪部位的细胞比例 · Panel d" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel d</b><span>脂肪组织多面板图</span></div>
+<h3>不同脂肪部位的细胞比例</h3></a>
+<div class="tile-links"><a href="adipose_figure_aesthetic/panel-d.html">图与代码</a><a href="adipose_figure_aesthetic/panels/d.pdf" download="adipose_figure_aesthetic-d.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="adipose_figure_aesthetic-d" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="脂肪组织多面板图 adipose_figure_aesthetic panel e 整合方法的 kbet 与 ari 雷达图 radar radar_data 中的分层方式、方法与五个维度 fig1.py draw_panel_e" data-project="adipose_figure_aesthetic" data-category="雷达图" data-source="included">
+<a class="tile" href="adipose_figure_aesthetic/panel-e.html">
+<div class="tile-plot"><img src="adipose_figure_aesthetic/panels/e.thumb.png" alt="整合方法的 kBET 与 ARI · Panel e" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel e</b><span>脂肪组织多面板图</span></div>
+<h3>整合方法的 kBET 与 ARI</h3></a>
+<div class="tile-links"><a href="adipose_figure_aesthetic/panel-e.html">图与代码</a><a href="adipose_figure_aesthetic/panels/e.pdf" download="adipose_figure_aesthetic-e.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="adipose_figure_aesthetic-e" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel a 基因型分布 嵌入图 umap tsne 降维 聚类 细胞注释 scatter a_xy 与 a_rgb 二维坐标和颜色 panel_top.py draw_top source_data/top_display_geometry.npz" data-project="atf4_figure_aesthetic" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-a.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/a.thumb.png" alt="基因型分布 · Panel a" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel a</b><span>ATF4 多面板图</span></div>
+<h3>基因型分布</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-a.html">图与代码</a><a href="atf4_figure_aesthetic/panels/a.pdf" download="atf4_figure_aesthetic-a.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-a" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel b 细胞亚群标注 嵌入图 umap tsne 降维 聚类 细胞注释 scatter b_xy、b_rgb、簇名称与引线 panel_top.py draw_top source_data/top_display_geometry.npz" data-project="atf4_figure_aesthetic" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-b.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/b.thumb.png" alt="细胞亚群标注 · Panel b" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel b</b><span>ATF4 多面板图</span></div>
+<h3>细胞亚群标注</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-b.html">图与代码</a><a href="atf4_figure_aesthetic/panels/b.pdf" download="atf4_figure_aesthetic-b.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-b" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel c 标记基因表达分布 小提琴图 violin vlnplot 13 个基因、20 类细胞与表达轮廓 panel_top.py draw_top source_data/top_display_geometry.npz" data-project="atf4_figure_aesthetic" data-category="小提琴图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-c.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/c.thumb.png" alt="标记基因表达分布 · Panel c" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel c</b><span>ATF4 多面板图</span></div>
+<h3>标记基因表达分布</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-c.html">图与代码</a><a href="atf4_figure_aesthetic/panels/c.pdf" download="atf4_figure_aesthetic-c.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-c" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel d 未折叠蛋白反应 upr 小提琴图 violin vlnplot d 组轮廓及 upr 分数范围 panel_violins.py draw_violins source_data/violin_image_outlines.npz" data-project="atf4_figure_aesthetic" data-category="小提琴图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-d.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/d.thumb.png" alt="未折叠蛋白反应 UPR · Panel d" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel d</b><span>ATF4 多面板图</span></div>
+<h3>未折叠蛋白反应 UPR</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-d.html">图与代码</a><a href="atf4_figure_aesthetic/panels/d.pdf" download="atf4_figure_aesthetic-d.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-d" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel e 整合应激反应 isr 小提琴图 violin vlnplot e 组轮廓及 isr 分数范围 panel_violins.py draw_violins source_data/violin_image_outlines.npz" data-project="atf4_figure_aesthetic" data-category="小提琴图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-e.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/e.thumb.png" alt="整合应激反应 ISR · Panel e" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel e</b><span>ATF4 多面板图</span></div>
+<h3>整合应激反应 ISR</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-e.html">图与代码</a><a href="atf4_figure_aesthetic/panels/e.pdf" download="atf4_figure_aesthetic-e.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-e" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel f dna 损伤反应 ddr 小提琴图 violin vlnplot f 组轮廓及 ddr 分数范围 panel_violins.py draw_violins source_data/violin_image_outlines.npz" data-project="atf4_figure_aesthetic" data-category="小提琴图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-f.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/f.thumb.png" alt="DNA 损伤反应 DDR · Panel f" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel f</b><span>ATF4 多面板图</span></div>
+<h3>DNA 损伤反应 DDR</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-f.html">图与代码</a><a href="atf4_figure_aesthetic/panels/f.pdf" download="atf4_figure_aesthetic-f.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-f" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel g 氨基酸转运 aat 小提琴图 violin vlnplot g 组轮廓及氨基酸转运分数 panel_violins.py draw_violins source_data/violin_image_outlines.npz" data-project="atf4_figure_aesthetic" data-category="小提琴图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-g.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/g.thumb.png" alt="氨基酸转运 AAT · Panel g" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel g</b><span>ATF4 多面板图</span></div>
+<h3>氨基酸转运 AAT</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-g.html">图与代码</a><a href="atf4_figure_aesthetic/panels/g.pdf" download="atf4_figure_aesthetic-g.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-g" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel h 过氧化物酶活性 pact 小提琴图 violin vlnplot h 组轮廓及过氧化物酶活性分数 panel_violins.py draw_violins source_data/violin_image_outlines.npz" data-project="atf4_figure_aesthetic" data-category="小提琴图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-h.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/h.thumb.png" alt="过氧化物酶活性 PACT · Panel h" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel h</b><span>ATF4 多面板图</span></div>
+<h3>过氧化物酶活性 PACT</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-h.html">图与代码</a><a href="atf4_figure_aesthetic/panels/h.pdf" download="atf4_figure_aesthetic-h.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-h" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel i nrf2 靶基因评分 小提琴图 violin vlnplot i 组轮廓及 nrf2 target 分数 panel_violins.py draw_violins source_data/violin_image_outlines.npz" data-project="atf4_figure_aesthetic" data-category="小提琴图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-i.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/i.thumb.png" alt="NRF2 靶基因评分 · Panel i" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel i</b><span>ATF4 多面板图</span></div>
+<h3>NRF2 靶基因评分</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-i.html">图与代码</a><a href="atf4_figure_aesthetic/panels/i.pdf" download="atf4_figure_aesthetic-i.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-i" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel j 激活与抑制通路的 go 富集 气泡图 dotplot bubble 点图 go_terms、基因比例、基因数与校正 p 值 panel_bottom.py draw_go" data-project="atf4_figure_aesthetic" data-category="气泡图" data-source="included">
+<a class="tile" href="atf4_figure_aesthetic/panel-j.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/j.thumb.png" alt="激活与抑制通路的 GO 富集 · Panel j" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel j</b><span>ATF4 多面板图</span></div>
+<h3>激活与抑制通路的 GO 富集</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-j.html">图与代码</a><a href="atf4_figure_aesthetic/panels/j.pdf" download="atf4_figure_aesthetic-j.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="atf4_figure_aesthetic-j" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel l 差异表达与基因标注 火山图 volcano 差异基因 deg 展示点、分组颜色与标注位置 panel_bottom.py draw_volcano source_data/volcano_display_pixels.csv" data-project="atf4_figure_aesthetic" data-category="火山图" data-source="inputs">
+<a class="tile" href="atf4_figure_aesthetic/panel-l.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/l.thumb.png" alt="差异表达与基因标注 · Panel l" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel l</b><span>ATF4 多面板图</span></div>
+<h3>差异表达与基因标注</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-l.html">图与代码</a><a href="atf4_figure_aesthetic/panels/l.pdf" download="atf4_figure_aesthetic-l.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="atf4_figure_aesthetic-l" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="atf4 多面板图 atf4_figure_aesthetic panel m 两组基因表达与检出比例 气泡图 dotplot bubble 点图 基因名称、表达均值与阳性比例 panel_bottom.py draw_dots" data-project="atf4_figure_aesthetic" data-category="气泡图" data-source="included">
+<a class="tile" href="atf4_figure_aesthetic/panel-m.html">
+<div class="tile-plot"><img src="atf4_figure_aesthetic/panels/m.thumb.png" alt="两组基因表达与检出比例 · Panel m" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel m</b><span>ATF4 多面板图</span></div>
+<h3>两组基因表达与检出比例</h3></a>
+<div class="tile-links"><a href="atf4_figure_aesthetic/panel-m.html">图与代码</a><a href="atf4_figure_aesthetic/panels/m.pdf" download="atf4_figure_aesthetic-m.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="atf4_figure_aesthetic-m" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="脑细胞单细胞图 brain_cell_figure_aesthetic panel a 脑细胞类型与簇标注 嵌入图 umap tsne 降维 聚类 细胞注释 scatter xy、cell_type 与 cell_types fig1.py draw_panel_a source_data/embedding_demo.npz" data-project="brain_cell_figure_aesthetic" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="brain_cell_figure_aesthetic/panel-A.html">
+<div class="tile-plot"><img src="brain_cell_figure_aesthetic/panels/A.thumb.png" alt="脑细胞类型与簇标注 · Panel A" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel A</b><span>脑细胞单细胞图</span></div>
+<h3>脑细胞类型与簇标注</h3></a>
+<div class="tile-links"><a href="brain_cell_figure_aesthetic/panel-A.html">图与代码</a><a href="brain_cell_figure_aesthetic/panels/A.pdf" download="brain_cell_figure_aesthetic-A.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="brain_cell_figure_aesthetic-A" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="脑细胞单细胞图 brain_cell_figure_aesthetic panel c 六个 marker 的空间分布 表达图 featureplot 表达 基因 umap marker xy、expression、genes 与 vmax fig1.py draw_panel_c source_data/embedding_demo.npz" data-project="brain_cell_figure_aesthetic" data-category="表达图" data-source="inputs">
+<a class="tile" href="brain_cell_figure_aesthetic/panel-C.html">
+<div class="tile-plot"><img src="brain_cell_figure_aesthetic/panels/C.thumb.png" alt="六个 marker 的空间分布 · Panel C" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel C</b><span>脑细胞单细胞图</span></div>
+<h3>六个 marker 的空间分布</h3></a>
+<div class="tile-links"><a href="brain_cell_figure_aesthetic/panel-C.html">图与代码</a><a href="brain_cell_figure_aesthetic/panels/C.pdf" download="brain_cell_figure_aesthetic-C.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="brain_cell_figure_aesthetic-C" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="脑细胞单细胞图 brain_cell_figure_aesthetic panel d control 与 ad 细胞组成 堆叠柱图 stacked bar 细胞比例 组成 柱状图 composition_demo.csv 中各组样本的细胞组成 panel_quant.py draw_panel_d" data-project="brain_cell_figure_aesthetic" data-category="堆叠柱图" data-source="included">
+<a class="tile" href="brain_cell_figure_aesthetic/panel-D.html">
+<div class="tile-plot"><img src="brain_cell_figure_aesthetic/panels/D.thumb.png" alt="Control 与 AD 细胞组成 · Panel D" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel D</b><span>脑细胞单细胞图</span></div>
+<h3>Control 与 AD 细胞组成</h3></a>
+<div class="tile-links"><a href="brain_cell_figure_aesthetic/panel-D.html">图与代码</a><a href="brain_cell_figure_aesthetic/panels/D.pdf" download="brain_cell_figure_aesthetic-D.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="brain_cell_figure_aesthetic-D" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="四区聚类热图 clustered_heatmap_aesthetic panel b2 下调基因 · high vs inter 热图 heatmap 聚类 down_high_inter 矩阵、行树与 log₂fc 色标 fig1.py draw_heatmap fig1.py draw_reference_tree fig1.py draw_computed_tree source_data/image_estimates.csv source_data/palette.json source_data/dendrogram_traces.json" data-project="clustered_heatmap_aesthetic" data-category="热图" data-source="inputs">
+<a class="tile" href="clustered_heatmap_aesthetic/panel-B2.html">
+<div class="tile-plot"><img src="clustered_heatmap_aesthetic/panels/B2.thumb.png" alt="下调基因 · High vs Inter · Panel B2" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B2</b><span>四区聚类热图</span></div>
+<h3>下调基因 · High vs Inter</h3></a>
+<div class="tile-links"><a href="clustered_heatmap_aesthetic/panel-B2.html">图与代码</a><a href="clustered_heatmap_aesthetic/panels/B2.pdf" download="clustered_heatmap_aesthetic-B2.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="clustered_heatmap_aesthetic-B2" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="四区聚类热图 clustered_heatmap_aesthetic panel b3 上调基因 · inter vs low 热图 heatmap 聚类 up_inter_low 矩阵、行树与 log₂fc 色标 fig1.py draw_heatmap fig1.py draw_reference_tree fig1.py draw_computed_tree source_data/image_estimates.csv source_data/palette.json source_data/dendrogram_traces.json" data-project="clustered_heatmap_aesthetic" data-category="热图" data-source="inputs">
+<a class="tile" href="clustered_heatmap_aesthetic/panel-B3.html">
+<div class="tile-plot"><img src="clustered_heatmap_aesthetic/panels/B3.thumb.png" alt="上调基因 · Inter vs Low · Panel B3" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B3</b><span>四区聚类热图</span></div>
+<h3>上调基因 · Inter vs Low</h3></a>
+<div class="tile-links"><a href="clustered_heatmap_aesthetic/panel-B3.html">图与代码</a><a href="clustered_heatmap_aesthetic/panels/B3.pdf" download="clustered_heatmap_aesthetic-B3.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="clustered_heatmap_aesthetic-B3" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="四区聚类热图 clustered_heatmap_aesthetic panel b4 上调基因 · high vs inter 热图 heatmap 聚类 up_high_inter 矩阵、行树与 log₂fc 色标 fig1.py draw_heatmap fig1.py draw_reference_tree fig1.py draw_computed_tree source_data/image_estimates.csv source_data/palette.json source_data/dendrogram_traces.json" data-project="clustered_heatmap_aesthetic" data-category="热图" data-source="inputs">
+<a class="tile" href="clustered_heatmap_aesthetic/panel-B4.html">
+<div class="tile-plot"><img src="clustered_heatmap_aesthetic/panels/B4.thumb.png" alt="上调基因 · High vs Inter · Panel B4" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B4</b><span>四区聚类热图</span></div>
+<h3>上调基因 · High vs Inter</h3></a>
+<div class="tile-links"><a href="clustered_heatmap_aesthetic/panel-B4.html">图与代码</a><a href="clustered_heatmap_aesthetic/panels/B4.pdf" download="clustered_heatmap_aesthetic-B4.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="clustered_heatmap_aesthetic-B4" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="cns 单细胞综合图 cns_figure_aesthetic panel e 配对样本组成与临床注释 堆叠柱图 stacked bar 细胞比例 组成 柱状图 e_composition_data() 中的组成与分层轨道 figure_layout.py draw_e" data-project="cns_figure_aesthetic" data-category="堆叠柱图" data-source="included">
+<a class="tile" href="cns_figure_aesthetic/panel-E.html">
+<div class="tile-plot"><img src="cns_figure_aesthetic/panels/E.thumb.png" alt="配对样本组成与临床注释 · Panel E" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel E</b><span>CNS 单细胞综合图</span></div>
+<h3>配对样本组成与临床注释</h3></a>
+<div class="tile-links"><a href="cns_figure_aesthetic/panel-E.html">图与代码</a><a href="cns_figure_aesthetic/panels/E.pdf" download="cns_figure_aesthetic-E.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="cns_figure_aesthetic-E" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="cns 单细胞综合图 cns_figure_aesthetic panel f 免疫细胞分群 嵌入图 umap tsne 降维 聚类 细胞注释 scatter f_embedding_data() 的二维坐标和细胞名称 figure_layout.py draw_f" data-project="cns_figure_aesthetic" data-category="嵌入图" data-source="included">
+<a class="tile" href="cns_figure_aesthetic/panel-F.html">
+<div class="tile-plot"><img src="cns_figure_aesthetic/panels/F.thumb.png" alt="免疫细胞分群 · Panel F" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel F</b><span>CNS 单细胞综合图</span></div>
+<h3>免疫细胞分群</h3></a>
+<div class="tile-links"><a href="cns_figure_aesthetic/panel-F.html">图与代码</a><a href="cns_figure_aesthetic/panels/F.pdf" download="cns_figure_aesthetic-F.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="cns_figure_aesthetic-F" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="cns 单细胞综合图 cns_figure_aesthetic panel g 治疗组与免疫亚群 箱线图 boxplot 箱形图 g_box_data() 中八个亚群的分组数值 figure_layout.py draw_g" data-project="cns_figure_aesthetic" data-category="箱线图" data-source="included">
+<a class="tile" href="cns_figure_aesthetic/panel-G.html">
+<div class="tile-plot"><img src="cns_figure_aesthetic/panels/G.thumb.png" alt="治疗组与免疫亚群 · Panel G" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel G</b><span>CNS 单细胞综合图</span></div>
+<h3>治疗组与免疫亚群</h3></a>
+<div class="tile-links"><a href="cns_figure_aesthetic/panel-G.html">图与代码</a><a href="cns_figure_aesthetic/panels/G.pdf" download="cns_figure_aesthetic-G.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="cns_figure_aesthetic-G" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="cns 单细胞综合图 cns_figure_aesthetic panel h 预测指数与治疗指数 排序点图  h_index_data() 中治疗、细胞类型和指数 figure_layout.py draw_h" data-project="cns_figure_aesthetic" data-category="排序点图" data-source="included">
+<a class="tile" href="cns_figure_aesthetic/panel-H.html">
+<div class="tile-plot"><img src="cns_figure_aesthetic/panels/H.thumb.png" alt="预测指数与治疗指数 · Panel H" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel H</b><span>CNS 单细胞综合图</span></div>
+<h3>预测指数与治疗指数</h3></a>
+<div class="tile-links"><a href="cns_figure_aesthetic/panel-H.html">图与代码</a><a href="cns_figure_aesthetic/panels/H.pdf" download="cns_figure_aesthetic-H.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="cns_figure_aesthetic-H" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel a 类脑器官与单细胞测序 流程图 workflow schematic 示意图 a_clusters、captions、images panels_expression.py schematic_a figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="流程图" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-A.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/A.thumb.png" alt="类脑器官与单细胞测序 · Panel A" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel A</b><span>FABP7 类脑器官图</span></div>
+<h3>类脑器官与单细胞测序</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-A.html">图与代码</a><a href="fabp7_organoid_figure/panels/A.pdf" download="fabp7_organoid_figure-A.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-A" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel b 类脑器官细胞分群 嵌入图 umap tsne 降维 聚类 细胞注释 scatter b_umap 与 cell_types panels_expression.py embedding figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-B.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/B.thumb.png" alt="类脑器官细胞分群 · Panel B" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B</b><span>FABP7 类脑器官图</span></div>
+<h3>类脑器官细胞分群</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-B.html">图与代码</a><a href="fabp7_organoid_figure/panels/B.pdf" download="fabp7_organoid_figure-B.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-B" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel d 细胞类型与标记基因 气泡图 dotplot bubble 点图 d_markers 中的 log2fc 和 neglog10_fdr panels_expression.py matrix figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="气泡图" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-D.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/D.thumb.png" alt="细胞类型与标记基因 · Panel D" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel D</b><span>FABP7 类脑器官图</span></div>
+<h3>细胞类型与标记基因</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-D.html">图与代码</a><a href="fabp7_organoid_figure/panels/D.pdf" download="fabp7_organoid_figure-D.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-D" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel e sfari 基因与差异基因交集 韦恩图 venn 交集 e_counts 中七个互斥区域的计数 panels_expression.py overlap figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="韦恩图" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-E.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/E.thumb.png" alt="SFARI 基因与差异基因交集 · Panel E" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel E</b><span>FABP7 类脑器官图</span></div>
+<h3>SFARI 基因与差异基因交集</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-E.html">图与代码</a><a href="fabp7_organoid_figure/panels/E.pdf" download="fabp7_organoid_figure-E.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-E" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel f 差异基因与评分基因交叠 气泡图 dotplot bubble 点图 f_overlap 中的 log2fc 和 neglog10_fdr panels_expression.py matrix figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="气泡图" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-F.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/F.thumb.png" alt="差异基因与评分基因交叠 · Panel F" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel F</b><span>FABP7 类脑器官图</span></div>
+<h3>差异基因与评分基因交叠</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-F.html">图与代码</a><a href="fabp7_organoid_figure/panels/F.pdf" download="fabp7_organoid_figure-F.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-F" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel g 下调基因的 go 富集 气泡图 dotplot bubble 点图 g_go 中的 term、gene_ratio、gene_count、p_value panels_expression.py enrichment figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="气泡图" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-G.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/G.thumb.png" alt="下调基因的 GO 富集 · Panel G" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel G</b><span>FABP7 类脑器官图</span></div>
+<h3>下调基因的 GO 富集</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-G.html">图与代码</a><a href="fabp7_organoid_figure/panels/G.pdf" download="fabp7_organoid_figure-G.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-G" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel h 对照与 asd 类脑器官 流程图 workflow schematic 示意图 captions 与 images 中的 h 组图位 panels_validation.py workflow figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="流程图" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-H.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/H.thumb.png" alt="对照与 ASD 类脑器官 · Panel H" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel H</b><span>FABP7 类脑器官图</span></div>
+<h3>对照与 ASD 类脑器官</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-H.html">图与代码</a><a href="fabp7_organoid_figure/panels/H.pdf" download="fabp7_organoid_figure-H.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-H" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel i gfp 纤维分割与长度 显微图与定量 荧光 microscopy images、measurements、samples、charts 的 i 组 panels_validation.py micrographs panels_validation.py quantification figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="显微图与定量" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-I.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/I.thumb.png" alt="GFP 纤维分割与长度 · Panel I" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel I</b><span>FABP7 类脑器官图</span></div>
+<h3>GFP 纤维分割与长度</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-I.html">图与代码</a><a href="fabp7_organoid_figure/panels/I.pdf" download="fabp7_organoid_figure-I.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-I" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel j nestin 与纤维长度 显微图与定量 荧光 microscopy images、measurements、samples、charts 的 j 组 panels_validation.py micrographs panels_validation.py quantification figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="显微图与定量" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-J.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/J.thumb.png" alt="NESTIN 与纤维长度 · Panel J" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel J</b><span>FABP7 类脑器官图</span></div>
+<h3>NESTIN 与纤维长度</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-J.html">图与代码</a><a href="fabp7_organoid_figure/panels/J.pdf" download="fabp7_organoid_figure-J.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-J" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel k sox2 与 ki67 共标 显微图与定量 荧光 microscopy images、measurements、samples、charts 的 k 组 panels_validation.py micrographs panels_validation.py quantification figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="显微图与定量" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-K.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/K.thumb.png" alt="SOX2 与 Ki67 共标 · Panel K" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel K</b><span>FABP7 类脑器官图</span></div>
+<h3>SOX2 与 Ki67 共标</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-K.html">图与代码</a><a href="fabp7_organoid_figure/panels/K.pdf" download="fabp7_organoid_figure-K.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-K" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="fabp7 类脑器官图 fabp7_organoid_figure panel l sox2 与 tbr1 共标 显微图与定量 荧光 microscopy images、measurements、samples、charts 的 l 组 panels_validation.py micrographs panels_validation.py quantification figure_data.xlsx images/" data-project="fabp7_organoid_figure" data-category="显微图与定量" data-source="inputs">
+<a class="tile" href="fabp7_organoid_figure/panel-L.html">
+<div class="tile-plot"><img src="fabp7_organoid_figure/panels/L.thumb.png" alt="SOX2 与 TBR1 共标 · Panel L" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel L</b><span>FABP7 类脑器官图</span></div>
+<h3>SOX2 与 TBR1 共标</h3></a>
+<div class="tile-links"><a href="fabp7_organoid_figure/panel-L.html">图与代码</a><a href="fabp7_organoid_figure/panels/L.pdf" download="fabp7_organoid_figure-L.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="fabp7_organoid_figure-L" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel a cut&amp;tag · abcam 信号曲线 折线图 line profile profile_curves() 的 wt、setd2 ko 和 igg 信号 fig1.py profile_panel" data-project="h3k36me3_figure_aesthetic" data-category="信号曲线" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-a.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/a.thumb.png" alt="CUT&amp;Tag · Abcam · Panel a" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel a</b><span>H3K36me3 多面板图</span></div>
+<h3>CUT&amp;Tag · Abcam</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-a.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/a.pdf" download="h3k36me3_figure_aesthetic-a.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-a" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel b wt、setd2 ko 与 igg 热图 heatmap 聚类 heat_data() 的三组排序信号 fig1.py panel_b" data-project="h3k36me3_figure_aesthetic" data-category="热图" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-b.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/b.thumb.png" alt="WT、Setd2 KO 与 IgG · Panel b" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel b</b><span>H3K36me3 多面板图</span></div>
+<h3>WT、Setd2 KO 与 IgG</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-b.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/b.pdf" download="h3k36me3_figure_aesthetic-b.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-b" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel c cut&amp;tag · active motif 信号曲线 折线图 line profile profile_curves() 中的 active 信号 fig1.py profile_panel" data-project="h3k36me3_figure_aesthetic" data-category="信号曲线" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-c.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/c.thumb.png" alt="CUT&amp;Tag · Active Motif · Panel c" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel c</b><span>H3K36me3 多面板图</span></div>
+<h3>CUT&amp;Tag · Active Motif</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-c.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/c.pdf" download="h3k36me3_figure_aesthetic-c.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-c" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel d 组蛋白修饰与表达量 热图 heatmap 聚类 三组修饰信号与 expression 色带 fig1.py panel_d" data-project="h3k36me3_figure_aesthetic" data-category="热图" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-d.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/d.thumb.png" alt="组蛋白修饰与表达量 · Panel d" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel d</b><span>H3K36me3 多面板图</span></div>
+<h3>组蛋白修饰与表达量</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-d.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/d.pdf" download="h3k36me3_figure_aesthetic-d.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-d" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel e n-chip-rx 信号 信号曲线 折线图 line profile profile_curves() 中的 chiprx 信号 fig1.py profile_panel" data-project="h3k36me3_figure_aesthetic" data-category="信号曲线" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-e.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/e.thumb.png" alt="N-ChIP-Rx 信号 · Panel e" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel e</b><span>H3K36me3 多面板图</span></div>
+<h3>N-ChIP-Rx 信号</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-e.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/e.pdf" download="h3k36me3_figure_aesthetic-e.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-e" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel f x-chip-rx 信号 信号曲线 折线图 line profile profile_curves() 中的 xchiprx 信号 fig1.py profile_panel" data-project="h3k36me3_figure_aesthetic" data-category="信号曲线" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-f.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/f.thumb.png" alt="X-ChIP-Rx 信号 · Panel f" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel f</b><span>H3K36me3 多面板图</span></div>
+<h3>X-ChIP-Rx 信号</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-f.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/f.pdf" download="h3k36me3_figure_aesthetic-f.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-f" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel h 抗体标记与建库示意 流程图 workflow schematic 示意图 workflow() 中的图形和文字 fig1.py workflow" data-project="h3k36me3_figure_aesthetic" data-category="流程图" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-h.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/h.thumb.png" alt="抗体标记与建库示意 · Panel h" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel h</b><span>H3K36me3 多面板图</span></div>
+<h3>抗体标记与建库示意</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-h.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/h.pdf" download="h3k36me3_figure_aesthetic-h.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-h" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel i 处理组 pol ii 密度 信号曲线 折线图 line profile 各处理组沿 tss 至 tes 的 pol ii 信号 fig1.py profile_panel" data-project="h3k36me3_figure_aesthetic" data-category="信号曲线" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-i.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/i.thumb.png" alt="处理组 Pol II 密度 · Panel i" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel i</b><span>H3K36me3 多面板图</span></div>
+<h3>处理组 Pol II 密度</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-i.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/i.pdf" download="h3k36me3_figure_aesthetic-i.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-i" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel j 处理组 h3k36me3 密度 信号曲线 折线图 line profile 各处理组沿 tss 至 tes 的 h3k36me3 信号 fig1.py profile_panel" data-project="h3k36me3_figure_aesthetic" data-category="信号曲线" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-j.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/j.thumb.png" alt="处理组 H3K36me3 密度 · Panel j" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel j</b><span>H3K36me3 多面板图</span></div>
+<h3>处理组 H3K36me3 密度</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-j.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/j.pdf" download="h3k36me3_figure_aesthetic-j.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-j" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="h3k36me3 多面板图 h3k36me3_figure_aesthetic panel k 处理组与基因组位点 基因组轨道 genome track 浏览器 按处理分组的位点与多层信号轨道 fig1.py panel_k fig1.py draw_tracks" data-project="h3k36me3_figure_aesthetic" data-category="基因组轨道" data-source="included">
+<a class="tile" href="h3k36me3_figure_aesthetic/panel-k.html">
+<div class="tile-plot"><img src="h3k36me3_figure_aesthetic/panels/k.thumb.png" alt="处理组与基因组位点 · Panel k" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel k</b><span>H3K36me3 多面板图</span></div>
+<h3>处理组与基因组位点</h3></a>
+<div class="tile-links"><a href="h3k36me3_figure_aesthetic/panel-k.html">图与代码</a><a href="h3k36me3_figure_aesthetic/panels/k.pdf" download="h3k36me3_figure_aesthetic-k.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="h3k36me3_figure_aesthetic-k" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel a 胚胎脑细胞核分离与分池 流程图 workflow schematic 示意图 样本图标、反应板与条形码 panel_a.py draw_panel_a source_data/reference.png" data-project="myt1l_figure_aesthetic" data-category="流程图" data-source="inputs">
+<a class="tile" href="myt1l_figure_aesthetic/panel-A.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/A.thumb.png" alt="胚胎脑细胞核分离与分池 · Panel A" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel A</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>胚胎脑细胞核分离与分池</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-A.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/A.pdf" download="myt1l_figure_aesthetic-A.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-A" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel b 细胞核数、基因数和 umi 质控图 qc 质量控制 各基因型的核计数与箱线统计 panel_qc.py draw_panel_b" data-project="myt1l_figure_aesthetic" data-category="质控图" data-source="included">
+<a class="tile" href="myt1l_figure_aesthetic/panel-B.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/B.thumb.png" alt="细胞核数、基因数和 UMI · Panel B" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>细胞核数、基因数和 UMI</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-B.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/B.pdf" download="myt1l_figure_aesthetic-B.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-B" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel c 单核转录组 umap 嵌入图 umap tsne 降维 聚类 细胞注释 scatter xy 与 color panel_embeddings.py draw_embeddings panel_embeddings.py embedding source_data/embedding_display.npz" data-project="myt1l_figure_aesthetic" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="myt1l_figure_aesthetic/panel-C.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/C.thumb.png" alt="单核转录组 UMAP · Panel C" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel C</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>单核转录组 UMAP</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-C.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/C.pdf" download="myt1l_figure_aesthetic-C.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-C" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel d 各基因型的细胞核数 条形图 bar 柱状图 三个基因型的重复样本数值 panel_qc.py draw_panel_d" data-project="myt1l_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="myt1l_figure_aesthetic/panel-D.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/D.thumb.png" alt="各基因型的细胞核数 · Panel D" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel D</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>各基因型的细胞核数</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-D.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/D.pdf" download="myt1l_figure_aesthetic-D.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-D" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel e 基因型混合度 ilisi 密度图  混合度得分与频率 panel_qc.py draw_panel_e" data-project="myt1l_figure_aesthetic" data-category="密度图" data-source="included">
+<a class="tile" href="myt1l_figure_aesthetic/panel-E.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/E.thumb.png" alt="基因型混合度 iLISI · Panel E" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel E</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>基因型混合度 iLISI</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-E.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/E.pdf" download="myt1l_figure_aesthetic-E.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-E" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel f 四类细胞谱系 嵌入图 umap tsne 降维 聚类 细胞注释 scatter f_color 与分类图例 panel_embeddings.py draw_embeddings panel_embeddings.py embedding source_data/embedding_display.npz" data-project="myt1l_figure_aesthetic" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="myt1l_figure_aesthetic/panel-F.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/F.thumb.png" alt="四类细胞谱系 · Panel F" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel F</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>四类细胞谱系</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-F.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/F.pdf" download="myt1l_figure_aesthetic-F.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-F" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel h 细胞周期阶段 嵌入图 umap tsne 降维 聚类 细胞注释 scatter h_color 与各阶段配色 panel_embeddings.py draw_embeddings panel_embeddings.py embedding source_data/embedding_display.npz" data-project="myt1l_figure_aesthetic" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="myt1l_figure_aesthetic/panel-H.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/H.thumb.png" alt="细胞周期阶段 · Panel H" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel H</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>细胞周期阶段</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-H.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/H.pdf" download="myt1l_figure_aesthetic-H.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-H" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel i myt1l 归一化表达 表达图 featureplot 表达 基因 umap marker i_color 与相对表达色标 panel_embeddings.py draw_embeddings panel_embeddings.py embedding source_data/embedding_display.npz" data-project="myt1l_figure_aesthetic" data-category="表达图" data-source="inputs">
+<a class="tile" href="myt1l_figure_aesthetic/panel-I.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/I.thumb.png" alt="Myt1l 归一化表达 · Panel I" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel I</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>Myt1l 归一化表达</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-I.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/I.pdf" download="myt1l_figure_aesthetic-I.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-I" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 胚胎脑单核图 myt1l_figure_aesthetic panel j 细胞亚群比例与周期分布 条形图 bar 柱状图 亚群、基因型、比例、标准化值与周期分组 panel_j.py draw_panel_j" data-project="myt1l_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="myt1l_figure_aesthetic/panel-J.html">
+<div class="tile-plot"><img src="myt1l_figure_aesthetic/panels/J.thumb.png" alt="细胞亚群比例与周期分布 · Panel J" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel J</b><span>MYT1L 胚胎脑单核图</span></div>
+<h3>细胞亚群比例与周期分布</h3></a>
+<div class="tile-links"><a href="myt1l_figure_aesthetic/panel-J.html">图与代码</a><a href="myt1l_figure_aesthetic/panels/J.pdf" download="myt1l_figure_aesthetic-J.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="myt1l_figure_aesthetic-J" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 神经元图 myt1l_neuron_figure_aesthetic panel a 神经元亚群与基因型 嵌入图 umap tsne 降维 聚类 细胞注释 scatter 细胞簇显示点及基因型图例 panel_embeddings.py draw_panel_a panel_embeddings.py points source_data/display_geometry.npz" data-project="myt1l_neuron_figure_aesthetic" data-category="嵌入图" data-source="inputs">
+<a class="tile" href="myt1l_neuron_figure_aesthetic/panel-A.html">
+<div class="tile-plot"><img src="myt1l_neuron_figure_aesthetic/panels/A.thumb.png" alt="神经元亚群与基因型 · Panel A" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel A</b><span>MYT1L 神经元图</span></div>
+<h3>神经元亚群与基因型</h3></a>
+<div class="tile-links"><a href="myt1l_neuron_figure_aesthetic/panel-A.html">图与代码</a><a href="myt1l_neuron_figure_aesthetic/panels/A.pdf" download="myt1l_neuron_figure_aesthetic-A.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_neuron_figure_aesthetic-A" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 神经元图 myt1l_neuron_figure_aesthetic panel b 细胞核、基因数与差异基因 条形图 bar 柱状图 亚群、计数、比例和差异基因个数 panel_b.py draw_panel_b source_data/panel_b_display.json" data-project="myt1l_neuron_figure_aesthetic" data-category="条形图" data-source="inputs">
+<a class="tile" href="myt1l_neuron_figure_aesthetic/panel-B.html">
+<div class="tile-plot"><img src="myt1l_neuron_figure_aesthetic/panels/B.thumb.png" alt="细胞核、基因数与差异基因 · Panel B" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel B</b><span>MYT1L 神经元图</span></div>
+<h3>细胞核、基因数与差异基因</h3></a>
+<div class="tile-links"><a href="myt1l_neuron_figure_aesthetic/panel-B.html">图与代码</a><a href="myt1l_neuron_figure_aesthetic/panels/B.pdf" download="myt1l_neuron_figure_aesthetic-B.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_neuron_figure_aesthetic-B" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 神经元图 myt1l_neuron_figure_aesthetic panel c myt1l 激活基因的 go 富集 气泡图 dotplot bubble 点图 go 条目、神经元亚型、generatio 和校正 p 值 panel_go.py draw_panel_c panel_go.py _dotplot panel_go.py _legends source_data/panel_c_go.csv" data-project="myt1l_neuron_figure_aesthetic" data-category="气泡图" data-source="inputs">
+<a class="tile" href="myt1l_neuron_figure_aesthetic/panel-C.html">
+<div class="tile-plot"><img src="myt1l_neuron_figure_aesthetic/panels/C.thumb.png" alt="MYT1L 激活基因的 GO 富集 · Panel C" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel C</b><span>MYT1L 神经元图</span></div>
+<h3>MYT1L 激活基因的 GO 富集</h3></a>
+<div class="tile-links"><a href="myt1l_neuron_figure_aesthetic/panel-C.html">图与代码</a><a href="myt1l_neuron_figure_aesthetic/panels/C.pdf" download="myt1l_neuron_figure_aesthetic-C.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_neuron_figure_aesthetic-C" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 神经元图 myt1l_neuron_figure_aesthetic panel d myt1l 抑制基因的 go 富集 气泡图 dotplot bubble 点图 go 条目、神经元亚型、generatio 和校正 p 值 panel_go.py draw_panel_d panel_go.py _dotplot panel_go.py _legends source_data/panel_d_go.csv" data-project="myt1l_neuron_figure_aesthetic" data-category="气泡图" data-source="inputs">
+<a class="tile" href="myt1l_neuron_figure_aesthetic/panel-D.html">
+<div class="tile-plot"><img src="myt1l_neuron_figure_aesthetic/panels/D.thumb.png" alt="MYT1L 抑制基因的 GO 富集 · Panel D" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel D</b><span>MYT1L 神经元图</span></div>
+<h3>MYT1L 抑制基因的 GO 富集</h3></a>
+<div class="tile-links"><a href="myt1l_neuron_figure_aesthetic/panel-D.html">图与代码</a><a href="myt1l_neuron_figure_aesthetic/panels/D.pdf" download="myt1l_neuron_figure_aesthetic-D.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_neuron_figure_aesthetic-D" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 神经元图 myt1l_neuron_figure_aesthetic panel f 不同亚群的拟时序分布 箱线图 boxplot 箱形图 pseudotime 轨迹 各组上下须、四分位数与中位数 panel_trajectory.py draw_panel_f source_data/panel_f_box_estimates.csv" data-project="myt1l_neuron_figure_aesthetic" data-category="箱线图" data-source="inputs">
+<a class="tile" href="myt1l_neuron_figure_aesthetic/panel-F.html">
+<div class="tile-plot"><img src="myt1l_neuron_figure_aesthetic/panels/F.thumb.png" alt="不同亚群的拟时序分布 · Panel F" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel F</b><span>MYT1L 神经元图</span></div>
+<h3>不同亚群的拟时序分布</h3></a>
+<div class="tile-links"><a href="myt1l_neuron_figure_aesthetic/panel-F.html">图与代码</a><a href="myt1l_neuron_figure_aesthetic/panels/F.pdf" download="myt1l_neuron_figure_aesthetic-F.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_neuron_figure_aesthetic-F" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="myt1l 神经元图 myt1l_neuron_figure_aesthetic panel g 神经元拟时序趋势 信号曲线 折线图 line profile pseudotime 轨迹 两组轨迹的横坐标与曲线值 panel_trajectory.py draw_panel_g panel_trajectory.py _draw_curve source_data/panel_g_im_l2_4_curve.csv source_data/panel_g_im_exn1_curve.csv" data-project="myt1l_neuron_figure_aesthetic" data-category="信号曲线" data-source="inputs">
+<a class="tile" href="myt1l_neuron_figure_aesthetic/panel-G.html">
+<div class="tile-plot"><img src="myt1l_neuron_figure_aesthetic/panels/G.thumb.png" alt="神经元拟时序趋势 · Panel G" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel G</b><span>MYT1L 神经元图</span></div>
+<h3>神经元拟时序趋势</h3></a>
+<div class="tile-links"><a href="myt1l_neuron_figure_aesthetic/panel-G.html">图与代码</a><a href="myt1l_neuron_figure_aesthetic/panels/G.pdf" download="myt1l_neuron_figure_aesthetic-G.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="myt1l_neuron_figure_aesthetic-G" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="单细胞画图样式模板 singlecell_style panel a 淋巴细胞分群与标记基因 嵌入图 umap tsne 降维 聚类 细胞注释 scatter lymphoid 细胞表、标签、调色板和 features fig1.py plot_embedding fig1.py plot_feature_strip fig1.py draw_feature" data-project="singlecell_style" data-category="嵌入图" data-source="included">
+<a class="tile" href="singlecell_style/panel-a.html">
+<div class="tile-plot"><img src="singlecell_style/panels/a.thumb.png" alt="淋巴细胞分群与标记基因 · Panel a" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel a</b><span>单细胞画图样式模板</span></div>
+<h3>淋巴细胞分群与标记基因</h3></a>
+<div class="tile-links"><a href="singlecell_style/panel-a.html">图与代码</a><a href="singlecell_style/panels/a.pdf" download="singlecell_style-a.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="singlecell_style-a" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="单细胞画图样式模板 singlecell_style panel b 淋巴细胞亚群组成 堆叠柱图 stacked bar 细胞比例 组成 柱状图 lymphoid 的样本分组和各簇比例 fig1.py plot_abundance fig1.py sample_proportions" data-project="singlecell_style" data-category="堆叠柱图" data-source="included">
+<a class="tile" href="singlecell_style/panel-b.html">
+<div class="tile-plot"><img src="singlecell_style/panels/b.thumb.png" alt="淋巴细胞亚群组成 · Panel b" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel b</b><span>单细胞画图样式模板</span></div>
+<h3>淋巴细胞亚群组成</h3></a>
+<div class="tile-links"><a href="singlecell_style/panel-b.html">图与代码</a><a href="singlecell_style/panels/b.pdf" download="singlecell_style-b.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="singlecell_style-b" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="单细胞画图样式模板 singlecell_style panel d 髓系细胞分群与标记基因 嵌入图 umap tsne 降维 聚类 细胞注释 scatter myeloid 细胞表、标签、调色板和 features fig1.py plot_embedding fig1.py plot_feature_strip fig1.py draw_feature" data-project="singlecell_style" data-category="嵌入图" data-source="included">
+<a class="tile" href="singlecell_style/panel-d.html">
+<div class="tile-plot"><img src="singlecell_style/panels/d.thumb.png" alt="髓系细胞分群与标记基因 · Panel d" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel d</b><span>单细胞画图样式模板</span></div>
+<h3>髓系细胞分群与标记基因</h3></a>
+<div class="tile-links"><a href="singlecell_style/panel-d.html">图与代码</a><a href="singlecell_style/panels/d.pdf" download="singlecell_style-d.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="singlecell_style-d" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="单细胞画图样式模板 singlecell_style panel e 髓系亚群局部表达 表达图 featureplot 表达 基因 umap marker myeloid 的 detail_features 与亚群坐标 fig1.py plot_detail_features fig1.py draw_feature" data-project="singlecell_style" data-category="表达图" data-source="included">
+<a class="tile" href="singlecell_style/panel-e.html">
+<div class="tile-plot"><img src="singlecell_style/panels/e.thumb.png" alt="髓系亚群局部表达 · Panel e" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel e</b><span>单细胞画图样式模板</span></div>
+<h3>髓系亚群局部表达</h3></a>
+<div class="tile-links"><a href="singlecell_style/panel-e.html">图与代码</a><a href="singlecell_style/panels/e.pdf" download="singlecell_style-e.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="singlecell_style-e" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="单细胞画图样式模板 singlecell_style panel f 髓系细胞亚群组成 堆叠柱图 stacked bar 细胞比例 组成 柱状图 myeloid 的样本分组和各簇比例 fig1.py plot_abundance fig1.py sample_proportions" data-project="singlecell_style" data-category="堆叠柱图" data-source="included">
+<a class="tile" href="singlecell_style/panel-f.html">
+<div class="tile-plot"><img src="singlecell_style/panels/f.thumb.png" alt="髓系细胞亚群组成 · Panel f" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel f</b><span>单细胞画图样式模板</span></div>
+<h3>髓系细胞亚群组成</h3></a>
+<div class="tile-links"><a href="singlecell_style/panel-f.html">图与代码</a><a href="singlecell_style/panels/f.pdf" download="singlecell_style-f.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="singlecell_style-f" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="单细胞画图样式模板 singlecell_style panel g 髓系细胞功能评分 小提琴图 violin vlnplot myeloid 的 signature、cluster、group 和 score fig1.py plot_scores" data-project="singlecell_style" data-category="小提琴图" data-source="included">
+<a class="tile" href="singlecell_style/panel-g.html">
+<div class="tile-plot"><img src="singlecell_style/panels/g.thumb.png" alt="髓系细胞功能评分 · Panel g" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel g</b><span>单细胞画图样式模板</span></div>
+<h3>髓系细胞功能评分</h3></a>
+<div class="tile-links"><a href="singlecell_style/panel-g.html">图与代码</a><a href="singlecell_style/panels/g.pdf" download="singlecell_style-g.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="singlecell_style-g" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel a 上下调基因与 gpx4 标记 火山图 volcano 差异基因 deg volcano_data() 的倍数变化和显著性坐标 panel_discovery.py draw_volcano" data-project="zbtb10_figure_aesthetic" data-category="火山图" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-A.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/A.thumb.png" alt="上下调基因与 GPX4 标记 · Panel A" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel A</b><span>ZBTB10 多面板图</span></div>
+<h3>上下调基因与 GPX4 标记</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-A.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/A.pdf" download="zbtb10_figure_aesthetic-A.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-A" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel c igg 与 zbtb10 信号 热图 heatmap 聚类 heatmap_data() 的两组 tss 信号 panel_discovery.py draw_heatmaps" data-project="zbtb10_figure_aesthetic" data-category="热图" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-C.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/C.thumb.png" alt="IgG 与 ZBTB10 信号 · Panel C" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel C</b><span>ZBTB10 多面板图</span></div>
+<h3>IgG 与 ZBTB10 信号</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-C.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/C.pdf" download="zbtb10_figure_aesthetic-C.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-C" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel d ferrdb、cut&amp;tag 与 rna-seq 韦恩图 venn 交集 三组基因的区域计数与交集标签 panel_overlap_track.py draw_overlap_track" data-project="zbtb10_figure_aesthetic" data-category="韦恩图" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-D.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/D.thumb.png" alt="FerrDb、CUT&amp;Tag 与 RNA-seq · Panel D" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel D</b><span>ZBTB10 多面板图</span></div>
+<h3>FerrDb、CUT&amp;Tag 与 RNA-seq</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-D.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/D.pdf" download="zbtb10_figure_aesthetic-D.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-D" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel e gpx4 位点与结合信号 基因组轨道 genome track 浏览器 基因坐标、信号和转录本模型 panel_overlap_track.py draw_overlap_track" data-project="zbtb10_figure_aesthetic" data-category="基因组轨道" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-E.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/E.thumb.png" alt="GPX4 位点与结合信号 · Panel E" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel E</b><span>ZBTB10 多面板图</span></div>
+<h3>GPX4 位点与结合信号</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-E.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/E.pdf" download="zbtb10_figure_aesthetic-E.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-E" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel f ip 与 igg 富集量 条形图 bar 柱状图 replicates 中 f 组的重复值 panel_validation.py draw_validation" data-project="zbtb10_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-F.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/F.thumb.png" alt="IP 与 IgG 富集量 · Panel F" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel F</b><span>ZBTB10 多面板图</span></div>
+<h3>IP 与 IgG 富集量</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-F.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/F.pdf" download="zbtb10_figure_aesthetic-F.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-F" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel g 过表达组报告基因活性 条形图 bar 柱状图 replicates 中 g 组的重复值 panel_validation.py draw_validation" data-project="zbtb10_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-G.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/G.thumb.png" alt="过表达组报告基因活性 · Panel G" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel G</b><span>ZBTB10 多面板图</span></div>
+<h3>过表达组报告基因活性</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-G.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/G.pdf" download="zbtb10_figure_aesthetic-G.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-G" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel h 敲低组报告基因活性 条形图 bar 柱状图 replicates 中 h 组的重复值 panel_validation.py draw_validation" data-project="zbtb10_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-H.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/H.thumb.png" alt="敲低组报告基因活性 · Panel H" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel H</b><span>ZBTB10 多面板图</span></div>
+<h3>敲低组报告基因活性</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-H.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/H.pdf" download="zbtb10_figure_aesthetic-H.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-H" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel i 启动子突变与报告基因活性 条形图 bar 柱状图 启动子序列示意、构建体和各组活性 panel_promoter.py _schematic panel_promoter.py _reporter" data-project="zbtb10_figure_aesthetic" data-category="条形图" data-source="included">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-I.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/I.thumb.png" alt="启动子突变与报告基因活性 · Panel I" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel I</b><span>ZBTB10 多面板图</span></div>
+<h3>启动子突变与报告基因活性</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-I.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/I.pdf" download="zbtb10_figure_aesthetic-I.pdf">PDF</a><span class="availability">包内示例</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-I" aria-pressed="false">☆ 收藏</button></div></li><li class="entry panel-entry" data-query="zbtb10 多面板图 zbtb10_figure_aesthetic panel j 铁死亡相关蛋白条带 蛋白印迹 western blot wb 参考条带图位、蛋白名称和分子量 panel_promoter.py _blot assets/reference.png" data-project="zbtb10_figure_aesthetic" data-category="蛋白印迹" data-source="inputs">
+<a class="tile" href="zbtb10_figure_aesthetic/panel-J.html">
+<div class="tile-plot"><img src="zbtb10_figure_aesthetic/panels/J.thumb.png" alt="铁死亡相关蛋白条带 · Panel J" loading="lazy" decoding="async"></div>
+<div class="tile-meta"><b class="number">Panel J</b><span>ZBTB10 多面板图</span></div>
+<h3>铁死亡相关蛋白条带</h3></a>
+<div class="tile-links"><a href="zbtb10_figure_aesthetic/panel-J.html">图与代码</a><a href="zbtb10_figure_aesthetic/panels/J.pdf" download="zbtb10_figure_aesthetic-J.pdf">PDF</a><span class="availability">需补输入</span><button class="star" type="button" data-save="zbtb10_figure_aesthetic-J" aria-pressed="false">☆ 收藏</button></div></li></ul></section>
+<section class="detail-block" id="bundles"><h2>按套下载</h2>
+<p>每套 ZIP 含分图脚本、整图源码与配置。需要补充的输入已逐图列出。</p>
+<ul class="bundle-list"><li><a href="adipose_figure_aesthetic/index.html">脂肪组织多面板图</a><span>5 个分图</span><a href="downloads/adipose_figure_aesthetic-panels.zip" download>下载 ZIP</a></li><li><a href="atf4_figure_aesthetic/index.html">ATF4 多面板图</a><span>13 个分图</span><a href="downloads/atf4_figure_aesthetic-panels.zip" download>下载 ZIP</a></li><li><a href="brain_cell_figure_aesthetic/index.html">脑细胞单细胞图</a><span>4 个分图</span><a href="downloads/brain_cell_figure_aesthetic-panels.zip" download>下载 ZIP</a></li><li><a href="clustered_heatmap_aesthetic/index.html">四区聚类热图</a><span>4 个分图</span><a href="downloads/clustered_heatmap_aesthetic-panels.zip" download>下载 ZIP</a></li><li><a href="cns_figure_aesthetic/index.html">CNS 单细胞综合图</a><span>5 个分图</span><a href="downloads/cns_figure_aesthetic-panels.zip" download>下载 ZIP</a></li><li><a href="fabp7_organoid_figure/index.html">FABP7 类脑器官图</a><span>12 个分图</span><a href="downloads/fabp7_organoid_figure-panels.zip" download>下载 ZIP</a></li><li><a href="h3k36me3_figure_aesthetic/index.html">H3K36me3 多面板图</a><span>11 个分图</span><a href="downloads/h3k36me3_figure_aesthetic-panels.zip" download>下载 ZIP</a></li><li><a href="myt1l_figure_aesthetic/index.html">MYT1L 胚胎脑单核图</a><span>10 个分图</span><a href="downloads/myt1l_figure_aesthetic-panels.zip" download>下载 ZIP</a></li><li><a href="myt1l_neuron_figure_aesthetic/index.html">MYT1L 神经元图</a><span>7 个分图</span><a href="downloads/myt1l_neuron_figure_aesthetic-panels.zip" download>下载 ZIP</a></li><li><a href="singlecell_style/index.html">单细胞画图样式模板</a><span>7 个分图</span><a href="downloads/singlecell_style-panels.zip" download>下载 ZIP</a></li><li><a href="zbtb10_figure_aesthetic/index.html">ZBTB10 多面板图</a><span>10 个分图</span><a href="downloads/zbtb10_figure_aesthetic-panels.zip" download>下载 ZIP</a></li></ul></section></main>
 <footer class="frame footer">
 <span>CNS 模板来自 Haao-sys 的既有复现库。</span>
 <nav aria-label="资料来源"><a href="../index.html">SciDraw 原图与源码</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">本站仓库</a></nav></footer>

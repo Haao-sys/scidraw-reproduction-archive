@@ -1,0 +1,89 @@
+﻿模板	分图	标题	图型	运行条件	需补充输入	替换内容	来源	链接
+脂肪组织多面板图	a	队列特征与测序方法	矩阵	包内示例		队列、组织来源、年龄、BMI、测序方法与整合指标	panel_a.py L32–276	https://haao-sys.github.io/scidraw-reproduction-archive/cns/adipose_figure_aesthetic/panel-a.html
+脂肪组织多面板图	b	细胞亚群关联网络	网络图	包内示例		节点、分类、坐标、节点大小和边	panel_b.py L130–190	https://haao-sys.github.io/scidraw-reproduction-archive/cns/adipose_figure_aesthetic/panel-b.html
+脂肪组织多面板图	c	不同测序方法的细胞比例	条形图	包内示例		按细胞类型和测序方法分组的样本比例	Fig1.py L98–117	https://haao-sys.github.io/scidraw-reproduction-archive/cns/adipose_figure_aesthetic/panel-c.html
+脂肪组织多面板图	d	不同脂肪部位的细胞比例	条形图	包内示例		按细胞类型和组织部位分组的样本比例	Fig1.py L120–144	https://haao-sys.github.io/scidraw-reproduction-archive/cns/adipose_figure_aesthetic/panel-d.html
+脂肪组织多面板图	e	整合方法的 kBET 与 ARI	雷达图	包内示例		RADAR_DATA 中的分层方式、方法与五个维度	Fig1.py L193–259	https://haao-sys.github.io/scidraw-reproduction-archive/cns/adipose_figure_aesthetic/panel-e.html
+ATF4 多面板图	a	基因型分布	嵌入图	需补输入	source_data/top_display_geometry.npz	a_xy 与 a_rgb 二维坐标和颜色	panel_top.py L80–148	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-a.html
+ATF4 多面板图	b	细胞亚群标注	嵌入图	需补输入	source_data/top_display_geometry.npz	b_xy、b_rgb、簇名称与引线	panel_top.py L80–148	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-b.html
+ATF4 多面板图	c	标记基因表达分布	小提琴图	需补输入	source_data/top_display_geometry.npz	13 个基因、20 类细胞与表达轮廓	panel_top.py L80–148	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-c.html
+ATF4 多面板图	d	未折叠蛋白反应 UPR	小提琴图	需补输入	source_data/violin_image_outlines.npz	d 组轮廓及 UPR 分数范围	panel_violins.py L100–131	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-d.html
+ATF4 多面板图	e	整合应激反应 ISR	小提琴图	需补输入	source_data/violin_image_outlines.npz	e 组轮廓及 ISR 分数范围	panel_violins.py L100–131	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-e.html
+ATF4 多面板图	f	DNA 损伤反应 DDR	小提琴图	需补输入	source_data/violin_image_outlines.npz	f 组轮廓及 DDR 分数范围	panel_violins.py L100–131	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-f.html
+ATF4 多面板图	g	氨基酸转运 AAT	小提琴图	需补输入	source_data/violin_image_outlines.npz	g 组轮廓及氨基酸转运分数	panel_violins.py L100–131	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-g.html
+ATF4 多面板图	h	过氧化物酶活性 PACT	小提琴图	需补输入	source_data/violin_image_outlines.npz	h 组轮廓及过氧化物酶活性分数	panel_violins.py L100–131	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-h.html
+ATF4 多面板图	i	NRF2 靶基因评分	小提琴图	需补输入	source_data/violin_image_outlines.npz	i 组轮廓及 NRF2 target 分数	panel_violins.py L100–131	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-i.html
+ATF4 多面板图	j	激活与抑制通路的 GO 富集	气泡图	包内示例		GO_TERMS、基因比例、基因数与校正 P 值	panel_bottom.py L28–75	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-j.html
+ATF4 多面板图	k	基因功能模块网络	网络图	需补输入	source_data/reference.png	NODE_SPEC、HUBS 与节点颜色	panel_network.py L147–188	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-k.html
+ATF4 多面板图	l	差异表达与基因标注	火山图	需补输入	source_data/volcano_display_pixels.csv	展示点、分组颜色与标注位置	panel_bottom.py L106–144	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-l.html
+ATF4 多面板图	m	两组基因表达与检出比例	气泡图	包内示例		基因名称、表达均值与阳性比例	panel_bottom.py L146–175	https://haao-sys.github.io/scidraw-reproduction-archive/cns/atf4_figure_aesthetic/panel-m.html
+脑细胞单细胞图	A	脑细胞类型与簇标注	嵌入图	需补输入	source_data/embedding_demo.npz	xy、cell_type 与 cell_types	Fig1.py L89–151	https://haao-sys.github.io/scidraw-reproduction-archive/cns/brain_cell_figure_aesthetic/panel-A.html
+脑细胞单细胞图	B	七类脑细胞的 marker 表达	气泡图	包内示例		marker_demo.csv 中的表达比例和平均表达量	panel_quant.py L171–232	https://haao-sys.github.io/scidraw-reproduction-archive/cns/brain_cell_figure_aesthetic/panel-B.html
+脑细胞单细胞图	C	六个 marker 的空间分布	表达图	需补输入	source_data/embedding_demo.npz	xy、expression、genes 与 vmax	Fig1.py L154–176	https://haao-sys.github.io/scidraw-reproduction-archive/cns/brain_cell_figure_aesthetic/panel-C.html
+脑细胞单细胞图	D	Control 与 AD 细胞组成	堆叠柱图	包内示例		composition_demo.csv 中各组样本的细胞组成	panel_quant.py L235–285	https://haao-sys.github.io/scidraw-reproduction-archive/cns/brain_cell_figure_aesthetic/panel-D.html
+四区聚类热图	B1	下调基因 · Inter vs Low	热图	需补输入	source_data/image_estimates.csv source_data/palette.json source_data/dendrogram_traces.json	down_inter_low 矩阵、行树与 log₂FC 色标	Fig1.py L158–187	https://haao-sys.github.io/scidraw-reproduction-archive/cns/clustered_heatmap_aesthetic/panel-B1.html
+四区聚类热图	B2	下调基因 · High vs Inter	热图	需补输入	source_data/image_estimates.csv source_data/palette.json source_data/dendrogram_traces.json	down_high_inter 矩阵、行树与 log₂FC 色标	Fig1.py L158–187	https://haao-sys.github.io/scidraw-reproduction-archive/cns/clustered_heatmap_aesthetic/panel-B2.html
+四区聚类热图	B3	上调基因 · Inter vs Low	热图	需补输入	source_data/image_estimates.csv source_data/palette.json source_data/dendrogram_traces.json	up_inter_low 矩阵、行树与 log₂FC 色标	Fig1.py L158–187	https://haao-sys.github.io/scidraw-reproduction-archive/cns/clustered_heatmap_aesthetic/panel-B3.html
+四区聚类热图	B4	上调基因 · High vs Inter	热图	需补输入	source_data/image_estimates.csv source_data/palette.json source_data/dendrogram_traces.json	up_high_inter 矩阵、行树与 log₂FC 色标	Fig1.py L158–187	https://haao-sys.github.io/scidraw-reproduction-archive/cns/clustered_heatmap_aesthetic/panel-B4.html
+CNS 单细胞综合图	D	治疗前后免疫细胞比例	箱线图	包内示例		d_box_data() 中四类细胞的样本比例	figure_layout.py L143–168	https://haao-sys.github.io/scidraw-reproduction-archive/cns/cns_figure_aesthetic/panel-D.html
+CNS 单细胞综合图	E	配对样本组成与临床注释	堆叠柱图	包内示例		e_composition_data() 中的组成与分层轨道	figure_layout.py L234–313	https://haao-sys.github.io/scidraw-reproduction-archive/cns/cns_figure_aesthetic/panel-E.html
+CNS 单细胞综合图	F	免疫细胞分群	嵌入图	包内示例		f_embedding_data() 的二维坐标和细胞名称	figure_layout.py L316–338	https://haao-sys.github.io/scidraw-reproduction-archive/cns/cns_figure_aesthetic/panel-F.html
+CNS 单细胞综合图	G	治疗组与免疫亚群	箱线图	包内示例		g_box_data() 中八个亚群的分组数值	figure_layout.py L341–364	https://haao-sys.github.io/scidraw-reproduction-archive/cns/cns_figure_aesthetic/panel-G.html
+CNS 单细胞综合图	H	预测指数与治疗指数	排序点图	包内示例		h_index_data() 中治疗、细胞类型和指数	figure_layout.py L171–219	https://haao-sys.github.io/scidraw-reproduction-archive/cns/cns_figure_aesthetic/panel-H.html
+FABP7 类脑器官图	A	类脑器官与单细胞测序	流程图	需补输入	Figure_data.xlsx images/	A_clusters、Captions、Images	panels_expression.py L17–36	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-A.html
+FABP7 类脑器官图	B	类脑器官细胞分群	嵌入图	需补输入	Figure_data.xlsx images/	B_UMAP 与 Cell_types	panels_expression.py L39–75	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-B.html
+FABP7 类脑器官图	C	敲低组差异基因分布	差异散点图	需补输入	Figure_data.xlsx images/	C_DEG 中的 cell_type、gene、log2FC、label	panels_expression.py L89–137	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-C.html
+FABP7 类脑器官图	D	细胞类型与标记基因	气泡图	需补输入	Figure_data.xlsx images/	D_markers 中的 log2FC 和 neglog10_FDR	panels_expression.py L140–176	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-D.html
+FABP7 类脑器官图	E	SFARI 基因与差异基因交集	韦恩图	需补输入	Figure_data.xlsx images/	E_counts 中七个互斥区域的计数	panels_expression.py L179–193	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-E.html
+FABP7 类脑器官图	F	差异基因与评分基因交叠	气泡图	需补输入	Figure_data.xlsx images/	F_overlap 中的 log2FC 和 neglog10_FDR	panels_expression.py L140–176	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-F.html
+FABP7 类脑器官图	G	下调基因的 GO 富集	气泡图	需补输入	Figure_data.xlsx images/	G_GO 中的 term、gene_ratio、gene_count、p_value	panels_expression.py L196–221	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-G.html
+FABP7 类脑器官图	H	对照与 ASD 类脑器官	流程图	需补输入	Figure_data.xlsx images/	Captions 与 Images 中的 H 组图位	panels_validation.py L10–21	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-H.html
+FABP7 类脑器官图	I	GFP 纤维分割与长度	显微图与定量	需补输入	Figure_data.xlsx images/	Images、Measurements、Samples、Charts 的 I 组	panels_validation.py L30–68	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-I.html
+FABP7 类脑器官图	J	NESTIN 与纤维长度	显微图与定量	需补输入	Figure_data.xlsx images/	Images、Measurements、Samples、Charts 的 J 组	panels_validation.py L30–68	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-J.html
+FABP7 类脑器官图	K	SOX2 与 Ki67 共标	显微图与定量	需补输入	Figure_data.xlsx images/	Images、Measurements、Samples、Charts 的 K 组	panels_validation.py L30–68	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-K.html
+FABP7 类脑器官图	L	SOX2 与 TBR1 共标	显微图与定量	需补输入	Figure_data.xlsx images/	Images、Measurements、Samples、Charts 的 L 组	panels_validation.py L30–68	https://haao-sys.github.io/scidraw-reproduction-archive/cns/fabp7_organoid_figure/panel-L.html
+H3K36me3 多面板图	a	CUT&Tag · Abcam	信号曲线	包内示例		profile_curves() 的 WT、Setd2 KO 和 IgG 信号	Fig1.py L157–168	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-a.html
+H3K36me3 多面板图	b	WT、Setd2 KO 与 IgG	热图	包内示例		heat_data() 的三组排序信号	Fig1.py L192–210	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-b.html
+H3K36me3 多面板图	c	CUT&Tag · Active Motif	信号曲线	包内示例		profile_curves() 中的 active 信号	Fig1.py L157–168	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-c.html
+H3K36me3 多面板图	d	组蛋白修饰与表达量	热图	包内示例		三组修饰信号与 Expression 色带	Fig1.py L213–241	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-d.html
+H3K36me3 多面板图	e	N-ChIP-Rx 信号	信号曲线	包内示例		profile_curves() 中的 chiprx 信号	Fig1.py L157–168	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-e.html
+H3K36me3 多面板图	f	X-ChIP-Rx 信号	信号曲线	包内示例		profile_curves() 中的 xchiprx 信号	Fig1.py L157–168	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-f.html
+H3K36me3 多面板图	g	Cul1、Tra2a 与 Gars 位点	基因组轨道	包内示例		draw_tracks() 中的坐标、信号与基因模型	Fig1.py L290–296	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-g.html
+H3K36me3 多面板图	h	抗体标记与建库示意	流程图	包内示例		workflow() 中的图形和文字	Fig1.py L308–345	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-h.html
+H3K36me3 多面板图	i	处理组 Pol II 密度	信号曲线	包内示例		各处理组沿 TSS 至 TES 的 Pol II 信号	Fig1.py L157–168	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-i.html
+H3K36me3 多面板图	j	处理组 H3K36me3 密度	信号曲线	包内示例		各处理组沿 TSS 至 TES 的 H3K36me3 信号	Fig1.py L157–168	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-j.html
+H3K36me3 多面板图	k	处理组与基因组位点	基因组轨道	包内示例		按处理分组的位点与多层信号轨道	Fig1.py L299–305	https://haao-sys.github.io/scidraw-reproduction-archive/cns/h3k36me3_figure_aesthetic/panel-k.html
+MYT1L 胚胎脑单核图	A	胚胎脑细胞核分离与分池	流程图	需补输入	source_data/reference.png	样本图标、反应板与条形码	panel_a.py L101–145	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-A.html
+MYT1L 胚胎脑单核图	B	细胞核数、基因数和 UMI	质控图	包内示例		各基因型的核计数与箱线统计	panel_qc.py L16–44	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-B.html
+MYT1L 胚胎脑单核图	C	单核转录组 UMAP	嵌入图	需补输入	source_data/embedding_display.npz	xy 与 color	panel_embeddings.py L27–65	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-C.html
+MYT1L 胚胎脑单核图	D	各基因型的细胞核数	条形图	包内示例		三个基因型的重复样本数值	panel_qc.py L46–56	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-D.html
+MYT1L 胚胎脑单核图	E	基因型混合度 iLISI	密度图	包内示例		混合度得分与频率	panel_qc.py L58–64	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-E.html
+MYT1L 胚胎脑单核图	F	四类细胞谱系	嵌入图	需补输入	source_data/embedding_display.npz	F_color 与分类图例	panel_embeddings.py L27–65	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-F.html
+MYT1L 胚胎脑单核图	G	祖细胞和神经元 marker	表达图	需补输入	source_data/embedding_display.npz	GENES 中八个基因的显示颜色	panel_embeddings.py L27–65	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-G.html
+MYT1L 胚胎脑单核图	H	细胞周期阶段	嵌入图	需补输入	source_data/embedding_display.npz	H_color 与各阶段配色	panel_embeddings.py L27–65	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-H.html
+MYT1L 胚胎脑单核图	I	Myt1l 归一化表达	表达图	需补输入	source_data/embedding_display.npz	I_color 与相对表达色标	panel_embeddings.py L27–65	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-I.html
+MYT1L 胚胎脑单核图	J	细胞亚群比例与周期分布	条形图	包内示例		亚群、基因型、比例、标准化值与周期分组	panel_j.py L113–207	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_figure_aesthetic/panel-J.html
+MYT1L 神经元图	A	神经元亚群与基因型	嵌入图	需补输入	source_data/display_geometry.npz	细胞簇显示点及基因型图例	panel_embeddings.py L26–40	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_neuron_figure_aesthetic/panel-A.html
+MYT1L 神经元图	B	细胞核、基因数与差异基因	条形图	需补输入	source_data/panel_b_display.json	亚群、计数、比例和差异基因个数	panel_b.py L48–141	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_neuron_figure_aesthetic/panel-B.html
+MYT1L 神经元图	C	MYT1L 激活基因的 GO 富集	气泡图	需补输入	source_data/panel_c_go.csv	GO 条目、神经元亚型、GeneRatio 和校正 P 值	panel_go.py L77–95	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_neuron_figure_aesthetic/panel-C.html
+MYT1L 神经元图	D	MYT1L 抑制基因的 GO 富集	气泡图	需补输入	source_data/panel_d_go.csv	GO 条目、神经元亚型、GeneRatio 和校正 P 值	panel_go.py L98–123	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_neuron_figure_aesthetic/panel-D.html
+MYT1L 神经元图	E	兴奋性神经元拟时序	嵌入图	需补输入	source_data/display_geometry.npz	轨迹坐标、拟时序色阶与放大区域	panel_embeddings.py L42–66	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_neuron_figure_aesthetic/panel-E.html
+MYT1L 神经元图	F	不同亚群的拟时序分布	箱线图	需补输入	source_data/panel_f_box_estimates.csv	各组上下须、四分位数与中位数	panel_trajectory.py L33–71	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_neuron_figure_aesthetic/panel-F.html
+MYT1L 神经元图	G	神经元拟时序趋势	信号曲线	需补输入	source_data/panel_g_im_l2_4_curve.csv source_data/panel_g_im_exn1_curve.csv	两组轨迹的横坐标与曲线值	panel_trajectory.py L101–115	https://haao-sys.github.io/scidraw-reproduction-archive/cns/myt1l_neuron_figure_aesthetic/panel-G.html
+单细胞画图样式模板	a	淋巴细胞分群与标记基因	嵌入图	包内示例		lymphoid 细胞表、标签、调色板和 features	Fig1.py L98–149	https://haao-sys.github.io/scidraw-reproduction-archive/cns/singlecell_style/panel-a.html
+单细胞画图样式模板	b	淋巴细胞亚群组成	堆叠柱图	包内示例		lymphoid 的样本分组和各簇比例	Fig1.py L196–225	https://haao-sys.github.io/scidraw-reproduction-archive/cns/singlecell_style/panel-b.html
+单细胞画图样式模板	c	淋巴细胞功能评分	小提琴图	包内示例		lymphoid 的 signature、cluster、group 和 score	Fig1.py L245–282	https://haao-sys.github.io/scidraw-reproduction-archive/cns/singlecell_style/panel-c.html
+单细胞画图样式模板	d	髓系细胞分群与标记基因	嵌入图	包内示例		myeloid 细胞表、标签、调色板和 features	Fig1.py L98–149	https://haao-sys.github.io/scidraw-reproduction-archive/cns/singlecell_style/panel-d.html
+单细胞画图样式模板	e	髓系亚群局部表达	表达图	包内示例		myeloid 的 detail_features 与亚群坐标	Fig1.py L285–300	https://haao-sys.github.io/scidraw-reproduction-archive/cns/singlecell_style/panel-e.html
+单细胞画图样式模板	f	髓系细胞亚群组成	堆叠柱图	包内示例		myeloid 的样本分组和各簇比例	Fig1.py L196–225	https://haao-sys.github.io/scidraw-reproduction-archive/cns/singlecell_style/panel-f.html
+单细胞画图样式模板	g	髓系细胞功能评分	小提琴图	包内示例		myeloid 的 signature、cluster、group 和 score	Fig1.py L245–282	https://haao-sys.github.io/scidraw-reproduction-archive/cns/singlecell_style/panel-g.html
+ZBTB10 多面板图	A	上下调基因与 GPX4 标记	火山图	包内示例		volcano_data() 的倍数变化和显著性坐标	panel_discovery.py L70–97	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-A.html
+ZBTB10 多面板图	B	GO 功能分类与富集程度	条形图	包内示例		BP、CC、MF 分组、校正 P 值和基因计数	panel_discovery.py L119–159	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-B.html
+ZBTB10 多面板图	C	IgG 与 ZBTB10 信号	热图	包内示例		heatmap_data() 的两组 TSS 信号	panel_discovery.py L186–215	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-C.html
+ZBTB10 多面板图	D	FerrDb、CUT&Tag 与 RNA-seq	韦恩图	包内示例		三组基因的区域计数与交集标签	panel_overlap_track.py L33–117	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-D.html
+ZBTB10 多面板图	E	GPX4 位点与结合信号	基因组轨道	包内示例		基因坐标、信号和转录本模型	panel_overlap_track.py L33–117	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-E.html
+ZBTB10 多面板图	F	IP 与 IgG 富集量	条形图	包内示例		REPLICATES 中 F 组的重复值	panel_validation.py L66–122	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-F.html
+ZBTB10 多面板图	G	过表达组报告基因活性	条形图	包内示例		REPLICATES 中 G 组的重复值	panel_validation.py L66–122	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-G.html
+ZBTB10 多面板图	H	敲低组报告基因活性	条形图	包内示例		REPLICATES 中 H 组的重复值	panel_validation.py L66–122	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-H.html
+ZBTB10 多面板图	I	启动子突变与报告基因活性	条形图	包内示例		启动子序列示意、构建体和各组活性	panel_promoter.py L17–68	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-I.html
+ZBTB10 多面板图	J	铁死亡相关蛋白条带	蛋白印迹	需补输入	assets/reference.png	参考条带图位、蛋白名称和分子量	panel_promoter.py L130–165	https://haao-sys.github.io/scidraw-reproduction-archive/cns/zbtb10_figure_aesthetic/panel-J.html

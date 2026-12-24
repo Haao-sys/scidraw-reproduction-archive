@@ -1,0 +1,378 @@
+{
+  "note": "显示点与轮廓来自参考图估读，网络连线为示意。",
+  "items": [
+    {
+      "id": "a",
+      "title": "基因型分布",
+      "kind": "嵌入图",
+      "edit": "a_xy 与 a_rgb 二维坐标和颜色",
+      "inputs": [
+        "source_data/top_display_geometry.npz"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "panel_top.py",
+          "name": "draw_top",
+          "start": 80,
+          "end": 148
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        730,
+        886
+      ],
+      "sha256": {
+        "export_a.py": "0d0e7a2b9c3677d2033c2c2fdfed4bef7d3a94de699952d7d3e8e79c06e40c0d",
+        "a.png": "7f71de4891084b17127d10b55ebd039550ff95774cdd3b8e04d712af2ee12fff",
+        "a.thumb.png": "e1110e945418b4a86e4d2008b72d7823bffb468615ef73abd6a7343ca1e1d9fb",
+        "a.pdf": "c558bbe7bbb94767550ecf156bc54626561c21cfa71d48c83a2255e66d384fff"
+      }
+    },
+    {
+      "id": "b",
+      "title": "细胞亚群标注",
+      "kind": "嵌入图",
+      "edit": "b_xy、b_rgb、簇名称与引线",
+      "inputs": [
+        "source_data/top_display_geometry.npz"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "panel_top.py",
+          "name": "draw_top",
+          "start": 80,
+          "end": 148
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        748,
+        886
+      ],
+      "sha256": {
+        "export_b.py": "52e41b851fc768420f97221e4ec74489cc758b57994e68c15c39199827b27f61",
+        "b.png": "036f979ec342663b8842cc8404fc768937d09d1d5c139436131bd9bcac9da1d3",
+        "b.thumb.png": "3ae8e5a98a3cdc7a6268bc2c039efdde10643bdd06840ba1c4032f3ace7e3e0d",
+        "b.pdf": "a1be78c142473d6cd0cf6dd7ce7dc8b7a2440ba9f038d725a41ea31bfdf1c478"
+      }
+    },
+    {
+      "id": "c",
+      "title": "标记基因表达分布",
+      "kind": "小提琴图",
+      "edit": "13 个基因、20 类细胞与表达轮廓",
+      "inputs": [
+        "source_data/top_display_geometry.npz"
+      ],
+      "terms": "violin vlnplot",
+      "refs": [
+        {
+          "file": "panel_top.py",
+          "name": "draw_top",
+          "start": 80,
+          "end": 148
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1174,
+        886
+      ],
+      "sha256": {
+        "export_c.py": "1ece4ef3ee7398d453d80df57191dd983f1659cd6746a956b1d9c6f9a1c200d9",
+        "c.png": "983337e21016643fe8db10999e8a2a6d54412c5b63a71cc9ce5d70b677e1fa2b",
+        "c.thumb.png": "2bca9c64c979ddc4ea4f4c99dace78673d97e6ada10d9121c9b823f32452c456",
+        "c.pdf": "71a806bc0433f0d7002271606ba762d7f6795a9eb4948d993071ae707d1990d9"
+      }
+    },
+    {
+      "id": "d",
+      "title": "未折叠蛋白反应 UPR",
+      "kind": "小提琴图",
+      "edit": "d 组轮廓及 UPR 分数范围",
+      "inputs": [
+        "source_data/violin_image_outlines.npz"
+      ],
+      "terms": "violin vlnplot",
+      "refs": [
+        {
+          "file": "panel_violins.py",
+          "name": "draw_violins",
+          "start": 100,
+          "end": 131
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        870,
+        470
+      ],
+      "sha256": {
+        "export_d.py": "6a5d010c3e9879d69242ad4cc71339dfb7d4255fe035d81d83690a9ab0aa6360",
+        "d.png": "0f763f260f8c44c2c62d2fcae302ccc86e880badaa10d043b228d9fc682c3811",
+        "d.thumb.png": "d6266b3b645cf8d3755226afa23cd50155c4d5a3f698f3ee1ef041f4b665da2e",
+        "d.pdf": "a5b4bfe23428d9beb850a01a03d974b85eb802b75e36c97ae6fa4b341183b99a"
+      }
+    },
+    {
+      "id": "e",
+      "title": "整合应激反应 ISR",
+      "kind": "小提琴图",
+      "edit": "e 组轮廓及 ISR 分数范围",
+      "inputs": [
+        "source_data/violin_image_outlines.npz"
+      ],
+      "terms": "violin vlnplot",
+      "refs": [
+        {
+          "file": "panel_violins.py",
+          "name": "draw_violins",
+          "start": 100,
+          "end": 131
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        866,
+        481
+      ],
+      "sha256": {
+        "export_e.py": "8d4956786281d43d8619070af6ee9b1e69e21dcf774bfd460296ed47af79fc0a",
+        "e.png": "a4de355f82a4cf64156ac1dab6551cf0f21a9c95ff28a17393381f6c053fab18",
+        "e.thumb.png": "ef31ee109d3d30434f9611bba14c8968d282d0acad0f04f1c8d7b03bde5856c3",
+        "e.pdf": "261bb4c0c6e36efec0defb8eee9ccd589e3fed30001e0cbaecf323777601eb6a"
+      }
+    },
+    {
+      "id": "f",
+      "title": "DNA 损伤反应 DDR",
+      "kind": "小提琴图",
+      "edit": "f 组轮廓及 DDR 分数范围",
+      "inputs": [
+        "source_data/violin_image_outlines.npz"
+      ],
+      "terms": "violin vlnplot",
+      "refs": [
+        {
+          "file": "panel_violins.py",
+          "name": "draw_violins",
+          "start": 100,
+          "end": 131
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        892,
+        481
+      ],
+      "sha256": {
+        "export_f.py": "c51c0f37382b4dfd306788c6cdf660ce2fa33db39d719317d6324dbf3e4fdaf5",
+        "f.png": "2bc63175016075ee75cf79a901b4d5e3a118f5cf69bcc079bd8da099c622af17",
+        "f.thumb.png": "85e0409de90f8b6bf17970d30df566258626c5df7552f5c5702e01d51fa8b6a0",
+        "f.pdf": "f49a0bc305037c51a5ba7a3dc4a7d2ccff147ed606de97378407198bc401d5e7"
+      }
+    },
+    {
+      "id": "g",
+      "title": "氨基酸转运 AAT",
+      "kind": "小提琴图",
+      "edit": "g 组轮廓及氨基酸转运分数",
+      "inputs": [
+        "source_data/violin_image_outlines.npz"
+      ],
+      "terms": "violin vlnplot",
+      "refs": [
+        {
+          "file": "panel_violins.py",
+          "name": "draw_violins",
+          "start": 100,
+          "end": 131
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        874,
+        464
+      ],
+      "sha256": {
+        "export_g.py": "1efaa76dfb7be98825fe23751cb561f726e4229cf0fa836f477753d58fb767b1",
+        "g.png": "4defe9fad62937a39b4a3ec8240d1889e7333cc521aade34f288ca8fbc66b815",
+        "g.thumb.png": "21f766fe6a6f684adb5a4253c905cbbf6207926544349a1494e61d26a3c812d1",
+        "g.pdf": "024fddf89ced5bb76d307ee9d66d03252d53795fcfd9a9cf38681c688a868612"
+      }
+    },
+    {
+      "id": "h",
+      "title": "过氧化物酶活性 PACT",
+      "kind": "小提琴图",
+      "edit": "h 组轮廓及过氧化物酶活性分数",
+      "inputs": [
+        "source_data/violin_image_outlines.npz"
+      ],
+      "terms": "violin vlnplot",
+      "refs": [
+        {
+          "file": "panel_violins.py",
+          "name": "draw_violins",
+          "start": 100,
+          "end": 131
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        870,
+        464
+      ],
+      "sha256": {
+        "export_h.py": "00dc2099defe48bc53a10dafe867f0b41d3810e9b84d6a0b40adec856c9b2922",
+        "h.png": "8d387a428560cc41808936a784882711f36829528e65e8469d8aff94b330c944",
+        "h.thumb.png": "a724e2b86389e765ff523b196e9a3b9efb24b28a0ebd227f47baa0cfc8b91f17",
+        "h.pdf": "cf81a2d98e2b193738e2f0a5e7404c34066e1de8058ba183d7f3a068c7fa7b59"
+      }
+    },
+    {
+      "id": "i",
+      "title": "NRF2 靶基因评分",
+      "kind": "小提琴图",
+      "edit": "i 组轮廓及 NRF2 target 分数",
+      "inputs": [
+        "source_data/violin_image_outlines.npz"
+      ],
+      "terms": "violin vlnplot",
+      "refs": [
+        {
+          "file": "panel_violins.py",
+          "name": "draw_violins",
+          "start": 100,
+          "end": 131
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        892,
+        464
+      ],
+      "sha256": {
+        "export_i.py": "985d146395ec8e745a12cd9d2cf03b1f995ab61cbb194777aece5d0db7ffa938",
+        "i.png": "a4843c16a78faf0eb213a69f58c0217eaef8222aefbc71380a844d3a367babb4",
+        "i.thumb.png": "83e7e0d85a678e92ec2972d9ec6ad447b4b250bd6613f2044b21ba0481965512",
+        "i.pdf": "36949198864b6c18558fcb4a311da04f31f7c4a7822590b693554aa3794ac786"
+      }
+    },
+    {
+      "id": "j",
+      "title": "激活与抑制通路的 GO 富集",
+      "kind": "气泡图",
+      "edit": "GO_TERMS、基因比例、基因数与校正 P 值",
+      "inputs": [],
+      "terms": "dotplot bubble 点图",
+      "refs": [
+        {
+          "file": "panel_bottom.py",
+          "name": "draw_go",
+          "start": 28,
+          "end": 75
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1502,
+        858
+      ],
+      "sha256": {
+        "export_j.py": "8a3138de8a5e014fe200e7873c08d2df07eddea847fa526fc6181dfb02d60b8d",
+        "j.png": "41aaafd2eab8af23330796e8925378bda678979a3aa54966a4027d2b2d9e2efd",
+        "j.thumb.png": "55ec6f4a310b3da96425eb845b88f915c8e2506dc8210f9c53f0315275715f67",
+        "j.pdf": "0355a854269685dbe7d5b22224467ca89970f744fc3c6d0b3d1976c799b250cb"
+      }
+    },
+    {
+      "id": "k",
+      "title": "基因功能模块网络",
+      "kind": "网络图",
+      "edit": "NODE_SPEC、HUBS 与节点颜色",
+      "inputs": [
+        "source_data/reference.png"
+      ],
+      "terms": "network",
+      "refs": [
+        {
+          "file": "panel_network.py",
+          "name": "draw_network",
+          "start": 147,
+          "end": 188
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1103,
+        997
+      ],
+      "sha256": {
+        "export_k.py": "1b43934cddb6e8796bb42c0c3765cecebd324f446876c8a99804d4cf1a01f2e9",
+        "k.png": "ba183df325ef04d4a649c6d5ee6fcf4a7512bf896d4e909734c9fbce06e054e0",
+        "k.thumb.png": "da4b5ceb4a86d1c0f1363e470683401f19889504c3fb3390a251f9edbc67281c",
+        "k.pdf": "bfbbafe44e1d902a6c8cacb1aaa0ac336adda6561cf2e16c03c2f1ec1f8740be"
+      }
+    },
+    {
+      "id": "l",
+      "title": "差异表达与基因标注",
+      "kind": "火山图",
+      "edit": "展示点、分组颜色与标注位置",
+      "inputs": [
+        "source_data/volcano_display_pixels.csv"
+      ],
+      "terms": "volcano 差异基因 deg",
+      "refs": [
+        {
+          "file": "panel_bottom.py",
+          "name": "draw_volcano",
+          "start": 106,
+          "end": 144
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1091,
+        678
+      ],
+      "sha256": {
+        "export_l.py": "ca3cb49d345f87d07a3b1f68febe4bf6d413b0c10aa1fa5ccb15f5b9a38b7bad",
+        "l.png": "9d72ddd54521030b34f433970d1932a3836c4e90c1e5d768ede9c68606c4c2ae",
+        "l.thumb.png": "e1d47201f2a5478676b57a45d80db7c9db39880ddc5cab11e1eb382a9c690157",
+        "l.pdf": "c43edf8a9586066e4f5b7925ecf6f0684182a05d443c93ebaf4334617f444f21"
+      }
+    },
+    {
+      "id": "m",
+      "title": "两组基因表达与检出比例",
+      "kind": "气泡图",
+      "edit": "基因名称、表达均值与阳性比例",
+      "inputs": [],
+      "terms": "dotplot bubble 点图",
+      "refs": [
+        {
+          "file": "panel_bottom.py",
+          "name": "draw_dots",
+          "start": 146,
+          "end": 175
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1356,
+        487
+      ],
+      "sha256": {
+        "export_m.py": "453f984edc2310835bb7da602b07fa310736f0b8b1160b94b1d6a987480969cc",
+        "m.png": "6e4bf55884be0132154861d419da426666f469628171991f292202a91050d4b9",
+        "m.thumb.png": "82b84c49504d903b3b41d7afcfb2c0adea1408d2fe0acf6e9968edf3b5fae7a2",
+        "m.pdf": "2825407aec594cce32a1df2848fb803f9779bdac983563e8b0618411f9b40da1"
+      }
+    }
+  ]
+}

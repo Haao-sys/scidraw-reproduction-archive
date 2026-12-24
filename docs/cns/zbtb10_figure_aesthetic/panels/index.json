@@ -1,0 +1,283 @@
+{
+  "note": "定量值和统计标签为演示内容。J 使用参考图中的条带。",
+  "items": [
+    {
+      "id": "A",
+      "title": "上下调基因与 GPX4 标记",
+      "kind": "火山图",
+      "edit": "volcano_data() 的倍数变化和显著性坐标",
+      "inputs": [],
+      "terms": "volcano 差异基因 deg",
+      "refs": [
+        {
+          "file": "panel_discovery.py",
+          "name": "draw_volcano",
+          "start": 70,
+          "end": 97
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        865,
+        914
+      ],
+      "sha256": {
+        "export_A.py": "c31f08507b1dad12383885c12408f1b3213a744f3db9cbd97a42607bd1018fda",
+        "A.png": "2d94f15ce5deae483d0876fd19c39f02ca6e0f01a73580c8671c9c54d0fd8f8e",
+        "A.thumb.png": "714dab953a3afb8c81218586fe94d05be7c92f2dec9bf480468015f74fc09e2d",
+        "A.pdf": "c5e5713fecfbd724d670a5d623b488f765233bfd465131b3d8ca131ff862efda"
+      }
+    },
+    {
+      "id": "B",
+      "title": "GO 功能分类与富集程度",
+      "kind": "条形图",
+      "edit": "BP、CC、MF 分组、校正 P 值和基因计数",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "panel_discovery.py",
+          "name": "draw_enrichment",
+          "start": 119,
+          "end": 159
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1619,
+        1436
+      ],
+      "sha256": {
+        "export_B.py": "aecdcbec6594677ba7b38e1c408680aa2e472208ded934fd96b48faa60f27441",
+        "B.png": "73eb53b309489ca6e28a613f4a1b8f120e8a2ee1a7545566a95465855b5930e9",
+        "B.thumb.png": "6ab13a6461ae83288de94926590c8685a372500321ad3ccfd1fd2d071060087c",
+        "B.pdf": "8cb4b2683041d7b137d807a2b8a85ee3af2bb9b9404973a7a377ad48b837b428"
+      }
+    },
+    {
+      "id": "C",
+      "title": "IgG 与 ZBTB10 信号",
+      "kind": "热图",
+      "edit": "heatmap_data() 的两组 TSS 信号",
+      "inputs": [],
+      "terms": "heatmap 聚类",
+      "refs": [
+        {
+          "file": "panel_discovery.py",
+          "name": "draw_heatmaps",
+          "start": 186,
+          "end": 215
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        798,
+        1593
+      ],
+      "sha256": {
+        "export_C.py": "8ec6ee3eb0b1aa5fba57655a85e32eb9959c02fe02222c324a8529778d4a471a",
+        "C.png": "fa031363e56089718873ab00669686bd06a05de319c2f5365cb13ba9fd348fd0",
+        "C.thumb.png": "87f2aeb060263d7b88e2a83518d5badd56e07da6c7d621676698f601f08df45c",
+        "C.pdf": "dfc26d9156bb97983e4a6f756adbde53d1166f49ff5163eca2a4a013487a5db9"
+      }
+    },
+    {
+      "id": "D",
+      "title": "FerrDb、CUT&Tag 与 RNA-seq",
+      "kind": "韦恩图",
+      "edit": "三组基因的区域计数与交集标签",
+      "inputs": [],
+      "terms": "venn 交集",
+      "refs": [
+        {
+          "file": "panel_overlap_track.py",
+          "name": "draw_overlap_track",
+          "start": 33,
+          "end": 117
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        651,
+        539
+      ],
+      "sha256": {
+        "export_D.py": "09cd35cecfac8c2cabb7ccc37bdde5c4c86f96387ba20db86337a12a2b71afea",
+        "D.png": "be050abf0a62eaeee8bbd2398b7420104d47d8aa956c9f13b19a8a1ebcedc3c1",
+        "D.thumb.png": "c5eddf4546647a4f336ece8267372d12a03513b8fff54cd630682a30be63e817",
+        "D.pdf": "c31afac4cf6b0b1722697491d7751c60c49b2c994c4ecfec38ffba89929c1787"
+      }
+    },
+    {
+      "id": "E",
+      "title": "GPX4 位点与结合信号",
+      "kind": "基因组轨道",
+      "edit": "基因坐标、信号和转录本模型",
+      "inputs": [],
+      "terms": "genome track 浏览器",
+      "refs": [
+        {
+          "file": "panel_overlap_track.py",
+          "name": "draw_overlap_track",
+          "start": 33,
+          "end": 117
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1104,
+        407
+      ],
+      "sha256": {
+        "export_E.py": "6345e7aa65d16d7492bbff3d62fe2dc9e53bac4262a8c6c24c847d9ec05a8b2e",
+        "E.png": "c742e770074dfbe77630d84b75c47b5c71cee6bd3722da6b52e2208b735138d6",
+        "E.thumb.png": "1c18b1ef79469ec930af64d5ccf526b29b411be75a43a82d99300d4721be9f4c",
+        "E.pdf": "d9edcac41771a55605628b0d710a02e998f091d631e5c5e3250b8feed78e70e6"
+      }
+    },
+    {
+      "id": "F",
+      "title": "IP 与 IgG 富集量",
+      "kind": "条形图",
+      "edit": "REPLICATES 中 F 组的重复值",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "panel_validation.py",
+          "name": "draw_validation",
+          "start": 66,
+          "end": 122
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        820,
+        804
+      ],
+      "sha256": {
+        "export_F.py": "124f67f6b2708fd6a1ebef62d0d283dc3f62e5ba75c9ec2b992504de67e16dad",
+        "F.png": "5508efdbc9281909a482441ff5456eddfaeb724e4fcee7569564d8bcb13a7de1",
+        "F.thumb.png": "ea223a22fd8e729281af99c6a4dc2e24a1f05c6b09f1bea1f11c67b4af1393b3",
+        "F.pdf": "4722f0d0483bbf51d30a81f823e0b613a3331d7b3cbb67e51e466878d87d8559"
+      }
+    },
+    {
+      "id": "G",
+      "title": "过表达组报告基因活性",
+      "kind": "条形图",
+      "edit": "REPLICATES 中 G 组的重复值",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "panel_validation.py",
+          "name": "draw_validation",
+          "start": 66,
+          "end": 122
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        519,
+        746
+      ],
+      "sha256": {
+        "export_G.py": "73e351aac3d764794cad48b378afc25802a117aa161b78e6c7f215ca061cfc34",
+        "G.png": "180adb28d77106d2100fa63573f910ab71ea08b66a1964ee4143e1407a421452",
+        "G.thumb.png": "c7afa04e02251d8de63a75ea6b514550494bd64a20521d597f1d16f92465ca3a",
+        "G.pdf": "deb1c52db227b4a8ac9cfb9bedaf60d73438c83c42c74b867aef6a627e92b3dd"
+      }
+    },
+    {
+      "id": "H",
+      "title": "敲低组报告基因活性",
+      "kind": "条形图",
+      "edit": "REPLICATES 中 H 组的重复值",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "panel_validation.py",
+          "name": "draw_validation",
+          "start": 66,
+          "end": 122
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        528,
+        750
+      ],
+      "sha256": {
+        "export_H.py": "70932f9d4a85bdec85e1c378f4bf925f7af37f132391726ac161f3c20f0f8031",
+        "H.png": "6391d81fcbe5b794088c60924ea3ac52e57c1532d1db9bb1b89f2a42c7de8928",
+        "H.thumb.png": "a529aab844146c06d411f0515db28f40afa180c466930501ed729328d6eddbd6",
+        "H.pdf": "428780bf99b4b134538baccf3494bde69ece2a926a0d63ef461e2d51883d4d08"
+      }
+    },
+    {
+      "id": "I",
+      "title": "启动子突变与报告基因活性",
+      "kind": "条形图",
+      "edit": "启动子序列示意、构建体和各组活性",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "panel_promoter.py",
+          "name": "_schematic",
+          "start": 17,
+          "end": 68
+        },
+        {
+          "file": "panel_promoter.py",
+          "name": "_reporter",
+          "start": 82,
+          "end": 127
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1853,
+        776
+      ],
+      "sha256": {
+        "export_I.py": "f4e87600c59e130df38d0135016abbe7dbab993f8db6e8e5216643f37d1c317c",
+        "I.png": "cbdaa439e8dcbeeb404948e775e2a0df59f7562d5732038252dceaa81f41dc93",
+        "I.thumb.png": "f3a08ac0cb8997ced799f558fd6c2e0638e8a4a8bcc0a1057dad1cce47b6168e",
+        "I.pdf": "d6853bc4da0778ef16e5d32fb41a5a48d55f917089719c0f8db66c4dc2eab184"
+      }
+    },
+    {
+      "id": "J",
+      "title": "铁死亡相关蛋白条带",
+      "kind": "蛋白印迹",
+      "edit": "参考条带图位、蛋白名称和分子量",
+      "inputs": [
+        "assets/reference.png"
+      ],
+      "terms": "western blot wb",
+      "refs": [
+        {
+          "file": "panel_promoter.py",
+          "name": "_blot",
+          "start": 130,
+          "end": 165
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        768,
+        652
+      ],
+      "sha256": {
+        "export_J.py": "86d0b7120e5e09a671c7aa8af46af386465868640710b9ff8f442cd68f880831",
+        "J.png": "06e30f5f7c16906ee4712842937b180c18c65d89773d35d2f03e5997b702b035",
+        "J.thumb.png": "5523872f63f81cd5e1017bc23ba1d85970b34d5cf2c3d55dbb4c27f6b4301b9e",
+        "J.pdf": "c97ad0624280ea4edce0223e87fab839a4c9d33881c4a2188572c05374b9bdb7"
+      }
+    }
+  ]
+}

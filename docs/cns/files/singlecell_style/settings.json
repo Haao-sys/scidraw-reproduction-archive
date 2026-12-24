@@ -1,0 +1,12 @@
+{
+  "data_mode": "demo",
+  "data_dir": "data",
+  "group_order": ["sc", "om", "pv"],
+  "score_groups": ["sc", "om"],
+  "score_file": null,
+  "expression_scale": "per_gene_p99",
+  "point_size": 1.6,
+  "figure_width_mm": 183,
+  "figure_height_mm": 201,
+  "dpi": 450
+}

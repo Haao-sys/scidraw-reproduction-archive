@@ -1,0 +1,317 @@
+{
+  "note": "点云、图标及数值来自参考图或模拟数据。红色标记仅作排版示例。",
+  "items": [
+    {
+      "id": "A",
+      "title": "胚胎脑细胞核分离与分池",
+      "kind": "流程图",
+      "edit": "样本图标、反应板与条形码",
+      "inputs": [
+        "source_data/reference.png"
+      ],
+      "terms": "workflow schematic 示意图",
+      "refs": [
+        {
+          "file": "panel_a.py",
+          "name": "draw_panel_a",
+          "start": 101,
+          "end": 145
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1445,
+        495
+      ],
+      "sha256": {
+        "export_A.py": "e747c7214ef12e8bdb83a3d51eacb56de8e0b21372a33e63ee670f018fad6e79",
+        "A.png": "de856912c8d85e5924f1ff18d9bc0be951c9fb616b54b0acf0522bd12308adc8",
+        "A.thumb.png": "d8f49adabd8df0e98641a72559c262edd4df98ea9915cc017a827744e46ccda9",
+        "A.pdf": "748fdbee181586a99b6b47bb92428dbf8926ded1c81a0acd3d0aab21fa542a76"
+      }
+    },
+    {
+      "id": "B",
+      "title": "细胞核数、基因数和 UMI",
+      "kind": "质控图",
+      "edit": "各基因型的核计数与箱线统计",
+      "inputs": [],
+      "terms": "qc 质量控制",
+      "refs": [
+        {
+          "file": "panel_qc.py",
+          "name": "draw_panel_b",
+          "start": 16,
+          "end": 44
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1161,
+        559
+      ],
+      "sha256": {
+        "export_B.py": "4349550a65d741790175285c2d56832d4e8057790fe9d404a586d0bb7e1d3ef4",
+        "B.png": "0dfb02f99fd86233ee23762c6ddb84142bf351269e640d750654bb8805a12882",
+        "B.thumb.png": "0de8e0a15962f3229496f5924750976f4f106cbd62a2d2608a95c081055d8cac",
+        "B.pdf": "2f2fee15d2c17b9ed27cef9d054d602bcc34a6276be0379cc88487ffa527f57a"
+      }
+    },
+    {
+      "id": "C",
+      "title": "单核转录组 UMAP",
+      "kind": "嵌入图",
+      "edit": "xy 与 color",
+      "inputs": [
+        "source_data/embedding_display.npz"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "panel_embeddings.py",
+          "name": "draw_embeddings",
+          "start": 27,
+          "end": 65
+        },
+        {
+          "file": "panel_embeddings.py",
+          "name": "embedding",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        881,
+        844
+      ],
+      "sha256": {
+        "export_C.py": "80708f8b4997aa598eab308900ae748f0ca2d5bbff22005598a70ad5fcfce1cf",
+        "C.png": "c379311663729b6b82092c337f1ffa8dd30e15c35581b06224d7459e5466dc6d",
+        "C.thumb.png": "3e5c5fbd28055c97788e4db6f1b07814a3b42a7399356797fdb9916de35d016d",
+        "C.pdf": "e5d4d24792a626192355c5555ffb00f2651a3263cb64a75f35dae85c092cbcb0"
+      }
+    },
+    {
+      "id": "D",
+      "title": "各基因型的细胞核数",
+      "kind": "条形图",
+      "edit": "三个基因型的重复样本数值",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "panel_qc.py",
+          "name": "draw_panel_d",
+          "start": 46,
+          "end": 56
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        705,
+        613
+      ],
+      "sha256": {
+        "export_D.py": "b4411d8097a099a65e19d0482522f605c86304c3b491c03455064a37360ace43",
+        "D.png": "603e145fd420a5db5bdfa5625bee33af37581082a7d6ce4c9e96d30d3aaab062",
+        "D.thumb.png": "00a19e165ff9423768182650e8caffa143aff728ed46dea041263a774c3b4489",
+        "D.pdf": "b36bbe90b7ef890f5c705aa57db220d52545955c35931cf178e0e89f39cf43fa"
+      }
+    },
+    {
+      "id": "E",
+      "title": "基因型混合度 iLISI",
+      "kind": "密度图",
+      "edit": "混合度得分与频率",
+      "inputs": [],
+      "terms": "",
+      "refs": [
+        {
+          "file": "panel_qc.py",
+          "name": "draw_panel_e",
+          "start": 58,
+          "end": 64
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        647,
+        482
+      ],
+      "sha256": {
+        "export_E.py": "432906f24c0b3f086e95bf5e8019bcfb07cf0b44e4298303067b933fcba87828",
+        "E.png": "1bcdf4844f98b59f0905d8d95446edaa276c99bcacbef8be5bafacbf2468a8f2",
+        "E.thumb.png": "834abf17e04a5639bc1abbe62f0cd594a55a902549092e02032627e44bb6ac2b",
+        "E.pdf": "e59010e9ce63cc48a923b253554d7f67ed13326c9da6e002a8379f2c976fd457"
+      }
+    },
+    {
+      "id": "F",
+      "title": "四类细胞谱系",
+      "kind": "嵌入图",
+      "edit": "F_color 与分类图例",
+      "inputs": [
+        "source_data/embedding_display.npz"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "panel_embeddings.py",
+          "name": "draw_embeddings",
+          "start": 27,
+          "end": 65
+        },
+        {
+          "file": "panel_embeddings.py",
+          "name": "embedding",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        835,
+        677
+      ],
+      "sha256": {
+        "export_F.py": "864f61720af2ae621b347ad96ce6031f277870c7a0dce9456061e1a99edca06d",
+        "F.png": "40a3e07599d1fa69084e47a4d721825549f62a732d97d39b098a143a079ad4af",
+        "F.thumb.png": "7dca952bb24402aa490dbab323d43cdb611055af8e0efe7f53cd9f7135ffbd14",
+        "F.pdf": "b9fce5f50d2f3b6853477be5c942b80c6fa04513eb9096d58efc43567da60a08"
+      }
+    },
+    {
+      "id": "G",
+      "title": "祖细胞和神经元 marker",
+      "kind": "表达图",
+      "edit": "GENES 中八个基因的显示颜色",
+      "inputs": [
+        "source_data/embedding_display.npz"
+      ],
+      "terms": "featureplot 表达 基因 umap marker",
+      "refs": [
+        {
+          "file": "panel_embeddings.py",
+          "name": "draw_embeddings",
+          "start": 27,
+          "end": 65
+        },
+        {
+          "file": "panel_embeddings.py",
+          "name": "embedding",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        881,
+        774
+      ],
+      "sha256": {
+        "export_G.py": "afae3ead07269a1d6ad8956e811b5468c0ec8847efb9b290f9a18645372c4e66",
+        "G.png": "c03bd44ffbe5dc90abd1eec997aab215942aca1122f2379452c674d8b261a604",
+        "G.thumb.png": "528efec5bfdd952bd81c6b0da4abbf5b4b11367fb4825ceb1124db30129cecff",
+        "G.pdf": "5a3d2210d9c93b6d9fb2baabb691149e4bf1033fee9e23d36d3ff3155a534323"
+      }
+    },
+    {
+      "id": "H",
+      "title": "细胞周期阶段",
+      "kind": "嵌入图",
+      "edit": "H_color 与各阶段配色",
+      "inputs": [
+        "source_data/embedding_display.npz"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "panel_embeddings.py",
+          "name": "draw_embeddings",
+          "start": 27,
+          "end": 65
+        },
+        {
+          "file": "panel_embeddings.py",
+          "name": "embedding",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1012,
+        895
+      ],
+      "sha256": {
+        "export_H.py": "4bf640bd7615665b7df87c4d793c37306bd5a9fc65e5b9de90fe944ef31d687e",
+        "H.png": "98e2cbb3a432fd4b62f5edb1a0dcff01ba74f210d98698306ac6dd4e00df5fb4",
+        "H.thumb.png": "d49747f5aba82b9b761e49a1c796645d5844db43577933c321a3b757cc62947c",
+        "H.pdf": "9fb094b4f1e80a1c928060b0261e82b806e434ed073e531f75a74a934a0bd6ea"
+      }
+    },
+    {
+      "id": "I",
+      "title": "Myt1l 归一化表达",
+      "kind": "表达图",
+      "edit": "I_color 与相对表达色标",
+      "inputs": [
+        "source_data/embedding_display.npz"
+      ],
+      "terms": "featureplot 表达 基因 umap marker",
+      "refs": [
+        {
+          "file": "panel_embeddings.py",
+          "name": "draw_embeddings",
+          "start": 27,
+          "end": 65
+        },
+        {
+          "file": "panel_embeddings.py",
+          "name": "embedding",
+          "start": 14,
+          "end": 25
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        975,
+        847
+      ],
+      "sha256": {
+        "export_I.py": "e1fe3ca9f78990cd3c2528a617467c1c1cd9cafde98ec869c6eec19b4d9ea535",
+        "I.png": "e044bb7fccbf9ddf1251622383245fc8cca23a5358701581a0c7fcf1002e3113",
+        "I.thumb.png": "c0d9fcef71eb2d2e7685adf0f4db0dd7fcf5d7dc811dcf19c393c0b5f1fc5620",
+        "I.pdf": "4c42670aa9a318b9538f4716d922ec2fa499d0d58cd284703bfa8c488a487814"
+      }
+    },
+    {
+      "id": "J",
+      "title": "细胞亚群比例与周期分布",
+      "kind": "条形图",
+      "edit": "亚群、基因型、比例、标准化值与周期分组",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "panel_j.py",
+          "name": "draw_panel_j",
+          "start": 113,
+          "end": 207
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        2594,
+        1075
+      ],
+      "sha256": {
+        "export_J.py": "79b4488de7e1b9509641d2398835cb7fabae6718ef6b3ca97d199c5e705a49ef",
+        "J.png": "4199d47ab6eac7952009ca4890e1c33d5b2776b448eaa48d8607c2c8d31314dc",
+        "J.thumb.png": "47b76c5466a0f9cafa6b4e23024880643340f440efacc43d9c53287c00cc6c46",
+        "J.pdf": "eff01c550978af96f457a771dd6f39fe893c484c34a3f3d66622ffb9d4b02502"
+      }
+    }
+  ]
+}

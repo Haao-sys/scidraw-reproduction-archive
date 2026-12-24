@@ -573,9 +573,21 @@
           "encoding": "utf-8"
         },
         {
+          "name": "requirements-h5ad.txt",
+          "bytes": 34,
+          "sha256": "3cfd891209b015a9415fde51f6b668816ef605af7e09b543102b25de58ffa7d2",
+          "encoding": "utf-8"
+        },
+        {
           "name": "requirements.txt",
           "bytes": 52,
           "sha256": "c817d27abb45daf543c42d0ef6313f38b2aae5dbddb121ac0957a7ed971b087b",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "settings.json",
+          "bytes": 265,
+          "sha256": "64ec0b41a130804119372b339b47468978881667c2266788a52d03e88f569625",
           "encoding": "utf-8"
         },
         {

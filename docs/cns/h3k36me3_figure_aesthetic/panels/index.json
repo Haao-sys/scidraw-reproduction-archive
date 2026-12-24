@@ -1,0 +1,314 @@
+{
+  "note": "信号为模拟示例。",
+  "items": [
+    {
+      "id": "a",
+      "title": "CUT&Tag · Abcam",
+      "kind": "信号曲线",
+      "edit": "profile_curves() 的 WT、Setd2 KO 和 IgG 信号",
+      "inputs": [],
+      "terms": "折线图 line profile",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "profile_panel",
+          "start": 157,
+          "end": 168
+        }
+      ],
+      "adjustment": "分图将标题和图例移到坐标轴外，调整字号以避开峰顶。",
+      "px": [
+        1350,
+        570
+      ],
+      "sha256": {
+        "export_a.py": "8bf178c6de0956984659672e367474b470c62bb82688d5f04641b0431f087ca1",
+        "a.png": "d4ec22f9ecc666996e2c23ce7369aaf014a18627ae0d86bcf59aeec0559df13e",
+        "a.thumb.png": "124af6e831ea2882f0c83aa750e0e020beed75901826682263b7235935a7b6e4",
+        "a.pdf": "c2af80b5f377ee075bbf3701b7c3c2f17c654483ea924a3370e7dd9792104201"
+      }
+    },
+    {
+      "id": "b",
+      "title": "WT、Setd2 KO 与 IgG",
+      "kind": "热图",
+      "edit": "heat_data() 的三组排序信号",
+      "inputs": [],
+      "terms": "heatmap 聚类",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "panel_b",
+          "start": 192,
+          "end": 210
+        }
+      ],
+      "adjustment": "分图重新安排了热图标题、刻度和色标间距。",
+      "px": [
+        937,
+        686
+      ],
+      "sha256": {
+        "export_b.py": "538dc667ae360a5fcdcd2f6927586cd2a53db8b342c7a8d9e731803bf73b4cc1",
+        "b.png": "76fec313cf1afc5f1845c7196c3669b0e1a52b5764cb9a1732956cc26a40089f",
+        "b.thumb.png": "d05666602991e6a14c30e6fbc678a592f24c4a49c9c3b7cc9571ad299f0ed3ed",
+        "b.pdf": "835c35a6420b433151612fc80d98b70977136581a53e382cc7ba241d546d1de2"
+      }
+    },
+    {
+      "id": "c",
+      "title": "CUT&Tag · Active Motif",
+      "kind": "信号曲线",
+      "edit": "profile_curves() 中的 active 信号",
+      "inputs": [],
+      "terms": "折线图 line profile",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "profile_panel",
+          "start": 157,
+          "end": 168
+        }
+      ],
+      "adjustment": "分图将标题和图例移到坐标轴外，调整字号以避开峰顶。",
+      "px": [
+        1361,
+        570
+      ],
+      "sha256": {
+        "export_c.py": "4b30f0ff9ca68872c4668bf1ea7dbb2d372530f20d23d4267cc98ca096a71d45",
+        "c.png": "bb871491dec5c08f4895b40508b7188803a735fd6af7bf34e49b23580af8fe15",
+        "c.thumb.png": "48afb07acb175820bb5e24db091980b009c15934852acc55f3d9b3e87204c1bf",
+        "c.pdf": "f29d368b4c5edb30e8f06b5e0ee077be685c0f9a0c8e701e8f66fe73b1d3be89"
+      }
+    },
+    {
+      "id": "d",
+      "title": "组蛋白修饰与表达量",
+      "kind": "热图",
+      "edit": "三组修饰信号与 Expression 色带",
+      "inputs": [],
+      "terms": "heatmap 聚类",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "panel_d",
+          "start": 213,
+          "end": 241
+        }
+      ],
+      "adjustment": "分图重新安排了热图标题、刻度和色标间距。",
+      "px": [
+        1105,
+        824
+      ],
+      "sha256": {
+        "export_d.py": "0a765d11f2bce3d8056253c0a3e24f77ab11e8105e0487b90999e7da23ec47b0",
+        "d.png": "a5cf8730ce569e2c5a2f46f935f958d1fa3179b0ecd41cd68928eec99ea6e615",
+        "d.thumb.png": "1c7bf912742bf9b16b4488ce6bc949bdaa1aafae06fd53a54cf840c42d53142a",
+        "d.pdf": "9239143530e3b807d50628975ff15ab23bc1f817a8f1289cdab2f39c5298d487"
+      }
+    },
+    {
+      "id": "e",
+      "title": "N-ChIP-Rx 信号",
+      "kind": "信号曲线",
+      "edit": "profile_curves() 中的 chiprx 信号",
+      "inputs": [],
+      "terms": "折线图 line profile",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "profile_panel",
+          "start": 157,
+          "end": 168
+        }
+      ],
+      "adjustment": "分图将标题和图例移到坐标轴外，调整字号以避开峰顶。",
+      "px": [
+        1234,
+        570
+      ],
+      "sha256": {
+        "export_e.py": "9cd03bae0cb49cca036a0c0b5b30235f09207b123525f3e746b4d381aa204ede",
+        "e.png": "91f39afb6a62be4e650476d097677b28f69311d18fa67848a3f8f8fbe389023e",
+        "e.thumb.png": "1e1b1bc2b324726bd86f057e7dbcd4efe3cf6038c516df1d16e439fabdfc6f74",
+        "e.pdf": "b1ea467446efcf34191fae6842a10ac4faee215a29d2e3659bcaa141b3707522"
+      }
+    },
+    {
+      "id": "f",
+      "title": "X-ChIP-Rx 信号",
+      "kind": "信号曲线",
+      "edit": "profile_curves() 中的 xchiprx 信号",
+      "inputs": [],
+      "terms": "折线图 line profile",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "profile_panel",
+          "start": 157,
+          "end": 168
+        }
+      ],
+      "adjustment": "分图将标题和图例移到坐标轴外，调整字号以避开峰顶。",
+      "px": [
+        1234,
+        570
+      ],
+      "sha256": {
+        "export_f.py": "facac883f4ed15b64e23f3c5c0619fd3baa16ad3c516040ba6aefa0fcbe24f23",
+        "f.png": "7b982ca484766b89e5a8ed1716beba4651ce5c22dc4c3f41b969d12deeb00c16",
+        "f.thumb.png": "6e1d95cf72e681d08b8ec54a9825c92a70ed134abaaadacb4744e4994513b74f",
+        "f.pdf": "0187d8355daf87fbbf7f2f3b213af51ed8de40cb9b086706fe96364f40ce636e"
+      }
+    },
+    {
+      "id": "g",
+      "title": "Cul1、Tra2a 与 Gars 位点",
+      "kind": "基因组轨道",
+      "edit": "draw_tracks() 中的坐标、信号与基因模型",
+      "inputs": [],
+      "terms": "genome track 浏览器",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "panel_g",
+          "start": 290,
+          "end": 296
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_tracks",
+          "start": 244,
+          "end": 287
+        }
+      ],
+      "adjustment": "分图放大了轨道组名，并移到行标签左侧。",
+      "px": [
+        2635,
+        824
+      ],
+      "sha256": {
+        "export_g.py": "43a11feec6b472967249fcf9d81f042d4b93f02c3d0876c44a86c7d3b8000bd7",
+        "g.png": "a11e946447832483670a9067c631d155aebc17a193ece410babd012ae188fcf1",
+        "g.thumb.png": "5a7ee417ebea1e3ee3d7485e828edb5b8b07bb7ac9db4909c3546fb110cafa2c",
+        "g.pdf": "7f589d2663e4a5736b1af614f15be71787493e93b07b6aa0c70ec2ab2ac762c5"
+      }
+    },
+    {
+      "id": "h",
+      "title": "抗体标记与建库示意",
+      "kind": "流程图",
+      "edit": "workflow() 中的图形和文字",
+      "inputs": [],
+      "terms": "workflow schematic 示意图",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "workflow",
+          "start": 308,
+          "end": 345
+        }
+      ],
+      "adjustment": "分图给顶部图形和下方文字增加了间距。",
+      "px": [
+        575,
+        752
+      ],
+      "sha256": {
+        "export_h.py": "1a753a9640adb31b784948eb24b92a7d5a8e310e7273407fb7bc69933dc51916",
+        "h.png": "c91a1ce778fe4192a987bf43ba8107e862bab026cc9d9ad0c4f5b26e2c8e6f97",
+        "h.thumb.png": "4c4df378bc7fe86f3fd0496b6f76dbbe32c569987f1cad8b535293c078afe875",
+        "h.pdf": "52c476ad5f799fe27aad8438d295e81834366245bed33ea5613e18cdeb669834"
+      }
+    },
+    {
+      "id": "i",
+      "title": "处理组 Pol II 密度",
+      "kind": "信号曲线",
+      "edit": "各处理组沿 TSS 至 TES 的 Pol II 信号",
+      "inputs": [],
+      "terms": "折线图 line profile",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "profile_panel",
+          "start": 157,
+          "end": 168
+        }
+      ],
+      "adjustment": "分图将标题和图例移到坐标轴外，调整字号以避开峰顶。",
+      "px": [
+        1301,
+        596
+      ],
+      "sha256": {
+        "export_i.py": "a9fdb29c8090f5a27859da6bee3f82beac5253dfcf2af44127e29e33a55cbc4d",
+        "i.png": "ebfb8594c4ef34bc5fb435c5502b73f88d3d52e408652d52d854a3e7ef71b746",
+        "i.thumb.png": "1643e5e89af831b78504c45c4bf361e37cf545cc851d5e8d93793d5574623d12",
+        "i.pdf": "49aef0568c0fea42e94e06f4dd4de25609a342d6e663beb12a55bee3249175af"
+      }
+    },
+    {
+      "id": "j",
+      "title": "处理组 H3K36me3 密度",
+      "kind": "信号曲线",
+      "edit": "各处理组沿 TSS 至 TES 的 H3K36me3 信号",
+      "inputs": [],
+      "terms": "折线图 line profile",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "profile_panel",
+          "start": 157,
+          "end": 168
+        }
+      ],
+      "adjustment": "分图将标题和图例移到坐标轴外，调整字号以避开峰顶。",
+      "px": [
+        1301,
+        596
+      ],
+      "sha256": {
+        "export_j.py": "1ec283081a3fe02ae5b71dd2d3a408f6d7e8af1fa07520a49aebbae040f4dc8d",
+        "j.png": "5bc6bd4cc5db3d755ae1b6d4ca0b9da09e225cec093638f46092fa68bd9e5bd3",
+        "j.thumb.png": "addd98dc92b968f1d5fe6743af27b1aabe904c81d2c39a725e40d14230aee76c",
+        "j.pdf": "08f46af37265c33271ad21faf0ee13781d9d120815f47e8b0e244565a2a9a077"
+      }
+    },
+    {
+      "id": "k",
+      "title": "处理组与基因组位点",
+      "kind": "基因组轨道",
+      "edit": "按处理分组的位点与多层信号轨道",
+      "inputs": [],
+      "terms": "genome track 浏览器",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "panel_k",
+          "start": 299,
+          "end": 305
+        },
+        {
+          "file": "Fig1.py",
+          "name": "draw_tracks",
+          "start": 244,
+          "end": 287
+        }
+      ],
+      "adjustment": "分图放大了轨道组名，并移到行标签左侧。",
+      "px": [
+        2635,
+        854
+      ],
+      "sha256": {
+        "export_k.py": "636abae3a095a8bdafca46321295291995e1a868e1c09ad26b25dbbe80804fbf",
+        "k.png": "48533bf0eeb3e90620ed0184d228dd02fc9f55a83352ce25260e85c33cded722",
+        "k.thumb.png": "6b4cb622d07db25a0a1a0e1ac6b5f566fa8a89b4eab7a0d112cdf8be4c0f4224",
+        "k.pdf": "c57786cfdc83bc7b3b5870b03afc5d9f16c13838bf68cebc80cb7433b3856e04"
+      }
+    }
+  ]
+}

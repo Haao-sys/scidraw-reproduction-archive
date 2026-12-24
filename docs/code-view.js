@@ -11,6 +11,35 @@ const cache = new Map();
 const local = document.getElementById("local-code-files");
 const localFiles = local ? JSON.parse(local.textContent) : null;
 
+const wrapCode = document.getElementById("wrap-code");
+if (wrapCode) {
+  output.classList.add("wrap");
+  wrapCode.addEventListener("click", () => {
+    wrapCode.setAttribute("aria-pressed", String(output.classList.toggle("wrap")));
+  });
+}
+
+// Color only text nodes. Never inject archived code as HTML or transform the copied bytes.
+function renderSource(text, name) {
+  if (!name.endsWith(".py") || !localFiles) {
+    output.textContent = text;
+    return;
+  }
+  const fragments = document.createDocumentFragment();
+  const tokens = /("""[\s\S]*?"""|'''[\s\S]*?'''|"(?:\\.|[^"\\\n])*"|'(?:\\.|[^'\\\n])*')|(#[^\n]*)|(\b(?:as|and|break|class|continue|def|elif|else|except|False|for|from|if|import|in|is|lambda|None|not|or|pass|raise|return|True|try|while|with|yield)\b)|(\b[A-Za-z_]\w*(?=\())/g;
+  let pos = 0;
+  for (const hit of text.matchAll(tokens)) {
+    fragments.append(text.slice(pos,hit.index));
+    const part = document.createElement("span");
+    part.className = hit[1] ? "str" : hit[2] ? "comment" : hit[3] ? "kw" : "fn";
+    part.textContent = hit[0];
+    fragments.appendChild(part);
+    pos = hit.index + hit[0].length;
+  }
+  fragments.append(text.slice(pos));
+  output.replaceChildren(fragments);
+}
+
 async function showCode() {
   const option = choice.selectedOptions[0];
   const {value: url} = option;
@@ -37,9 +66,16 @@ async function showCode() {
       cache.set(url, bytes);
     }
     if (signal.aborted) return;
-    const text = new TextDecoder(option.dataset.encoding || "utf-8").decode(bytes);
-    output.textContent = text;
-    active = {bytes, name: option.dataset.name, text};
+    let text = new TextDecoder(option.dataset.encoding || "utf-8").decode(bytes);
+    let name = option.dataset.name;
+    if (option.dataset.start) {
+      text = text.split(/\r?\n/).slice(Number(option.dataset.start)-1, Number(option.dataset.end)).join("\n")+"\n";
+      bytes = new TextEncoder().encode(text).buffer;
+      name = option.dataset.function + ".py";
+    }
+    renderSource(text, name);
+    output.scrollTo(0, 0);
+    active = {bytes, name, text};
     copy.disabled = false;
     download.disabled = false;
     status.textContent = "";

@@ -1,0 +1,251 @@
+{
+  "note": "曲线、点云和统计标注来自参考图估读，未重新做统计检验。",
+  "items": [
+    {
+      "id": "A",
+      "title": "神经元亚群与基因型",
+      "kind": "嵌入图",
+      "edit": "细胞簇显示点及基因型图例",
+      "inputs": [
+        "source_data/display_geometry.npz"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "panel_embeddings.py",
+          "name": "draw_panel_a",
+          "start": 26,
+          "end": 40
+        },
+        {
+          "file": "panel_embeddings.py",
+          "name": "points",
+          "start": 13,
+          "end": 17
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        819,
+        830
+      ],
+      "sha256": {
+        "export_A.py": "198b554f5682b74baf4eed0e2eea73c6f7612b73627634ae69bd1b598e03858a",
+        "A.png": "38baca43ee2ac01b54fe57973ef249c492f776296aa0aa45d6793a5bd6db09e7",
+        "A.thumb.png": "8612c88f32da6b549f86440d7bc8d06b341c0e813ec200571ab01c54ba7b86bd",
+        "A.pdf": "a5260a276275b87fcf8c15278651cdc8b169c4f145c07e08899ac920d54f9a98"
+      }
+    },
+    {
+      "id": "B",
+      "title": "细胞核、基因数与差异基因",
+      "kind": "条形图",
+      "edit": "亚群、计数、比例和差异基因个数",
+      "inputs": [
+        "source_data/panel_b_display.json"
+      ],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "panel_b.py",
+          "name": "draw_panel_b",
+          "start": 48,
+          "end": 141
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1844,
+        949
+      ],
+      "sha256": {
+        "export_B.py": "b44b28d053f95c557d7b1b4ee356c0450267f81ea219c009028c8e509f9a7fe7",
+        "B.png": "ea710989b0faf2dc96745c4ff253540bb9bceb429b137221672b802c7aeb1fe4",
+        "B.thumb.png": "b68c6cce07292d6cabd444fd683b23bf5023e12ec75e9f4455f60aed5cdcc624",
+        "B.pdf": "95844372f14289169c6648b72fac316547753ab1eb15cc8a5d34098a7a1bd7f5"
+      }
+    },
+    {
+      "id": "C",
+      "title": "MYT1L 激活基因的 GO 富集",
+      "kind": "气泡图",
+      "edit": "GO 条目、神经元亚型、GeneRatio 和校正 P 值",
+      "inputs": [
+        "source_data/panel_c_go.csv"
+      ],
+      "terms": "dotplot bubble 点图",
+      "refs": [
+        {
+          "file": "panel_go.py",
+          "name": "draw_panel_c",
+          "start": 77,
+          "end": 95
+        },
+        {
+          "file": "panel_go.py",
+          "name": "_dotplot",
+          "start": 26,
+          "end": 50
+        },
+        {
+          "file": "panel_go.py",
+          "name": "_legends",
+          "start": 53,
+          "end": 74
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1174,
+        722
+      ],
+      "sha256": {
+        "export_C.py": "2057b8828632a9e501d68e7071b19148b580a252d8862e33c8adfd334e748768",
+        "C.png": "0fffb2b261f6394ea1495bd402964711a7dbe2867459c69e0b4f39afc90f28d2",
+        "C.thumb.png": "d4a0e93a0fc6d82ab1b91ecdb8c1b5c803617a155b815d4a2642dec8a0cde5ea",
+        "C.pdf": "2e9b5f93dcc6e7177466a8ee568f3086bc21c902d6435d2957e4b1a22ae53d7e"
+      }
+    },
+    {
+      "id": "D",
+      "title": "MYT1L 抑制基因的 GO 富集",
+      "kind": "气泡图",
+      "edit": "GO 条目、神经元亚型、GeneRatio 和校正 P 值",
+      "inputs": [
+        "source_data/panel_d_go.csv"
+      ],
+      "terms": "dotplot bubble 点图",
+      "refs": [
+        {
+          "file": "panel_go.py",
+          "name": "draw_panel_d",
+          "start": 98,
+          "end": 123
+        },
+        {
+          "file": "panel_go.py",
+          "name": "_dotplot",
+          "start": 26,
+          "end": 50
+        },
+        {
+          "file": "panel_go.py",
+          "name": "_legends",
+          "start": 53,
+          "end": 74
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1351,
+        845
+      ],
+      "sha256": {
+        "export_D.py": "371f93444172afc7e71ad28ad87d4c617d387ec6769068e02ec629c786037d77",
+        "D.png": "5c1c7130748f04d4b0d321a98edffedf1dd63eb62c7d1cb11a61de31de9487e3",
+        "D.thumb.png": "cf568a87986142d37b6c22aaae2ad82d2d4e71f9947119af32ad12cc718131da",
+        "D.pdf": "92d8e95d767180fd00790e9138f872cadd759e7d63a7676ff7e97a301aef7be9"
+      }
+    },
+    {
+      "id": "E",
+      "title": "兴奋性神经元拟时序",
+      "kind": "嵌入图",
+      "edit": "轨迹坐标、拟时序色阶与放大区域",
+      "inputs": [
+        "source_data/display_geometry.npz"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter pseudotime 轨迹",
+      "refs": [
+        {
+          "file": "panel_embeddings.py",
+          "name": "draw_panel_e",
+          "start": 42,
+          "end": 66
+        },
+        {
+          "file": "panel_embeddings.py",
+          "name": "points",
+          "start": 13,
+          "end": 17
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        997,
+        798
+      ],
+      "sha256": {
+        "export_E.py": "d4ce49e4527887adf5965bd60d8374a0dba96ad5840819eb4fd8b29f54d499d9",
+        "E.png": "0d6ad3ac63de8c927a9fc5e0a1f068981959dc52215b712219f3a50bf93e45bb",
+        "E.thumb.png": "f9697606ce9698021b8d37ee1d73584746195915016b5842bc4585a00019db15",
+        "E.pdf": "8ea8c21f6d93aa057c437e1d0a0f413f7d8aba13a87f27cbd08fcd55a7b0cdfa"
+      }
+    },
+    {
+      "id": "F",
+      "title": "不同亚群的拟时序分布",
+      "kind": "箱线图",
+      "edit": "各组上下须、四分位数与中位数",
+      "inputs": [
+        "source_data/panel_f_box_estimates.csv"
+      ],
+      "terms": "boxplot 箱形图 pseudotime 轨迹",
+      "refs": [
+        {
+          "file": "panel_trajectory.py",
+          "name": "draw_panel_f",
+          "start": 33,
+          "end": 71
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        865,
+        800
+      ],
+      "sha256": {
+        "export_F.py": "6e3d2c663d81049a94403dd3f39d70c9ab727cb1430482dd3be4d6d14e24d40b",
+        "F.png": "6e899bb69ff76ea6b1b78b95c60166d70ff5d932cb970aefc128957f0f4912f5",
+        "F.thumb.png": "3cc070e86f8c7509ff64ab1ea8611ce274fd937e8148ca9df51022192fd62f89",
+        "F.pdf": "d7cb13d260d14c8b41356fa05b00a4c72bc557b7cda0bbb725cbd7cf2428cc94"
+      }
+    },
+    {
+      "id": "G",
+      "title": "神经元拟时序趋势",
+      "kind": "信号曲线",
+      "edit": "两组轨迹的横坐标与曲线值",
+      "inputs": [
+        "source_data/panel_g_im_l2_4_curve.csv",
+        "source_data/panel_g_im_exn1_curve.csv"
+      ],
+      "terms": "折线图 line profile pseudotime 轨迹",
+      "refs": [
+        {
+          "file": "panel_trajectory.py",
+          "name": "draw_panel_g",
+          "start": 101,
+          "end": 115
+        },
+        {
+          "file": "panel_trajectory.py",
+          "name": "_draw_curve",
+          "start": 74,
+          "end": 98
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1124,
+        1487
+      ],
+      "sha256": {
+        "export_G.py": "b5bab40eb0b23935ddb574cbbbb1e77276062ed5e885c25ca169fc4a53eace3b",
+        "G.png": "368380c6b30ce0b71f4f5eddfce97018f39b8875e8ad3e4716dff5e30dee2bc6",
+        "G.thumb.png": "5751968d064186ccbd5d69a49dae0eb711e9a8eb1dbce50941480dc8a1e403ce",
+        "G.pdf": "fc2bec7016189e5fece1b02e9f22fa32178b64407f3344fbc3bbed61fba2bc1b"
+      }
+    }
+  ]
+}

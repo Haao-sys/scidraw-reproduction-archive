@@ -5,21 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="172 张 SciDraw 原图和作者 R、Python 教程代码索引。">
 <title>SciDraw 原图与源码</title>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=panels2">
 <script src="reference-images.js" defer></script>
-<script src="catalog.js" defer></script>
+<script src="saved.js" defer></script>
+<script src="catalog.js?v=panels2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳至内容</a>
 <header class="top"><div class="frame top-inner">
 <a class="wordmark" href="index.html">科研绘图<span>档案</span></a>
-<nav aria-label="主导航"><a href="index.html#catalog">SciDraw</a><a href="cns/index.html">CNS 模板</a><a href="https://github.com/Haao-sys/scidraw-gallery">源码仓库</a></nav>
+<nav aria-label="主导航"><a href="index.html#catalog">SciDraw</a><a href="cns/index.html">CNS 分图</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">本站仓库</a></nav>
 </div></header>
 <main id="main" class="frame"><section class="intro" aria-labelledby="title">
 <div><h1 id="title">SciDraw<br>原图与源码</h1>
 <p>查找 172 张 SciDraw 原图。156 个案例关联作者教程代码，可在站内查看、复制和下载。</p>
-<nav aria-label="快速入口"><a class="button" href="#catalog">浏览原图 <span aria-hidden="true">↓</span></a><a class="text-link" href="cns/index.html">CNS 模板 <span aria-hidden="true">→</span></a><a class="text-link" href="https://github.com/Haao-sys/scidraw-gallery/archive/e54a5386c6ad58ac071016571c5b2b060d5b4ef2.zip">下载 SciDraw 归档 <span aria-hidden="true">↗</span></a></nav>
-</div><a href="cases/007/" class="featured">
+<nav aria-label="快速入口"><a class="button" href="#catalog">浏览原图 <span aria-hidden="true">↓</span></a><a class="text-link" href="cns/index.html">CNS 分图模板 <span aria-hidden="true">→</span></a><a class="text-link" href="https://github.com/Haao-sys/scidraw-gallery/archive/e54a5386c6ad58ac071016571c5b2b060d5b4ef2.zip">下载 SciDraw 归档 <span aria-hidden="true">↗</span></a></nav>
+</div><a href="cases/007/index.html" class="featured">
 <div class="featured-picture"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/box-violin-dot.png" width="800" height="600" alt="SciDraw 原图 · 小提琴图+箱式图+散点图" fetchpriority="high"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <span><b class="number">007</b> 基础云雨图 · SciDraw 原图 <span aria-hidden="true">↗</span></span>
 </a></section>
@@ -31,1725 +32,1728 @@
 <label>语言<select id="language"><option value="">全部语言</option><option value="r">R</option><option value="python">Python</option></select></label>
 <label>源码<select id="source"><option value="">全部来源</option><option value="archive">有归档代码</option><option value="direct">对应本图代码</option><option value="shared">同篇教程代码</option><option value="no-archive">暂无归档代码</option></select></label>
 </form>
-<p id="empty" hidden>没有匹配的案例。<button class="reset" type="button" id="reset">清除筛选</button></p>
+<div class="catalog-bar"><button type="button" id="saved-only" aria-pressed="false">只看收藏</button>
+<button class="reset" type="button" id="reset">清除筛选</button>
+<a id="other-library" href="cns/index.html#catalog">在 CNS 分图中查找 ↗</a></div>
+<p id="empty" hidden>没有匹配的案例。试试减少关键词或清除筛选。</p>
 <ul class="entries" id="entries"><li class="entry" data-key="001" data-query="001 1 多边形雷达图(fmsb包) 雷达图 radar r 对应本图代码" data-category="雷达图" data-language="r" data-source="direct">
-<a href="cases/001/" class="tile">
+<a href="cases/001/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/1_radar_fmsb.png" width="800" height="394" alt="SciDraw 原图 · 多边形雷达图(fmsb包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">001</span><span>雷达图</span><span class="tile-status">R</span></div>
 <h3>多边形雷达图(fmsb包)</h3></a>
 <nav class="tile-links" aria-label="001 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/1_radar_fmsb.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/001/#tutorial">对应本图代码</a>
+<a href="cases/001/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-001" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="002" data-query="002 2 多边形雷达图+分面(fmsb包) 雷达图 radar r 对应本图代码" data-category="雷达图" data-language="r" data-source="direct">
-<a href="cases/002/" class="tile">
+<a href="cases/002/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/2_radar_fmsb.png" width="800" height="509" alt="SciDraw 原图 · 多边形雷达图+分面(fmsb包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">002</span><span>雷达图</span><span class="tile-status">R</span></div>
 <h3>多边形雷达图+分面(fmsb包)</h3></a>
 <nav class="tile-links" aria-label="002 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/2_radar_fmsb.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/002/#tutorial">对应本图代码</a>
+<a href="cases/002/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-002" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="003" data-query="003 3 圆形雷达图+分面(ggiraphextra包) 雷达图 radar r 对应本图代码" data-category="雷达图" data-language="r" data-source="direct">
-<a href="cases/003/" class="tile">
+<a href="cases/003/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/3_radar_facet.png" width="800" height="228" alt="SciDraw 原图 · 圆形雷达图+分面(ggiraphExtra包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">003</span><span>雷达图</span><span class="tile-status">R</span></div>
 <h3>圆形雷达图+分面(ggiraphExtra包)</h3></a>
 <nav class="tile-links" aria-label="003 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/3_radar_facet.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/003/#tutorial">对应本图代码</a>
+<a href="cases/003/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-003" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="004" data-query="004 4 圆形雷达图+分面+外圈(ggradar包) 雷达图 radar r 对应本图代码" data-category="雷达图" data-language="r" data-source="direct">
-<a href="cases/004/" class="tile">
+<a href="cases/004/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/4_radar_facet.png" width="800" height="480" alt="SciDraw 原图 · 圆形雷达图+分面+外圈(ggradar包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">004</span><span>雷达图</span><span class="tile-status">R</span></div>
 <h3>圆形雷达图+分面+外圈(ggradar包)</h3></a>
 <nav class="tile-links" aria-label="004 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/4_radar_facet.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/004/#tutorial">对应本图代码</a>
+<a href="cases/004/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-004" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="005" data-query="005 5 圆形雷达图+lmm-anova 雷达图 radar r 对应本图代码" data-category="雷达图" data-language="r" data-source="direct">
-<a href="cases/005/" class="tile">
+<a href="cases/005/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/radar1.png" width="800" height="800" alt="SciDraw 原图 · 圆形雷达图+LMM-ANOVA" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">005</span><span>雷达图</span><span class="tile-status">R</span></div>
 <h3>圆形雷达图+LMM-ANOVA</h3></a>
 <nav class="tile-links" aria-label="005 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/radar1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/005/#tutorial">对应本图代码</a>
+<a href="cases/005/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-005" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="006" data-query="006 6 圆形雷达图+差值比较（黄点） 雷达图 radar r 对应本图代码" data-category="雷达图" data-language="r" data-source="direct">
-<a href="cases/006/" class="tile">
+<a href="cases/006/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/radar2.png" width="800" height="800" alt="SciDraw 原图 · 圆形雷达图+差值比较（黄点）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">006</span><span>雷达图</span><span class="tile-status">R</span></div>
 <h3>圆形雷达图+差值比较（黄点）</h3></a>
 <nav class="tile-links" aria-label="006 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/radar2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/006/#tutorial">对应本图代码</a>
+<a href="cases/006/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-006" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="007" data-query="007 7 小提琴图+箱式图+散点图 云雨图 raincloud r 对应本图代码" data-category="云雨图" data-language="r" data-source="direct">
-<a href="cases/007/" class="tile">
+<a href="cases/007/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/box-violin-dot.png" width="800" height="600" alt="SciDraw 原图 · 小提琴图+箱式图+散点图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">007</span><span>云雨图</span><span class="tile-status">R</span></div>
 <h3>小提琴图+箱式图+散点图</h3></a>
 <nav class="tile-links" aria-label="007 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/box-violin-dot.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/007/#tutorial">对应本图代码</a>
+<a href="cases/007/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-007" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="008" data-query="008 8 小提琴图+箱式图+蜂窝图 云雨图 raincloud r 对应本图代码" data-category="云雨图" data-language="r" data-source="direct">
-<a href="cases/008/" class="tile">
+<a href="cases/008/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/raincloud.png" width="800" height="560" alt="SciDraw 原图 · 小提琴图+箱式图+蜂窝图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">008</span><span>云雨图</span><span class="tile-status">R</span></div>
 <h3>小提琴图+箱式图+蜂窝图</h3></a>
 <nav class="tile-links" aria-label="008 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/raincloud.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/008/#tutorial">对应本图代码</a>
+<a href="cases/008/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-008" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="009" data-query="009 9 差异云雨图+分位数(gghalves包) 云雨图 raincloud r 对应本图代码" data-category="云雨图" data-language="r" data-source="direct">
-<a href="cases/009/" class="tile">
+<a href="cases/009/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/diff_raincloud_1.png" width="800" height="387" alt="SciDraw 原图 · 差异云雨图+分位数(gghalves包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">009</span><span>云雨图</span><span class="tile-status">R</span></div>
 <h3>差异云雨图+分位数(gghalves包)</h3></a>
 <nav class="tile-links" aria-label="009 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/diff_raincloud_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/009/#tutorial">对应本图代码</a>
+<a href="cases/009/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-009" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="010" data-query="010 10 差异云雨图+分组(gghalves包) 云雨图 raincloud r 对应本图代码" data-category="云雨图" data-language="r" data-source="direct">
-<a href="cases/010/" class="tile">
+<a href="cases/010/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/diff_raincloud_2.png" width="800" height="500" alt="SciDraw 原图 · 差异云雨图+分组(gghalves包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">010</span><span>云雨图</span><span class="tile-status">R</span></div>
 <h3>差异云雨图+分组(gghalves包)</h3></a>
 <nav class="tile-links" aria-label="010 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/diff_raincloud_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/010/#tutorial">对应本图代码</a>
+<a href="cases/010/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-010" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="011" data-query="011 11 差异云雨图+雨滴(ggdist包) 云雨图 raincloud r 对应本图代码" data-category="云雨图" data-language="r" data-source="direct">
-<a href="cases/011/" class="tile">
+<a href="cases/011/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/diff_raincloud_3.png" width="488" height="800" alt="SciDraw 原图 · 差异云雨图+雨滴(ggdist包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">011</span><span>云雨图</span><span class="tile-status">R</span></div>
 <h3>差异云雨图+雨滴(ggdist包)</h3></a>
 <nav class="tile-links" aria-label="011 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/diff_raincloud_3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/011/#tutorial">对应本图代码</a>
+<a href="cases/011/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-011" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="012" data-query="012 12 局部放大火山图 zoom volcano-zoom  暂无归档代码" data-category="zoom" data-language="" data-source="no-archive">
-<a href="cases/012/" class="tile">
+<a href="cases/012/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/zoom_volcano.png" width="2100" height="1410" alt="SciDraw 原图 · 局部放大火山图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">012</span><span>zoom</span><span class="tile-status">暂无归档代码</span></div>
 <h3>局部放大火山图</h3></a>
 <nav class="tile-links" aria-label="012 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/zoom_volcano.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/012/#tutorial">暂无归档代码</a>
+<a href="cases/012/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-012" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="013" data-query="013 13 局部放大pca图-1 zoom scatter-zoom  暂无归档代码" data-category="zoom" data-language="" data-source="no-archive">
-<a href="cases/013/" class="tile">
+<a href="cases/013/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/zoom_pca_1.png" width="2250" height="1500" alt="SciDraw 原图 · 局部放大PCA图-1" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">013</span><span>zoom</span><span class="tile-status">暂无归档代码</span></div>
 <h3>局部放大PCA图-1</h3></a>
 <nav class="tile-links" aria-label="013 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/zoom_pca_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/013/#tutorial">暂无归档代码</a>
+<a href="cases/013/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-013" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="014" data-query="014 14 局部放大pca图-2 zoom scatter-zoom  暂无归档代码" data-category="zoom" data-language="" data-source="no-archive">
-<a href="cases/014/" class="tile">
+<a href="cases/014/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/zoom_pca_2.png" width="800" height="555" alt="SciDraw 原图 · 局部放大PCA图-2" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">014</span><span>zoom</span><span class="tile-status">暂无归档代码</span></div>
 <h3>局部放大PCA图-2</h3></a>
 <nav class="tile-links" aria-label="014 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/zoom_pca_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/014/#tutorial">暂无归档代码</a>
+<a href="cases/014/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-014" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="015" data-query="015 15 局部放大散点图 zoom scatter-zoom  暂无归档代码" data-category="zoom" data-language="" data-source="no-archive">
-<a href="cases/015/" class="tile">
+<a href="cases/015/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/zoom_scatter.png" width="800" height="1029" alt="SciDraw 原图 · 局部放大散点图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">015</span><span>zoom</span><span class="tile-status">暂无归档代码</span></div>
 <h3>局部放大散点图</h3></a>
 <nav class="tile-links" aria-label="015 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/zoom_scatter.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/015/#tutorial">暂无归档代码</a>
+<a href="cases/015/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-015" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="016" data-query="016 16 拟合曲线+残差箱式图（r版） 相关性图 scatter-fit r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/016/" class="tile">
+<a href="cases/016/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/comprehensive_correlation.png" width="800" height="800" alt="SciDraw 原图 · 拟合曲线+残差箱式图（R版）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">016</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>拟合曲线+残差箱式图（R版）</h3></a>
 <nav class="tile-links" aria-label="016 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/comprehensive_correlation.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/016/#tutorial">对应本图代码</a>
+<a href="cases/016/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-016" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="017" data-query="017 17 拟合曲线+残差箱式图（python版） 相关性图 scatter-fit python 对应本图代码" data-category="相关性图" data-language="python" data-source="direct">
-<a href="cases/017/" class="tile">
+<a href="cases/017/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/comprehensive_correlation.py.png" width="800" height="796" alt="SciDraw 原图 · 拟合曲线+残差箱式图（Python版）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">017</span><span>相关性图</span><span class="tile-status">PYTHON</span></div>
 <h3>拟合曲线+残差箱式图（Python版）</h3></a>
 <nav class="tile-links" aria-label="017 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/comprehensive_correlation.py.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/017/#tutorial">对应本图代码</a>
+<a href="cases/017/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-017" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="018" data-query="018 18 一维变量(corrplot包) 相关性图 correlation-heatmap r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/018/" class="tile">
+<a href="cases/018/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/corrplot/corrplot.correlation_heatmap.png" width="800" height="729" alt="SciDraw 原图 · 一维变量(corrplot包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">018</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量(corrplot包)</h3></a>
 <nav class="tile-links" aria-label="018 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/corrplot/corrplot.correlation_heatmap.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/018/#tutorial">对应本图代码</a>
+<a href="cases/018/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-018" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="019" data-query="019 19 一维变量(corrplot包)+柱形图 相关性图 correlation-heatmap r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/019/" class="tile">
+<a href="cases/019/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/correlation_heatmap.png" width="800" height="476" alt="SciDraw 原图 · 一维变量(corrplot包)+柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">019</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量(corrplot包)+柱形图</h3></a>
 <nav class="tile-links" aria-label="019 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/correlation_heatmap.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/019/#tutorial">对应本图代码</a>
+<a href="cases/019/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-019" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="020" data-query="020 20 一维变量(seaborn库)+层次聚类（python版） 相关性图 correlation-clustered python 对应本图代码" data-category="相关性图" data-language="python" data-source="direct">
-<a href="cases/020/" class="tile">
+<a href="cases/020/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/double_clustermap.AI.png" width="800" height="669" alt="SciDraw 原图 · 一维变量(seaborn库)+层次聚类（Python版）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">020</span><span>相关性图</span><span class="tile-status">PYTHON</span></div>
 <h3>一维变量(seaborn库)+层次聚类（Python版）</h3></a>
 <nav class="tile-links" aria-label="020 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/double_clustermap.AI.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/020/#tutorial">对应本图代码</a>
+<a href="cases/020/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-020" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="021" data-query="021 21 一维变量(complexheatmap包)+上/下三角为2个分组（同一配色） 相关性图 heatmap-triangle r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/021/" class="tile">
+<a href="cases/021/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/double_heatmap_1color.png" width="761" height="800" alt="SciDraw 原图 · 一维变量(ComplexHeatmap包)+上/下三角为2个分组（同一配色）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">021</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量(ComplexHeatmap包)+上/下三角为2个分组（同一配色）</h3></a>
 <nav class="tile-links" aria-label="021 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/double_heatmap_1color.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/021/#tutorial">对应本图代码</a>
+<a href="cases/021/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-021" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="022" data-query="022 22 一维变量(complexheatmap包)+上/下三角为2个分组（不同配色） 相关性图 heatmap-triangle r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/022/" class="tile">
+<a href="cases/022/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/double_heatmap_2color.png" width="735" height="800" alt="SciDraw 原图 · 一维变量(ComplexHeatmap包)+上/下三角为2个分组（不同配色）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">022</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量(ComplexHeatmap包)+上/下三角为2个分组（不同配色）</h3></a>
 <nav class="tile-links" aria-label="022 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/double_heatmap_2color.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/022/#tutorial">对应本图代码</a>
+<a href="cases/022/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-022" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="023" data-query="023 23 一维变量(ggplot2包)+层次聚类 相关性图 correlation-clustered r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/023/" class="tile">
+<a href="cases/023/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/correlation_heatmap_hcluster.png" width="800" height="517" alt="SciDraw 原图 · 一维变量(ggplot2包)+层次聚类" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">023</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量(ggplot2包)+层次聚类</h3></a>
 <nav class="tile-links" aria-label="023 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/correlation_heatmap_hcluster.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/023/#tutorial">对应本图代码</a>
+<a href="cases/023/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-023" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="024" data-query="024 24 二维变量(pheatmap包) 相关性图 heatmap r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/024/" class="tile">
+<a href="cases/024/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/pheatmap/pheatmap.correlation_heatmap.png" width="800" height="510" alt="SciDraw 原图 · 二维变量(pheatmap包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">024</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>二维变量(pheatmap包)</h3></a>
 <nav class="tile-links" aria-label="024 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/pheatmap/pheatmap.correlation_heatmap.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/024/#tutorial">对应本图代码</a>
+<a href="cases/024/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-024" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="025" data-query="025 25 位点饱和突变能量热图 相关性图 heatmap r 同篇教程代码" data-category="相关性图" data-language="r" data-source="shared">
-<a href="cases/025/" class="tile">
+<a href="cases/025/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/geom_raster.png" width="800" height="400" alt="SciDraw 原图 · 位点饱和突变能量热图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">025</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>位点饱和突变能量热图</h3></a>
 <nav class="tile-links" aria-label="025 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/geom_raster.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/025/#tutorial">同篇教程代码</a>
+<a href="cases/025/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-025" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="026" data-query="026 26 位点饱和突变能量热图(geom_tile) 相关性图 heatmap r 同篇教程代码" data-category="相关性图" data-language="r" data-source="shared">
-<a href="cases/026/" class="tile">
+<a href="cases/026/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/geom_tile.png" width="800" height="400" alt="SciDraw 原图 · 位点饱和突变能量热图(geom_tile)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">026</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>位点饱和突变能量热图(geom_tile)</h3></a>
 <nav class="tile-links" aria-label="026 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/geom_tile.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/026/#tutorial">同篇教程代码</a>
+<a href="cases/026/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-026" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="027" data-query="027 27 二维变量(ggplot2包)+分面 相关性图 marker-dotplot r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/027/" class="tile">
+<a href="cases/027/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/corr_Dotplot_sig1.png" width="800" height="565" alt="SciDraw 原图 · 二维变量(ggplot2包)+分面" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">027</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>二维变量(ggplot2包)+分面</h3></a>
 <nav class="tile-links" aria-label="027 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/corr_Dotplot_sig1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/027/#tutorial">对应本图代码</a>
+<a href="cases/027/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-027" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="028" data-query="028 28 二维变量(ggplot2包)+分组 相关性图 marker-dotplot r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/028/" class="tile">
+<a href="cases/028/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/corr_Dotplot_sig2.png" width="800" height="586" alt="SciDraw 原图 · 二维变量(ggplot2包)+分组" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">028</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>二维变量(ggplot2包)+分组</h3></a>
 <nav class="tile-links" aria-label="028 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/corr_Dotplot_sig2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/028/#tutorial">对应本图代码</a>
+<a href="cases/028/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-028" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="029" data-query="029 29 一维变量(ggally包)+线性回归 相关性图 correlation-matrix r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/029/" class="tile">
+<a href="cases/029/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/correlation_ggpair.png" width="800" height="571" alt="SciDraw 原图 · 一维变量(GGally包)+线性回归" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">029</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量(GGally包)+线性回归</h3></a>
 <nav class="tile-links" aria-label="029 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/correlation_ggpair.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/029/#tutorial">对应本图代码</a>
+<a href="cases/029/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-029" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="030" data-query="030 30 一维变量(ggally包)+网络图 相关性图 correlation-matrix r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/030/" class="tile">
+<a href="cases/030/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/p1_p2.png" width="800" height="596" alt="SciDraw 原图 · 一维变量(GGally包)+网络图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">030</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量(GGally包)+网络图</h3></a>
 <nav class="tile-links" aria-label="030 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/p1_p2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/030/#tutorial">对应本图代码</a>
+<a href="cases/030/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-030" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="031" data-query="031 31 一维变量+核密度(python版)-彩虹色 相关性图 correlation-matrix python 同篇教程代码" data-category="相关性图" data-language="python" data-source="shared">
-<a href="cases/031/" class="tile">
+<a href="cases/031/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/Corr_matrix_demo_rainbow.png" width="800" height="674" alt="SciDraw 原图 · 一维变量+核密度(Python版)-彩虹色" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">031</span><span>相关性图</span><span class="tile-status">PYTHON</span></div>
 <h3>一维变量+核密度(Python版)-彩虹色</h3></a>
 <nav class="tile-links" aria-label="031 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/Corr_matrix_demo_rainbow.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/031/#tutorial">同篇教程代码</a>
+<a href="cases/031/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-031" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="032" data-query="032 32 一维变量+核密度(python版)-红色 相关性图 correlation-matrix python 同篇教程代码" data-category="相关性图" data-language="python" data-source="shared">
-<a href="cases/032/" class="tile">
+<a href="cases/032/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/Corr_matrix_demo_red.png" width="800" height="674" alt="SciDraw 原图 · 一维变量+核密度(Python版)-红色" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">032</span><span>相关性图</span><span class="tile-status">PYTHON</span></div>
 <h3>一维变量+核密度(Python版)-红色</h3></a>
 <nav class="tile-links" aria-label="032 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/Corr_matrix_demo_red.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/032/#tutorial">同篇教程代码</a>
+<a href="cases/032/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-032" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="033" data-query="033 33 一维变量+核密度(r版)-彩虹色 相关性图 correlation-matrix r 同篇教程代码" data-category="相关性图" data-language="r" data-source="shared">
-<a href="cases/033/" class="tile">
+<a href="cases/033/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/density_corr_matrix.rainbow.png" width="800" height="651" alt="SciDraw 原图 · 一维变量+核密度(R版)-彩虹色" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">033</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量+核密度(R版)-彩虹色</h3></a>
 <nav class="tile-links" aria-label="033 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/density_corr_matrix.rainbow.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/033/#tutorial">同篇教程代码</a>
+<a href="cases/033/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-033" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="034" data-query="034 34 一维变量+核密度(r版)-红色 相关性图 correlation-matrix r 同篇教程代码" data-category="相关性图" data-language="r" data-source="shared">
-<a href="cases/034/" class="tile">
+<a href="cases/034/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/density_corr_matrix.red.png" width="800" height="651" alt="SciDraw 原图 · 一维变量+核密度(R版)-红色" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">034</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>一维变量+核密度(R版)-红色</h3></a>
 <nav class="tile-links" aria-label="034 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/density_corr_matrix.red.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/034/#tutorial">同篇教程代码</a>
+<a href="cases/034/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-034" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="035" data-query="035 35 多维变量(linket包) 相关性图 network r 对应本图代码" data-category="相关性图" data-language="r" data-source="direct">
-<a href="cases/035/" class="tile">
+<a href="cases/035/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/mantel_test/mantel_test.corr_heatmap.png" width="800" height="517" alt="SciDraw 原图 · 多维变量(linkET包)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">035</span><span>相关性图</span><span class="tile-status">R</span></div>
 <h3>多维变量(linkET包)</h3></a>
 <nav class="tile-links" aria-label="035 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/mantel_test/mantel_test.corr_heatmap.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/035/#tutorial">对应本图代码</a>
+<a href="cases/035/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-035" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="036" data-query="036 36 upset图-无分组 upset图/venn图 upset r 同篇教程代码" data-category="upset图/Venn图" data-language="r" data-source="shared">
-<a href="cases/036/" class="tile">
+<a href="cases/036/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/upsetR_plot/upsetR_plot.png" width="800" height="492" alt="SciDraw 原图 · upset图-无分组" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">036</span><span>upset图/Venn图</span><span class="tile-status">R</span></div>
 <h3>upset图-无分组</h3></a>
 <nav class="tile-links" aria-label="036 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/upsetR_plot/upsetR_plot.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/036/#tutorial">同篇教程代码</a>
+<a href="cases/036/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-036" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="037" data-query="037 37 upset图-有分组 upset图/venn图 upset r 同篇教程代码" data-category="upset图/Venn图" data-language="r" data-source="shared">
-<a href="cases/037/" class="tile">
+<a href="cases/037/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ComplexUpset_plot/ComplexUpset_plot.png" width="800" height="333" alt="SciDraw 原图 · upset图-有分组" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">037</span><span>upset图/Venn图</span><span class="tile-status">R</span></div>
 <h3>upset图-有分组</h3></a>
 <nav class="tile-links" aria-label="037 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ComplexUpset_plot/ComplexUpset_plot.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/037/#tutorial">同篇教程代码</a>
+<a href="cases/037/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-037" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="038" data-query="038 38 二元venn图 upset图/venn图 venn r 同篇教程代码" data-category="upset图/Venn图" data-language="r" data-source="shared">
-<a href="cases/038/" class="tile">
+<a href="cases/038/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ComplexUpset_plot/Venn_plot.png" width="500" height="500" alt="SciDraw 原图 · 二元Venn图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">038</span><span>upset图/Venn图</span><span class="tile-status">R</span></div>
 <h3>二元Venn图</h3></a>
 <nav class="tile-links" aria-label="038 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ComplexUpset_plot/Venn_plot.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/038/#tutorial">同篇教程代码</a>
+<a href="cases/038/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-038" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="039" data-query="039 39 动态交互+渐变色+桑基图1 桑基/冲击图 sankey r 对应本图代码" data-category="桑基/冲击图" data-language="r" data-source="direct">
-<a href="cases/039/" class="tile">
+<a href="cases/039/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/sankey1.png" width="800" height="589" alt="SciDraw 原图 · 动态交互+渐变色+桑基图1" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">039</span><span>桑基/冲击图</span><span class="tile-status">R</span></div>
 <h3>动态交互+渐变色+桑基图1</h3></a>
 <nav class="tile-links" aria-label="039 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/sankey1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/039/#tutorial">对应本图代码</a>
+<a href="cases/039/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-039" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="040" data-query="040 40 动态交互+渐变色+桑基图2 桑基/冲击图 sankey r 对应本图代码" data-category="桑基/冲击图" data-language="r" data-source="direct">
-<a href="cases/040/" class="tile">
+<a href="cases/040/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/sankey2.png" width="800" height="600" alt="SciDraw 原图 · 动态交互+渐变色+桑基图2" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">040</span><span>桑基/冲击图</span><span class="tile-status">R</span></div>
 <h3>动态交互+渐变色+桑基图2</h3></a>
 <nav class="tile-links" aria-label="040 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/sankey2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/040/#tutorial">对应本图代码</a>
+<a href="cases/040/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-040" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="041" data-query="041 41 冲击图 桑基/冲击图 alluvial r 对应本图代码" data-category="桑基/冲击图" data-language="r" data-source="direct">
-<a href="cases/041/" class="tile">
+<a href="cases/041/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ggalluvial_plot.png" width="769" height="799" alt="SciDraw 原图 · 冲击图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">041</span><span>桑基/冲击图</span><span class="tile-status">R</span></div>
 <h3>冲击图</h3></a>
 <nav class="tile-links" aria-label="041 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ggalluvial_plot.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/041/#tutorial">对应本图代码</a>
+<a href="cases/041/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-041" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="042" data-query="042 42 限制性立方样条(rcs)分析 限制性立方样条图 trend-smooth r 对应本图代码" data-category="限制性立方样条图" data-language="r" data-source="direct">
-<a href="cases/042/" class="tile">
+<a href="cases/042/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/RCS.png" width="800" height="658" alt="SciDraw 原图 · 限制性立方样条(RCS)分析" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">042</span><span>限制性立方样条图</span><span class="tile-status">R</span></div>
 <h3>限制性立方样条(RCS)分析</h3></a>
 <nav class="tile-links" aria-label="042 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/RCS.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/042/#tutorial">对应本图代码</a>
+<a href="cases/042/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-042" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="043" data-query="043 43 环形热图+venn 基因/蛋白表达图 heatmap-circular-venn r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/043/" class="tile">
+<a href="cases/043/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circos_heatmap.png" width="800" height="800" alt="SciDraw 原图 · 环形热图+Venn" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">043</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>环形热图+Venn</h3></a>
 <nav class="tile-links" aria-label="043 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circos_heatmap.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/043/#tutorial">对应本图代码</a>
+<a href="cases/043/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-043" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="044" data-query="044 44 环形热图+upset 基因/蛋白表达图 heatmap-circular-upset r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/044/" class="tile">
+<a href="cases/044/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circos_heatmap_upset.png" width="800" height="800" alt="SciDraw 原图 · 环形热图+Upset" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">044</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>环形热图+Upset</h3></a>
 <nav class="tile-links" aria-label="044 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circos_heatmap_upset.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/044/#tutorial">对应本图代码</a>
+<a href="cases/044/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-044" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="045" data-query="045 45 添加显著性星号的热图-空白行 基因/蛋白表达图 heatmap-marked r 同篇教程代码" data-category="基因/蛋白表达图" data-language="r" data-source="shared">
-<a href="cases/045/" class="tile">
+<a href="cases/045/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/heatmap-significant.png" width="400" height="800" alt="SciDraw 原图 · 添加显著性星号的热图-空白行" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">045</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>添加显著性星号的热图-空白行</h3></a>
 <nav class="tile-links" aria-label="045 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/heatmap-significant.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/045/#tutorial">同篇教程代码</a>
+<a href="cases/045/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-045" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="046" data-query="046 46 添加显著性星号的热图-分面 基因/蛋白表达图 heatmap-marked r 同篇教程代码" data-category="基因/蛋白表达图" data-language="r" data-source="shared">
-<a href="cases/046/" class="tile">
+<a href="cases/046/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/heatmap-significant-facet.png" width="400" height="800" alt="SciDraw 原图 · 添加显著性星号的热图-分面" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">046</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>添加显著性星号的热图-分面</h3></a>
 <nav class="tile-links" aria-label="046 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/heatmap-significant-facet.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/046/#tutorial">同篇教程代码</a>
+<a href="cases/046/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-046" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="047" data-query="047 47 基础热图-对称风格 基因/蛋白表达图 heatmap r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/047/" class="tile">
+<a href="cases/047/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/paired_tiles.png" width="800" height="676" alt="SciDraw 原图 · 基础热图-对称风格" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">047</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>基础热图-对称风格</h3></a>
 <nav class="tile-links" aria-label="047 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/paired_tiles.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/047/#tutorial">对应本图代码</a>
+<a href="cases/047/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-047" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="048" data-query="048 48 基础热图-分面风格 基因/蛋白表达图 heatmap-marked r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/048/" class="tile">
+<a href="cases/048/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/facet_tiles.png" width="800" height="300" alt="SciDraw 原图 · 基础热图-分面风格" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">048</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>基础热图-分面风格</h3></a>
 <nav class="tile-links" aria-label="048 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/facet_tiles.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/048/#tutorial">对应本图代码</a>
+<a href="cases/048/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-048" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="049" data-query="049 49 火山图+gsea_msigdb富集得分 基因/蛋白表达图 volcano-gsea r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/049/" class="tile">
+<a href="cases/049/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_ES.png" width="800" height="640" alt="SciDraw 原图 · 火山图+GSEA_MSigDB富集得分" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">049</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>火山图+GSEA_MSigDB富集得分</h3></a>
 <nav class="tile-links" aria-label="049 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_ES.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/049/#tutorial">对应本图代码</a>
+<a href="cases/049/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-049" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="050" data-query="050 50 双曲线火山图 基因/蛋白表达图 volcano-hyperbolic r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/050/" class="tile">
+<a href="cases/050/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_CRISPR.png" width="800" height="320" alt="SciDraw 原图 · 双曲线火山图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">050</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>双曲线火山图</h3></a>
 <nav class="tile-links" aria-label="050 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_CRISPR.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/050/#tutorial">对应本图代码</a>
+<a href="cases/050/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-050" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="051" data-query="051 51 垂直线火山图 基因/蛋白表达图 volcano r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/051/" class="tile">
+<a href="cases/051/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_convention.png" width="800" height="666" alt="SciDraw 原图 · 垂直线火山图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">051</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>垂直线火山图</h3></a>
 <nav class="tile-links" aria-label="051 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_convention.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/051/#tutorial">对应本图代码</a>
+<a href="cases/051/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-051" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="052" data-query="052 52 多个组织-火山图 基因/蛋白表达图 faceted-volcano r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/052/" class="tile">
+<a href="cases/052/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_facet1.png" width="800" height="330" alt="SciDraw 原图 · 多个组织-火山图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">052</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>多个组织-火山图</h3></a>
 <nav class="tile-links" aria-label="052 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_facet1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/052/#tutorial">对应本图代码</a>
+<a href="cases/052/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-052" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="053" data-query="053 53 多个细胞群-火山图 基因/蛋白表达图 faceted-volcano r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/053/" class="tile">
+<a href="cases/053/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_facet2.png" width="800" height="300" alt="SciDraw 原图 · 多个细胞群-火山图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">053</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>多个细胞群-火山图</h3></a>
 <nav class="tile-links" aria-label="053 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_facet2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/053/#tutorial">对应本图代码</a>
+<a href="cases/053/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-053" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="054" data-query="054 54 多个比较组-火山图 基因/蛋白表达图 faceted-volcano r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/054/" class="tile">
+<a href="cases/054/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_facet3.png" width="800" height="800" alt="SciDraw 原图 · 多个比较组-火山图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">054</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>多个比较组-火山图</h3></a>
 <nav class="tile-links" aria-label="054 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_facet3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/054/#tutorial">对应本图代码</a>
+<a href="cases/054/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-054" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="055" data-query="055 55 火山图+富集网络图 基因/蛋白表达图 volcano-network r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/055/" class="tile">
+<a href="cases/055/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_enrich1.png" width="800" height="386" alt="SciDraw 原图 · 火山图+富集网络图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">055</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>火山图+富集网络图</h3></a>
 <nav class="tile-links" aria-label="055 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_enrich1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/055/#tutorial">对应本图代码</a>
+<a href="cases/055/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-055" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="056" data-query="056 56 火山图+富集条形图1 基因/蛋白表达图 volcano-enrichment r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/056/" class="tile">
+<a href="cases/056/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_enrich2.png" width="800" height="266" alt="SciDraw 原图 · 火山图+富集条形图1" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">056</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>火山图+富集条形图1</h3></a>
 <nav class="tile-links" aria-label="056 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_enrich2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/056/#tutorial">对应本图代码</a>
+<a href="cases/056/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-056" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="057" data-query="057 57 火山图+富集条形图2 基因/蛋白表达图 volcano-enrichment r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/057/" class="tile">
+<a href="cases/057/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/volcano_enrich3.png" width="800" height="293" alt="SciDraw 原图 · 火山图+富集条形图2" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">057</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>火山图+富集条形图2</h3></a>
 <nav class="tile-links" aria-label="057 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/volcano_enrich3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/057/#tutorial">对应本图代码</a>
+<a href="cases/057/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-057" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="058" data-query="058 58 火山图+内嵌富集条形图1 基因/蛋白表达图 volcano-inset  暂无归档代码" data-category="基因/蛋白表达图" data-language="" data-source="no-archive">
-<a href="cases/058/" class="tile">
+<a href="cases/058/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/linear_volcano_GObar.png" width="1200" height="1560" alt="SciDraw 原图 · 火山图+内嵌富集条形图1" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">058</span><span>基因/蛋白表达图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>火山图+内嵌富集条形图1</h3></a>
 <nav class="tile-links" aria-label="058 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/linear_volcano_GObar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/058/#tutorial">暂无归档代码</a>
+<a href="cases/058/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-058" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="059" data-query="059 59 火山图+内嵌富集条形图2 基因/蛋白表达图 volcano-inset  暂无归档代码" data-category="基因/蛋白表达图" data-language="" data-source="no-archive">
-<a href="cases/059/" class="tile">
+<a href="cases/059/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/hyperbolic_volcano_KEGGbar.png" width="1200" height="1560" alt="SciDraw 原图 · 火山图+内嵌富集条形图2" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">059</span><span>基因/蛋白表达图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>火山图+内嵌富集条形图2</h3></a>
 <nav class="tile-links" aria-label="059 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/hyperbolic_volcano_KEGGbar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/059/#tutorial">暂无归档代码</a>
+<a href="cases/059/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-059" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="060" data-query="060 60 气泡热图-空白行 基因/蛋白表达图 marker-dotplot r 同篇教程代码" data-category="基因/蛋白表达图" data-language="r" data-source="shared">
-<a href="cases/060/" class="tile">
+<a href="cases/060/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/bubble-heatmap-nature.png" width="600" height="800" alt="SciDraw 原图 · 气泡热图-空白行" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">060</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>气泡热图-空白行</h3></a>
 <nav class="tile-links" aria-label="060 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/bubble-heatmap-nature.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/060/#tutorial">同篇教程代码</a>
+<a href="cases/060/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-060" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="061" data-query="061 61 气泡热图-分面 基因/蛋白表达图 marker-dotplot r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/061/" class="tile">
+<a href="cases/061/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/bubble-heatmap.png" width="533" height="800" alt="SciDraw 原图 · 气泡热图-分面" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">061</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>气泡热图-分面</h3></a>
 <nav class="tile-links" aria-label="061 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/bubble-heatmap.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/061/#tutorial">对应本图代码</a>
+<a href="cases/061/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-061" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="062" data-query="062 62 logfc-fc-1 基因/蛋白表达图 effect-quadrant r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/062/" class="tile">
+<a href="cases/062/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/FC_FC_science.png" width="800" height="800" alt="SciDraw 原图 · logFC-FC-1" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">062</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>logFC-FC-1</h3></a>
 <nav class="tile-links" aria-label="062 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/FC_FC_science.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/062/#tutorial">对应本图代码</a>
+<a href="cases/062/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-062" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="063" data-query="063 63 logfc-fc-2 基因/蛋白表达图 effect-quadrant r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/063/" class="tile">
+<a href="cases/063/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/FC_FC_cell.png" width="800" height="800" alt="SciDraw 原图 · logFC-FC-2" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">063</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>logFC-FC-2</h3></a>
 <nav class="tile-links" aria-label="063 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/FC_FC_cell.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/063/#tutorial">对应本图代码</a>
+<a href="cases/063/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-063" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="064" data-query="064 64 logfc-fc-象限1 基因/蛋白表达图 effect-quadrant r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/064/" class="tile">
+<a href="cases/064/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/FC-FC_grid_1.png" width="800" height="514" alt="SciDraw 原图 · logFC-FC-象限1" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">064</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>logFC-FC-象限1</h3></a>
 <nav class="tile-links" aria-label="064 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/FC-FC_grid_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/064/#tutorial">对应本图代码</a>
+<a href="cases/064/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-064" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="065" data-query="065 65 logfc-fc-象限2 基因/蛋白表达图 effect-quadrant r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/065/" class="tile">
+<a href="cases/065/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/FC-FC_grid_2.png" width="800" height="400" alt="SciDraw 原图 · logFC-FC-象限2" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">065</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>logFC-FC-象限2</h3></a>
 <nav class="tile-links" aria-label="065 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/FC-FC_grid_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/065/#tutorial">对应本图代码</a>
+<a href="cases/065/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-065" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="066" data-query="066 66 丰度差异蜂群图-分面 基因/蛋白表达图 box r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/066/" class="tile">
+<a href="cases/066/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/logFC_beeswarm_1.png" width="611" height="800" alt="SciDraw 原图 · 丰度差异蜂群图-分面" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">066</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>丰度差异蜂群图-分面</h3></a>
 <nav class="tile-links" aria-label="066 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/logFC_beeswarm_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/066/#tutorial">对应本图代码</a>
+<a href="cases/066/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-066" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="067" data-query="067 67 丰度差异蜂群图 基因/蛋白表达图 box r 对应本图代码" data-category="基因/蛋白表达图" data-language="r" data-source="direct">
-<a href="cases/067/" class="tile">
+<a href="cases/067/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/logFC_beeswarm_2.png" width="800" height="716" alt="SciDraw 原图 · 丰度差异蜂群图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">067</span><span>基因/蛋白表达图</span><span class="tile-status">R</span></div>
 <h3>丰度差异蜂群图</h3></a>
 <nav class="tile-links" aria-label="067 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/logFC_beeswarm_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/067/#tutorial">对应本图代码</a>
+<a href="cases/067/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-067" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="068" data-query="068 68 pcoa可视化+边缘箱式图 pcoa/nmds/umap图 ordination-marginal r 对应本图代码" data-category="PCoA/NMDS/UMAP图" data-language="r" data-source="direct">
-<a href="cases/068/" class="tile">
+<a href="cases/068/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/results/PCoA_box_dot_combine.png" width="800" height="800" alt="SciDraw 原图 · PCoA可视化+边缘箱式图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">068</span><span>PCoA/NMDS/UMAP图</span><span class="tile-status">R</span></div>
 <h3>PCoA可视化+边缘箱式图</h3></a>
 <nav class="tile-links" aria-label="068 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/results/PCoA_box_dot_combine.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/068/#tutorial">对应本图代码</a>
+<a href="cases/068/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-068" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="069" data-query="069 69 nmds可视化+边缘箱式图 pcoa/nmds/umap图 ordination-marginal r 同篇教程代码" data-category="PCoA/NMDS/UMAP图" data-language="r" data-source="shared">
-<a href="cases/069/" class="tile">
+<a href="cases/069/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/results/NMDS_box_dot_combine.png" width="800" height="800" alt="SciDraw 原图 · NMDS可视化+边缘箱式图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">069</span><span>PCoA/NMDS/UMAP图</span><span class="tile-status">R</span></div>
 <h3>NMDS可视化+边缘箱式图</h3></a>
 <nav class="tile-links" aria-label="069 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/results/NMDS_box_dot_combine.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/069/#tutorial">同篇教程代码</a>
+<a href="cases/069/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-069" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="070" data-query="070 70 pcoa可视化+多分组边缘箱式图 pcoa/nmds/umap图 ordination-marginal r 对应本图代码" data-category="PCoA/NMDS/UMAP图" data-language="r" data-source="direct">
-<a href="cases/070/" class="tile">
+<a href="cases/070/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/pcoa_with_marginal_boxplots.png" width="800" height="776" alt="SciDraw 原图 · PCoA可视化+多分组边缘箱式图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">070</span><span>PCoA/NMDS/UMAP图</span><span class="tile-status">R</span></div>
 <h3>PCoA可视化+多分组边缘箱式图</h3></a>
 <nav class="tile-links" aria-label="070 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/pcoa_with_marginal_boxplots.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/070/#tutorial">对应本图代码</a>
+<a href="cases/070/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-070" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="071" data-query="071 71 小提琴图+nmds分析 pcoa/nmds/umap图 ordination-marginal r 对应本图代码" data-category="PCoA/NMDS/UMAP图" data-language="r" data-source="direct">
-<a href="cases/071/" class="tile">
+<a href="cases/071/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/violin_NMDS.png" width="800" height="247" alt="SciDraw 原图 · 小提琴图+NMDS分析" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">071</span><span>PCoA/NMDS/UMAP图</span><span class="tile-status">R</span></div>
 <h3>小提琴图+NMDS分析</h3></a>
 <nav class="tile-links" aria-label="071 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/violin_NMDS.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/071/#tutorial">对应本图代码</a>
+<a href="cases/071/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-071" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="072" data-query="072 72 umap可视化 + 多维分组信息 pcoa/nmds/umap图 ring-umap r 对应本图代码" data-category="PCoA/NMDS/UMAP图" data-language="r" data-source="direct">
-<a href="cases/072/" class="tile">
+<a href="cases/072/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/Circos_UMAP.png" width="800" height="800" alt="SciDraw 原图 · UMAP可视化 + 多维分组信息" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">072</span><span>PCoA/NMDS/UMAP图</span><span class="tile-status">R</span></div>
 <h3>UMAP可视化 + 多维分组信息</h3></a>
 <nav class="tile-links" aria-label="072 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/Circos_UMAP.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/072/#tutorial">对应本图代码</a>
+<a href="cases/072/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-072" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="073" data-query="073 73 细胞大类umap图 pcoa/nmds/umap图 embedding  暂无归档代码" data-category="PCoA/NMDS/UMAP图" data-language="" data-source="no-archive">
-<a href="cases/073/" class="tile">
+<a href="cases/073/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/umap_major_celltype.png" width="2100" height="2100" alt="SciDraw 原图 · 细胞大类UMAP图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">073</span><span>PCoA/NMDS/UMAP图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>细胞大类UMAP图</h3></a>
 <nav class="tile-links" aria-label="073 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/umap_major_celltype.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/073/#tutorial">暂无归档代码</a>
+<a href="cases/073/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-073" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="074" data-query="074 74 t细胞亚群umap图 pcoa/nmds/umap图 embedding  暂无归档代码" data-category="PCoA/NMDS/UMAP图" data-language="" data-source="no-archive">
-<a href="cases/074/" class="tile">
+<a href="cases/074/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/umap_T_sub_celltype.png" width="2100" height="2100" alt="SciDraw 原图 · T细胞亚群UMAP图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">074</span><span>PCoA/NMDS/UMAP图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>T细胞亚群UMAP图</h3></a>
 <nav class="tile-links" aria-label="074 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/umap_T_sub_celltype.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/074/#tutorial">暂无归档代码</a>
+<a href="cases/074/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-074" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="075" data-query="075 75 系统发育树+3层热图 系统发育树 tree-radial-heatmap r 对应本图代码" data-category="系统发育树" data-language="r" data-source="direct">
-<a href="cases/075/" class="tile">
+<a href="cases/075/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/figure/example1.png" width="800" height="581" alt="SciDraw 原图 · 系统发育树+3层热图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">075</span><span>系统发育树</span><span class="tile-status">R</span></div>
 <h3>系统发育树+3层热图</h3></a>
 <nav class="tile-links" aria-label="075 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/figure/example1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/075/#tutorial">对应本图代码</a>
+<a href="cases/075/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-075" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="076" data-query="076 76 系统发育树+热图+柱形图 系统发育树 tree-radial-bars r 对应本图代码" data-category="系统发育树" data-language="r" data-source="direct">
-<a href="cases/076/" class="tile">
+<a href="cases/076/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/figure/example2.png" width="800" height="640" alt="SciDraw 原图 · 系统发育树+热图+柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">076</span><span>系统发育树</span><span class="tile-status">R</span></div>
 <h3>系统发育树+热图+柱形图</h3></a>
 <nav class="tile-links" aria-label="076 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/figure/example2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/076/#tutorial">对应本图代码</a>
+<a href="cases/076/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-076" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="077" data-query="077 77 系统发育树+背景高亮+分支点+热图 系统发育树 tree-radial-heatmap r 对应本图代码" data-category="系统发育树" data-language="r" data-source="direct">
-<a href="cases/077/" class="tile">
+<a href="cases/077/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/figure/example3.png" width="800" height="640" alt="SciDraw 原图 · 系统发育树+背景高亮+分支点+热图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">077</span><span>系统发育树</span><span class="tile-status">R</span></div>
 <h3>系统发育树+背景高亮+分支点+热图</h3></a>
 <nav class="tile-links" aria-label="077 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/figure/example3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/077/#tutorial">对应本图代码</a>
+<a href="cases/077/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-077" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="078" data-query="078 78 系统发育树+背景颜色和名称+2层热图 系统发育树 tree-radial-heatmap r 对应本图代码" data-category="系统发育树" data-language="r" data-source="direct">
-<a href="cases/078/" class="tile">
+<a href="cases/078/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/Rimal.2024.Nature.figure1d/BSH.png" width="800" height="600" alt="SciDraw 原图 · 系统发育树+背景颜色和名称+2层热图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">078</span><span>系统发育树</span><span class="tile-status">R</span></div>
 <h3>系统发育树+背景颜色和名称+2层热图</h3></a>
 <nav class="tile-links" aria-label="078 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/Rimal.2024.Nature.figure1d/BSH.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/078/#tutorial">对应本图代码</a>
+<a href="cases/078/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-078" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="079" data-query="079 79 三元图(三个时间点的细胞) 三元图 ternary r 对应本图代码" data-category="三元图" data-language="r" data-source="direct">
-<a href="cases/079/" class="tile">
+<a href="cases/079/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ternary_plot1.png" width="800" height="800" alt="SciDraw 原图 · 三元图(三个时间点的细胞)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">079</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>三元图(三个时间点的细胞)</h3></a>
 <nav class="tile-links" aria-label="079 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ternary_plot1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/079/#tutorial">对应本图代码</a>
+<a href="cases/079/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-079" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="080" data-query="080 80 三元图(cd4 t 细胞状态) 三元图 ternary r 对应本图代码" data-category="三元图" data-language="r" data-source="direct">
-<a href="cases/080/" class="tile">
+<a href="cases/080/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ternary_plot2_1.png" width="800" height="800" alt="SciDraw 原图 · 三元图(CD4 T 细胞状态)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">080</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>三元图(CD4 T 细胞状态)</h3></a>
 <nav class="tile-links" aria-label="080 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ternary_plot2_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/080/#tutorial">对应本图代码</a>
+<a href="cases/080/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-080" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="081" data-query="081 81 三元图(cd4 t 细胞状态) 三元图 ternary r 对应本图代码" data-category="三元图" data-language="r" data-source="direct">
-<a href="cases/081/" class="tile">
+<a href="cases/081/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ternary_plot2_2.png" width="800" height="800" alt="SciDraw 原图 · 三元图(CD4 T 细胞状态)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">081</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>三元图(CD4 T 细胞状态)</h3></a>
 <nav class="tile-links" aria-label="081 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ternary_plot2_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/081/#tutorial">对应本图代码</a>
+<a href="cases/081/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-081" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="082" data-query="082 82 三元图(otus的生态位偏好) 三元图 ternary r 对应本图代码" data-category="三元图" data-language="r" data-source="direct">
-<a href="cases/082/" class="tile">
+<a href="cases/082/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ternary_plot3.png" width="800" height="800" alt="SciDraw 原图 · 三元图(OTUs的生态位偏好)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">082</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>三元图(OTUs的生态位偏好)</h3></a>
 <nav class="tile-links" aria-label="082 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ternary_plot3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/082/#tutorial">对应本图代码</a>
+<a href="cases/082/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-082" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="083" data-query="083 83 三元图(三种施肥处理) 三元图 ternary r 对应本图代码" data-category="三元图" data-language="r" data-source="direct">
-<a href="cases/083/" class="tile">
+<a href="cases/083/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ternary_plot4.png" width="800" height="666" alt="SciDraw 原图 · 三元图(三种施肥处理)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">083</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>三元图(三种施肥处理)</h3></a>
 <nav class="tile-links" aria-label="083 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ternary_plot4.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/083/#tutorial">对应本图代码</a>
+<a href="cases/083/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-083" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="084" data-query="084 84 患者泳道图(r版) 三元图 swimmer r 同篇教程代码" data-category="三元图" data-language="r" data-source="shared">
-<a href="cases/084/" class="tile">
+<a href="cases/084/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/swimmer_plot_1.png" width="720" height="800" alt="SciDraw 原图 · 患者泳道图(R版)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">084</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>患者泳道图(R版)</h3></a>
 <nav class="tile-links" aria-label="084 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/swimmer_plot_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/084/#tutorial">同篇教程代码</a>
+<a href="cases/084/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-084" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="085" data-query="085 85 分组-患者泳道图(r版) 三元图 swimmer r 同篇教程代码" data-category="三元图" data-language="r" data-source="shared">
-<a href="cases/085/" class="tile">
+<a href="cases/085/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/swimmer_plot_2.png" width="800" height="457" alt="SciDraw 原图 · 分组-患者泳道图(R版)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">085</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>分组-患者泳道图(R版)</h3></a>
 <nav class="tile-links" aria-label="085 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/swimmer_plot_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/085/#tutorial">同篇教程代码</a>
+<a href="cases/085/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-085" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="086" data-query="086 86 患者泳道图(python版) 三元图 swimmer python 对应本图代码" data-category="三元图" data-language="python" data-source="direct">
-<a href="cases/086/" class="tile">
+<a href="cases/086/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/swimmer_plot_python.png" width="800" height="733" alt="SciDraw 原图 · 患者泳道图(Python版)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">086</span><span>三元图</span><span class="tile-status">PYTHON</span></div>
 <h3>患者泳道图(Python版)</h3></a>
 <nav class="tile-links" aria-label="086 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/swimmer_plot_python.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/086/#tutorial">对应本图代码</a>
+<a href="cases/086/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-086" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="087" data-query="087 87 β 值森林图 三元图 forest-table r 对应本图代码" data-category="三元图" data-language="r" data-source="direct">
-<a href="cases/087/" class="tile">
+<a href="cases/087/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/forest_plot_1.png" width="800" height="435" alt="SciDraw 原图 · β 值森林图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">087</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>β 值森林图</h3></a>
 <nav class="tile-links" aria-label="087 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/forest_plot_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/087/#tutorial">对应本图代码</a>
+<a href="cases/087/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-087" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="088" data-query="088 88 双分组 hr 森林图 三元图 forest-subgroups r 对应本图代码" data-category="三元图" data-language="r" data-source="direct">
-<a href="cases/088/" class="tile">
+<a href="cases/088/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/forest_plot_2.png" width="800" height="680" alt="SciDraw 原图 · 双分组 HR 森林图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">088</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>双分组 HR 森林图</h3></a>
 <nav class="tile-links" aria-label="088 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/forest_plot_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/088/#tutorial">对应本图代码</a>
+<a href="cases/088/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-088" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="089" data-query="089 89 免疫细胞亚群森林图 三元图 forest-table r 对应本图代码" data-category="三元图" data-language="r" data-source="direct">
-<a href="cases/089/" class="tile">
+<a href="cases/089/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/forest_plot_3.png" width="800" height="355" alt="SciDraw 原图 · 免疫细胞亚群森林图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">089</span><span>三元图</span><span class="tile-status">R</span></div>
 <h3>免疫细胞亚群森林图</h3></a>
 <nav class="tile-links" aria-label="089 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/forest_plot_3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/089/#tutorial">对应本图代码</a>
+<a href="cases/089/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-089" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="090" data-query="090 90 蝶状小提琴图 蝴蝶状(背靠背)图 butterfly-violin r 对应本图代码" data-category="蝴蝶状(背靠背)图" data-language="r" data-source="direct">
-<a href="cases/090/" class="tile">
+<a href="cases/090/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/butterfly_violin.png" width="800" height="654" alt="SciDraw 原图 · 蝶状小提琴图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">090</span><span>蝴蝶状(背靠背)图</span><span class="tile-status">R</span></div>
 <h3>蝶状小提琴图</h3></a>
 <nav class="tile-links" aria-label="090 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/butterfly_violin.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/090/#tutorial">对应本图代码</a>
+<a href="cases/090/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-090" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="091" data-query="091 91 蝶状堆积柱形图 蝴蝶状(背靠背)图 stacked-butterfly r 对应本图代码" data-category="蝴蝶状(背靠背)图" data-language="r" data-source="direct">
-<a href="cases/091/" class="tile">
+<a href="cases/091/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/butterfly_bar.png" width="800" height="666" alt="SciDraw 原图 · 蝶状堆积柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">091</span><span>蝴蝶状(背靠背)图</span><span class="tile-status">R</span></div>
 <h3>蝶状堆积柱形图</h3></a>
 <nav class="tile-links" aria-label="091 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/butterfly_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/091/#tutorial">对应本图代码</a>
+<a href="cases/091/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-091" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="092" data-query="092 92 蝶状堆积柱形图 蝴蝶状(背靠背)图 stacked-butterfly r 对应本图代码" data-category="蝴蝶状(背靠背)图" data-language="r" data-source="direct">
-<a href="cases/092/" class="tile">
+<a href="cases/092/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/butterfly_stacked_bar.png" width="800" height="640" alt="SciDraw 原图 · 蝶状堆积柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">092</span><span>蝴蝶状(背靠背)图</span><span class="tile-status">R</span></div>
 <h3>蝶状堆积柱形图</h3></a>
 <nav class="tile-links" aria-label="092 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/butterfly_stacked_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/092/#tutorial">对应本图代码</a>
+<a href="cases/092/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-092" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="093" data-query="093 93 时序图1：分组+误差带 时间序列图 trend r 对应本图代码" data-category="时间序列图" data-language="r" data-source="direct">
-<a href="cases/093/" class="tile">
+<a href="cases/093/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/time_series_1.png" width="800" height="685" alt="SciDraw 原图 · 时序图1：分组+误差带" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">093</span><span>时间序列图</span><span class="tile-status">R</span></div>
 <h3>时序图1：分组+误差带</h3></a>
 <nav class="tile-links" aria-label="093 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/time_series_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/093/#tutorial">对应本图代码</a>
+<a href="cases/093/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-093" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="094" data-query="094 94 时序图2：分面+误差带 时间序列图 trend r 对应本图代码" data-category="时间序列图" data-language="r" data-source="direct">
-<a href="cases/094/" class="tile">
+<a href="cases/094/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/time_series_2.png" width="800" height="240" alt="SciDraw 原图 · 时序图2：分面+误差带" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">094</span><span>时间序列图</span><span class="tile-status">R</span></div>
 <h3>时序图2：分面+误差带</h3></a>
 <nav class="tile-links" aria-label="094 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/time_series_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/094/#tutorial">对应本图代码</a>
+<a href="cases/094/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-094" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="095" data-query="095 95 时序图3：分组-分面+误差棒 时间序列图 trend-errors r 对应本图代码" data-category="时间序列图" data-language="r" data-source="direct">
-<a href="cases/095/" class="tile">
+<a href="cases/095/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/time_series_3.png" width="800" height="292" alt="SciDraw 原图 · 时序图3：分组-分面+误差棒" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">095</span><span>时间序列图</span><span class="tile-status">R</span></div>
 <h3>时序图3：分组-分面+误差棒</h3></a>
 <nav class="tile-links" aria-label="095 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/time_series_3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/095/#tutorial">对应本图代码</a>
+<a href="cases/095/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-095" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="096" data-query="096 96 时序图4：重复测量方差分析+事后检验 时间序列图 trend-errors r 对应本图代码" data-category="时间序列图" data-language="r" data-source="direct">
-<a href="cases/096/" class="tile">
+<a href="cases/096/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/time_series_4.png" width="800" height="533" alt="SciDraw 原图 · 时序图4：重复测量方差分析+事后检验" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">096</span><span>时间序列图</span><span class="tile-status">R</span></div>
 <h3>时序图4：重复测量方差分析+事后检验</h3></a>
 <nav class="tile-links" aria-label="096 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/time_series_4.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/096/#tutorial">对应本图代码</a>
+<a href="cases/096/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-096" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="097" data-query="097 97 世界地图1 样本地理分布图 geo-pie r 对应本图代码" data-category="样本地理分布图" data-language="r" data-source="direct">
-<a href="cases/097/" class="tile">
+<a href="cases/097/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/sampling_map_scatterpie_v1.png" width="800" height="500" alt="SciDraw 原图 · 世界地图1" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">097</span><span>样本地理分布图</span><span class="tile-status">R</span></div>
 <h3>世界地图1</h3></a>
 <nav class="tile-links" aria-label="097 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/sampling_map_scatterpie_v1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/097/#tutorial">对应本图代码</a>
+<a href="cases/097/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-097" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="098" data-query="098 98 世界地图2 样本地理分布图 geo-pie r 对应本图代码" data-category="样本地理分布图" data-language="r" data-source="direct">
-<a href="cases/098/" class="tile">
+<a href="cases/098/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/sampling_map_scatterpie_v2.png" width="800" height="444" alt="SciDraw 原图 · 世界地图2" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">098</span><span>样本地理分布图</span><span class="tile-status">R</span></div>
 <h3>世界地图2</h3></a>
 <nav class="tile-links" aria-label="098 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/sampling_map_scatterpie_v2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/098/#tutorial">对应本图代码</a>
+<a href="cases/098/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-098" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="099" data-query="099 99 世界地图3 样本地理分布图 geo-pie r 对应本图代码" data-category="样本地理分布图" data-language="r" data-source="direct">
-<a href="cases/099/" class="tile">
+<a href="cases/099/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/sampling_map_scatterpie_v3.png" width="800" height="444" alt="SciDraw 原图 · 世界地图3" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">099</span><span>样本地理分布图</span><span class="tile-status">R</span></div>
 <h3>世界地图3</h3></a>
 <nav class="tile-links" aria-label="099 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/sampling_map_scatterpie_v3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/099/#tutorial">对应本图代码</a>
+<a href="cases/099/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-099" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="100" data-query="100 100 中国地图1 样本地理分布图 geo-pie r 对应本图代码" data-category="样本地理分布图" data-language="r" data-source="direct">
-<a href="cases/100/" class="tile">
+<a href="cases/100/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/china_map1.png" width="800" height="480" alt="SciDraw 原图 · 中国地图1" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">100</span><span>样本地理分布图</span><span class="tile-status">R</span></div>
 <h3>中国地图1</h3></a>
 <nav class="tile-links" aria-label="100 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/china_map1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/100/#tutorial">对应本图代码</a>
+<a href="cases/100/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-100" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="101" data-query="101 101 中国地图2 样本地理分布图 geo-pie r 对应本图代码" data-category="样本地理分布图" data-language="r" data-source="direct">
-<a href="cases/101/" class="tile">
+<a href="cases/101/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/china_map2.png" width="800" height="480" alt="SciDraw 原图 · 中国地图2" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">101</span><span>样本地理分布图</span><span class="tile-status">R</span></div>
 <h3>中国地图2</h3></a>
 <nav class="tile-links" aria-label="101 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/china_map2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/101/#tutorial">对应本图代码</a>
+<a href="cases/101/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-101" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="102" data-query="102 102 双层地图-均值（r 版本） 样本地理分布图 geo-surface  暂无归档代码" data-category="样本地理分布图" data-language="" data-source="no-archive">
-<a href="cases/102/" class="tile">
+<a href="cases/102/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/fig3d_replication_city_r.png" width="800" height="666" alt="SciDraw 原图 · 双层地图-均值（R 版本）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">102</span><span>样本地理分布图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>双层地图-均值（R 版本）</h3></a>
 <nav class="tile-links" aria-label="102 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/fig3d_replication_city_r.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/102/#tutorial">暂无归档代码</a>
+<a href="cases/102/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-102" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="103" data-query="103 103 双层地图-均值（python 版本） 样本地理分布图 geo-surface  暂无归档代码" data-category="样本地理分布图" data-language="" data-source="no-archive">
-<a href="cases/103/" class="tile">
+<a href="cases/103/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/fig3d_replication_city.png" width="800" height="701" alt="SciDraw 原图 · 双层地图-均值（Python 版本）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">103</span><span>样本地理分布图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>双层地图-均值（Python 版本）</h3></a>
 <nav class="tile-links" aria-label="103 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/fig3d_replication_city.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/103/#tutorial">暂无归档代码</a>
+<a href="cases/103/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-103" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="104" data-query="104 104 双层地图-网格场（python 版） 样本地理分布图 geo-surface  暂无归档代码" data-category="样本地理分布图" data-language="" data-source="no-archive">
-<a href="cases/104/" class="tile">
+<a href="cases/104/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/fig3d_replication_grid.png" width="800" height="698" alt="SciDraw 原图 · 双层地图-网格场（Python 版）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">104</span><span>样本地理分布图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>双层地图-网格场（Python 版）</h3></a>
 <nav class="tile-links" aria-label="104 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/fig3d_replication_grid.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/104/#tutorial">暂无归档代码</a>
+<a href="cases/104/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-104" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="105" data-query="105 105 火山图+enrichmentmap-gsea 网络关系图 volcano-network r 对应本图代码" data-category="网络关系图" data-language="r" data-source="direct">
-<a href="cases/105/" class="tile">
+<a href="cases/105/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/demo2.png" width="799" height="302" alt="SciDraw 原图 · 火山图+EnrichmentMap-GSEA" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">105</span><span>网络关系图</span><span class="tile-status">R</span></div>
 <h3>火山图+EnrichmentMap-GSEA</h3></a>
 <nav class="tile-links" aria-label="105 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/demo2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/105/#tutorial">对应本图代码</a>
+<a href="cases/105/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-105" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="106" data-query="106 106 富集通路circos图+网络图 网络关系图 network-outer-bars  暂无归档代码" data-category="网络关系图" data-language="" data-source="no-archive">
-<a href="cases/106/" class="tile">
+<a href="cases/106/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/demo3.png" width="800" height="309" alt="SciDraw 原图 · 富集通路circos图+网络图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">106</span><span>网络关系图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>富集通路circos图+网络图</h3></a>
 <nav class="tile-links" aria-label="106 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/demo3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/106/#tutorial">暂无归档代码</a>
+<a href="cases/106/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-106" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="107" data-query="107 107 微生物共现网络图 网络关系图 network  暂无归档代码" data-category="网络关系图" data-language="" data-source="no-archive">
-<a href="cases/107/" class="tile">
+<a href="cases/107/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/microbial_cooccurrence_network.png" width="4189" height="3061" alt="SciDraw 原图 · 微生物共现网络图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">107</span><span>网络关系图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>微生物共现网络图</h3></a>
 <nav class="tile-links" aria-label="107 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/microbial_cooccurrence_network.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/107/#tutorial">暂无归档代码</a>
+<a href="cases/107/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-107" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="108" data-query="108 108 柱形图+方差分析+tukey&#x27;s test 柱形图 group-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/108/" class="tile">
+<a href="cases/108/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/bar.png" width="600" height="800" alt="SciDraw 原图 · 柱形图+方差分析+Tukey&#x27;s Test" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">108</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>柱形图+方差分析+Tukey&#x27;s Test</h3></a>
 <nav class="tile-links" aria-label="108 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/108/#tutorial">对应本图代码</a>
+<a href="cases/108/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-108" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="109" data-query="109 109 分组-柱形图+方差分析+tukey hsd（python版） 柱形图 group-bar python 同篇教程代码" data-category="柱形图" data-language="python" data-source="shared">
-<a href="cases/109/" class="tile">
+<a href="cases/109/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/group_bar_sig1.png" width="800" height="613" alt="SciDraw 原图 · 分组-柱形图+方差分析+Tukey HSD（Python版）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">109</span><span>柱形图</span><span class="tile-status">PYTHON</span></div>
 <h3>分组-柱形图+方差分析+Tukey HSD（Python版）</h3></a>
 <nav class="tile-links" aria-label="109 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/group_bar_sig1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/109/#tutorial">同篇教程代码</a>
+<a href="cases/109/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-109" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="110" data-query="110 110 分组-柱形图+方差分析+tukey hsd（python版） 柱形图 group-bar python 同篇教程代码" data-category="柱形图" data-language="python" data-source="shared">
-<a href="cases/110/" class="tile">
+<a href="cases/110/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/group_bar_sig2.png" width="800" height="613" alt="SciDraw 原图 · 分组-柱形图+方差分析+Tukey HSD（Python版）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">110</span><span>柱形图</span><span class="tile-status">PYTHON</span></div>
 <h3>分组-柱形图+方差分析+Tukey HSD（Python版）</h3></a>
 <nav class="tile-links" aria-label="110 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/group_bar_sig2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/110/#tutorial">同篇教程代码</a>
+<a href="cases/110/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-110" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="111" data-query="111 111 分组-柱形图+方差分析+lsd 柱形图 group-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/111/" class="tile">
+<a href="cases/111/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/groups-bar-dot-errorbar-break-LSD.png" width="800" height="600" alt="SciDraw 原图 · 分组-柱形图+方差分析+LSD" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">111</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>分组-柱形图+方差分析+LSD</h3></a>
 <nav class="tile-links" aria-label="111 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/groups-bar-dot-errorbar-break-LSD.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/111/#tutorial">对应本图代码</a>
+<a href="cases/111/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-111" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="112" data-query="112 112 分组-柱形图+方差分析+dunnett 柱形图 group-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/112/" class="tile">
+<a href="cases/112/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/groups-bar-dot-errorbar-Dunnett.png" width="800" height="488" alt="SciDraw 原图 · 分组-柱形图+方差分析+Dunnett" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">112</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>分组-柱形图+方差分析+Dunnett</h3></a>
 <nav class="tile-links" aria-label="112 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/groups-bar-dot-errorbar-Dunnett.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/112/#tutorial">对应本图代码</a>
+<a href="cases/112/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-112" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="113" data-query="113 113 分组-堆积柱形图 柱形图 stacked-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/113/" class="tile">
+<a href="cases/113/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/stacked_bar_1.png" width="800" height="376" alt="SciDraw 原图 · 分组-堆积柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">113</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>分组-堆积柱形图</h3></a>
 <nav class="tile-links" aria-label="113 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/stacked_bar_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/113/#tutorial">对应本图代码</a>
+<a href="cases/113/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-113" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="114" data-query="114 114 分面-堆积柱形图 柱形图 stacked-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/114/" class="tile">
+<a href="cases/114/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/stacked_bar_2.png" width="800" height="685" alt="SciDraw 原图 · 分面-堆积柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">114</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>分面-堆积柱形图</h3></a>
 <nav class="tile-links" aria-label="114 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/stacked_bar_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/114/#tutorial">对应本图代码</a>
+<a href="cases/114/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-114" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="115" data-query="115 115 堆积柱形图+散点图 柱形图 stacked-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/115/" class="tile">
+<a href="cases/115/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/stacked_bar.png" width="800" height="533" alt="SciDraw 原图 · 堆积柱形图+散点图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">115</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>堆积柱形图+散点图</h3></a>
 <nav class="tile-links" aria-label="115 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/stacked_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/115/#tutorial">对应本图代码</a>
+<a href="cases/115/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-115" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="116" data-query="116 116 堆积点图 + 内嵌饼图 柱形图 stacked-dot r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/116/" class="tile">
+<a href="cases/116/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/stacked_dot_plot_with_pie.png" width="800" height="742" alt="SciDraw 原图 · 堆积点图 + 内嵌饼图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">116</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>堆积点图 + 内嵌饼图</h3></a>
 <nav class="tile-links" aria-label="116 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/stacked_dot_plot_with_pie.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/116/#tutorial">对应本图代码</a>
+<a href="cases/116/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-116" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="117" data-query="117 117 环状柱形图(7花瓣3柱子) 柱形图 radial-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/117/" class="tile">
+<a href="cases/117/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circlize_bar_without_errorbar.png" width="800" height="800" alt="SciDraw 原图 · 环状柱形图(7花瓣3柱子)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">117</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>环状柱形图(7花瓣3柱子)</h3></a>
 <nav class="tile-links" aria-label="117 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circlize_bar_without_errorbar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/117/#tutorial">对应本图代码</a>
+<a href="cases/117/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-117" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="118" data-query="118 118 环状柱形图+误差线(7花瓣3柱子) 柱形图 radial-errorbar r 同篇教程代码" data-category="柱形图" data-language="r" data-source="shared">
-<a href="cases/118/" class="tile">
+<a href="cases/118/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circlize_bar_with_errorbar.png" width="800" height="800" alt="SciDraw 原图 · 环状柱形图+误差线(7花瓣3柱子)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">118</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>环状柱形图+误差线(7花瓣3柱子)</h3></a>
 <nav class="tile-links" aria-label="118 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circlize_bar_with_errorbar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/118/#tutorial">同篇教程代码</a>
+<a href="cases/118/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-118" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="119" data-query="119 119 环状柱形图+误差线(11花瓣4柱子) 柱形图 radial-errorbar  暂无归档代码" data-category="柱形图" data-language="" data-source="no-archive">
-<a href="cases/119/" class="tile">
+<a href="cases/119/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circlize_bar_with_errorbar_11variant-4treat.png" width="800" height="800" alt="SciDraw 原图 · 环状柱形图+误差线(11花瓣4柱子)" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">119</span><span>柱形图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>环状柱形图+误差线(11花瓣4柱子)</h3></a>
 <nav class="tile-links" aria-label="119 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circlize_bar_with_errorbar_11variant-4treat.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/119/#tutorial">暂无归档代码</a>
+<a href="cases/119/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-119" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="120" data-query="120 120 网络+环形柱形图 柱形图 network-outer-bars r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/120/" class="tile">
+<a href="cases/120/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/network_bar.png" width="800" height="800" alt="SciDraw 原图 · 网络+环形柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">120</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>网络+环形柱形图</h3></a>
 <nav class="tile-links" aria-label="120 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/network_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/120/#tutorial">对应本图代码</a>
+<a href="cases/120/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-120" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="121" data-query="121 121 网络+环形气泡图 柱形图 network-outer-dots r 同篇教程代码" data-category="柱形图" data-language="r" data-source="shared">
-<a href="cases/121/" class="tile">
+<a href="cases/121/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/network_bubble.png" width="800" height="800" alt="SciDraw 原图 · 网络+环形气泡图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">121</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>网络+环形气泡图</h3></a>
 <nav class="tile-links" aria-label="121 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/network_bubble.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/121/#tutorial">同篇教程代码</a>
+<a href="cases/121/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-121" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="122" data-query="122 122 分组-环状柱形图 柱形图 radial-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/122/" class="tile">
+<a href="cases/122/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circlize_group_bar.png" width="800" height="800" alt="SciDraw 原图 · 分组-环状柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">122</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>分组-环状柱形图</h3></a>
 <nav class="tile-links" aria-label="122 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circlize_group_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/122/#tutorial">对应本图代码</a>
+<a href="cases/122/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-122" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="123" data-query="123 123 单组-渐变-环状柱形图 柱形图 radial-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/123/" class="tile">
+<a href="cases/123/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circlize_gradient_bar.png" width="800" height="800" alt="SciDraw 原图 · 单组-渐变-环状柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">123</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>单组-渐变-环状柱形图</h3></a>
 <nav class="tile-links" aria-label="123 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circlize_gradient_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/123/#tutorial">对应本图代码</a>
+<a href="cases/123/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-123" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="124" data-query="124 124 分组-渐变-环状柱形图 柱形图 radial-bar r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/124/" class="tile">
+<a href="cases/124/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circlize_bar.png" width="800" height="800" alt="SciDraw 原图 · 分组-渐变-环状柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">124</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>分组-渐变-环状柱形图</h3></a>
 <nav class="tile-links" aria-label="124 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circlize_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/124/#tutorial">对应本图代码</a>
+<a href="cases/124/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-124" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="125" data-query="125 125 环状柱形图+饼图 柱形图 radial-pie r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/125/" class="tile">
+<a href="cases/125/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circos_bar_pie.png" width="800" height="800" alt="SciDraw 原图 · 环状柱形图+饼图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">125</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>环状柱形图+饼图</h3></a>
 <nav class="tile-links" aria-label="125 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circos_bar_pie.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/125/#tutorial">对应本图代码</a>
+<a href="cases/125/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-125" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="126" data-query="126 126 内向环形图 柱形图 radial-inward  暂无归档代码" data-category="柱形图" data-language="" data-source="no-archive">
-<a href="cases/126/" class="tile">
+<a href="cases/126/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/inner_circular_bar.png" width="1482" height="1253" alt="SciDraw 原图 · 内向环形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">126</span><span>柱形图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>内向环形图</h3></a>
 <nav class="tile-links" aria-label="126 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/inner_circular_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/126/#tutorial">暂无归档代码</a>
+<a href="cases/126/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-126" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="127" data-query="127 127 柱形图+点折线图 柱形图 enrichment-dual r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/127/" class="tile">
+<a href="cases/127/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/doubleY_GO-enrich.png" width="800" height="622" alt="SciDraw 原图 · 柱形图+点折线图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">127</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>柱形图+点折线图</h3></a>
 <nav class="tile-links" aria-label="127 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/doubleY_GO-enrich.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/127/#tutorial">对应本图代码</a>
+<a href="cases/127/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-127" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="128" data-query="128 128 嵌套柱形图 柱形图 nested-bars r 对应本图代码" data-category="柱形图" data-language="r" data-source="direct">
-<a href="cases/128/" class="tile">
+<a href="cases/128/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/doubleY_nested-bar.png" width="800" height="400" alt="SciDraw 原图 · 嵌套柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">128</span><span>柱形图</span><span class="tile-status">R</span></div>
 <h3>嵌套柱形图</h3></a>
 <nav class="tile-links" aria-label="128 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/doubleY_nested-bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/128/#tutorial">对应本图代码</a>
+<a href="cases/128/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-128" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="129" data-query="129 129 小提琴图+渐变背景 小提琴/箱线图 violin r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/129/" class="tile">
+<a href="cases/129/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/gradient_grob_violin.png" width="800" height="600" alt="SciDraw 原图 · 小提琴图+渐变背景" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">129</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>小提琴图+渐变背景</h3></a>
 <nav class="tile-links" aria-label="129 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/gradient_grob_violin.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/129/#tutorial">对应本图代码</a>
+<a href="cases/129/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-129" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="130" data-query="130 130 箱线图+渐变背景 小提琴/箱线图 box r 同篇教程代码" data-category="小提琴/箱线图" data-language="r" data-source="shared">
-<a href="cases/130/" class="tile">
+<a href="cases/130/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/gradient_grob_box.png" width="800" height="492" alt="SciDraw 原图 · 箱线图+渐变背景" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">130</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>箱线图+渐变背景</h3></a>
 <nav class="tile-links" aria-label="130 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/gradient_grob_box.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/130/#tutorial">同篇教程代码</a>
+<a href="cases/130/index.html#tutorial">同篇教程代码</a><button class="star" type="button" data-save="scidraw-130" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="131" data-query="131 131 分面-小提琴图 小提琴/箱线图 violin r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/131/" class="tile">
+<a href="cases/131/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/violin_facet_sig.png" width="800" height="733" alt="SciDraw 原图 · 分面-小提琴图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">131</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>分面-小提琴图</h3></a>
 <nav class="tile-links" aria-label="131 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/violin_facet_sig.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/131/#tutorial">对应本图代码</a>
+<a href="cases/131/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-131" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="132" data-query="132 132 比较小提琴图（一） 小提琴/箱线图 violin r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/132/" class="tile">
+<a href="cases/132/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/compare_violin_1.png" width="800" height="514" alt="SciDraw 原图 · 比较小提琴图（一）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">132</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>比较小提琴图（一）</h3></a>
 <nav class="tile-links" aria-label="132 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/compare_violin_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/132/#tutorial">对应本图代码</a>
+<a href="cases/132/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-132" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="133" data-query="133 133 比较小提琴图（二） 小提琴/箱线图 violin r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/133/" class="tile">
+<a href="cases/133/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/compare_violin_2.png" width="800" height="280" alt="SciDraw 原图 · 比较小提琴图（二）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">133</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>比较小提琴图（二）</h3></a>
 <nav class="tile-links" aria-label="133 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/compare_violin_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/133/#tutorial">对应本图代码</a>
+<a href="cases/133/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-133" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="134" data-query="134 134 比较小提琴图（三） 小提琴/箱线图 violin r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/134/" class="tile">
+<a href="cases/134/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/compare_violin_3.png" width="800" height="342" alt="SciDraw 原图 · 比较小提琴图（三）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">134</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>比较小提琴图（三）</h3></a>
 <nav class="tile-links" aria-label="134 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/compare_violin_3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/134/#tutorial">对应本图代码</a>
+<a href="cases/134/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-134" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="135" data-query="135 135 基础箱线图 小提琴/箱线图 box r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/135/" class="tile">
+<a href="cases/135/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/boxplot_point.png" width="738" height="800" alt="SciDraw 原图 · 基础箱线图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">135</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>基础箱线图</h3></a>
 <nav class="tile-links" aria-label="135 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/boxplot_point.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/135/#tutorial">对应本图代码</a>
+<a href="cases/135/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-135" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="136" data-query="136 136 扇形箱线图 小提琴/箱线图 radial-errorbar r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/136/" class="tile">
+<a href="cases/136/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/boxplot_point_sector.png" width="800" height="800" alt="SciDraw 原图 · 扇形箱线图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">136</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>扇形箱线图</h3></a>
 <nav class="tile-links" aria-label="136 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/boxplot_point_sector.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/136/#tutorial">对应本图代码</a>
+<a href="cases/136/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-136" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="137" data-query="137 137 半圆形小提琴图 小提琴/箱线图 raincloud r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/137/" class="tile">
+<a href="cases/137/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/boxplot_point_semicircle.png" width="800" height="800" alt="SciDraw 原图 · 半圆形小提琴图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">137</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>半圆形小提琴图</h3></a>
 <nav class="tile-links" aria-label="137 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/boxplot_point_semicircle.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/137/#tutorial">对应本图代码</a>
+<a href="cases/137/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-137" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="138" data-query="138 138 配对箱线图 小提琴/箱线图 paired-box r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/138/" class="tile">
+<a href="cases/138/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/paired_box_1.png" width="640" height="800" alt="SciDraw 原图 · 配对箱线图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">138</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>配对箱线图</h3></a>
 <nav class="tile-links" aria-label="138 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/paired_box_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/138/#tutorial">对应本图代码</a>
+<a href="cases/138/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-138" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="139" data-query="139 139 分面-配对箱线图 小提琴/箱线图 paired-box r 对应本图代码" data-category="小提琴/箱线图" data-language="r" data-source="direct">
-<a href="cases/139/" class="tile">
+<a href="cases/139/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/paired_box_2.png" width="800" height="205" alt="SciDraw 原图 · 分面-配对箱线图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">139</span><span>小提琴/箱线图</span><span class="tile-status">R</span></div>
 <h3>分面-配对箱线图</h3></a>
 <nav class="tile-links" aria-label="139 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/paired_box_2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/139/#tutorial">对应本图代码</a>
+<a href="cases/139/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-139" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="140" data-query="140 140 展示样本信息的环形图 棒棒糖/哑铃图 radial-bar r 对应本图代码" data-category="棒棒糖/哑铃图" data-language="r" data-source="direct">
-<a href="cases/140/" class="tile">
+<a href="cases/140/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/demo4.png" width="800" height="799" alt="SciDraw 原图 · 展示样本信息的环形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">140</span><span>棒棒糖/哑铃图</span><span class="tile-status">R</span></div>
 <h3>展示样本信息的环形图</h3></a>
 <nav class="tile-links" aria-label="140 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/demo4.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/140/#tutorial">对应本图代码</a>
+<a href="cases/140/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-140" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="141" data-query="141 141 关联性-环形棒棒糖图 棒棒糖/哑铃图 radial-lollipop r 对应本图代码" data-category="棒棒糖/哑铃图" data-language="r" data-source="direct">
-<a href="cases/141/" class="tile">
+<a href="cases/141/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/plot_circos.png" width="800" height="800" alt="SciDraw 原图 · 关联性-环形棒棒糖图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">141</span><span>棒棒糖/哑铃图</span><span class="tile-status">R</span></div>
 <h3>关联性-环形棒棒糖图</h3></a>
 <nav class="tile-links" aria-label="141 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/plot_circos.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/141/#tutorial">对应本图代码</a>
+<a href="cases/141/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-141" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="142" data-query="142 142 堆积柱形图+哑铃图 棒棒糖/哑铃图 stacked-dumbbell r 对应本图代码" data-category="棒棒糖/哑铃图" data-language="r" data-source="direct">
-<a href="cases/142/" class="tile">
+<a href="cases/142/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/dumbbell_stacked_bar.png" width="500" height="800" alt="SciDraw 原图 · 堆积柱形图+哑铃图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">142</span><span>棒棒糖/哑铃图</span><span class="tile-status">R</span></div>
 <h3>堆积柱形图+哑铃图</h3></a>
 <nav class="tile-links" aria-label="142 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/dumbbell_stacked_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/142/#tutorial">对应本图代码</a>
+<a href="cases/142/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-142" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="143" data-query="143 143 空间转录组可视化 棒棒糖/哑铃图 spatial python 对应本图代码" data-category="棒棒糖/哑铃图" data-language="python" data-source="direct">
-<a href="cases/143/" class="tile">
+<a href="cases/143/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/demo1.png" width="800" height="705" alt="SciDraw 原图 · 空间转录组可视化" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">143</span><span>棒棒糖/哑铃图</span><span class="tile-status">PYTHON</span></div>
 <h3>空间转录组可视化</h3></a>
 <nav class="tile-links" aria-label="143 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/demo1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/143/#tutorial">对应本图代码</a>
+<a href="cases/143/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-143" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="144" data-query="144 144 分组气泡图 散点/气泡图 scatter r 对应本图代码" data-category="散点/气泡图" data-language="r" data-source="direct">
-<a href="cases/144/" class="tile">
+<a href="cases/144/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/group_bubble.png" width="800" height="719" alt="SciDraw 原图 · 分组气泡图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">144</span><span>散点/气泡图</span><span class="tile-status">R</span></div>
 <h3>分组气泡图</h3></a>
 <nav class="tile-links" aria-label="144 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/group_bubble.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/144/#tutorial">对应本图代码</a>
+<a href="cases/144/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-144" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="145" data-query="145 145 分组散点图 散点/气泡图 scatter r 对应本图代码" data-category="散点/气泡图" data-language="r" data-source="direct">
-<a href="cases/145/" class="tile">
+<a href="cases/145/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/group_point.png" width="800" height="457" alt="SciDraw 原图 · 分组散点图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">145</span><span>散点/气泡图</span><span class="tile-status">R</span></div>
 <h3>分组散点图</h3></a>
 <nav class="tile-links" aria-label="145 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/group_point.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/145/#tutorial">对应本图代码</a>
+<a href="cases/145/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-145" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="146" data-query="146 146 散点+误差线+边际图（python版） 散点/气泡图 scatter-marginal python 对应本图代码" data-category="散点/气泡图" data-language="python" data-source="direct">
-<a href="cases/146/" class="tile">
+<a href="cases/146/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/bar-kde_scatter-errorbar.jpg" width="1387" height="1391" alt="SciDraw 原图 · 散点+误差线+边际图（Python版）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">146</span><span>散点/气泡图</span><span class="tile-status">PYTHON</span></div>
 <h3>散点+误差线+边际图（Python版）</h3></a>
 <nav class="tile-links" aria-label="146 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/bar-kde_scatter-errorbar.jpg" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/146/#tutorial">对应本图代码</a>
+<a href="cases/146/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-146" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="147" data-query="147 147 分组气泡图+线性拟合 散点/气泡图 scatter-fit r 对应本图代码" data-category="散点/气泡图" data-language="r" data-source="direct">
-<a href="cases/147/" class="tile">
+<a href="cases/147/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/scatter1.png" width="711" height="800" alt="SciDraw 原图 · 分组气泡图+线性拟合" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">147</span><span>散点/气泡图</span><span class="tile-status">R</span></div>
 <h3>分组气泡图+线性拟合</h3></a>
 <nav class="tile-links" aria-label="147 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/scatter1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/147/#tutorial">对应本图代码</a>
+<a href="cases/147/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-147" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="148" data-query="148 148 散点图+线性拟合 散点/气泡图 scatter-fit r 对应本图代码" data-category="散点/气泡图" data-language="r" data-source="direct">
-<a href="cases/148/" class="tile">
+<a href="cases/148/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/scatter2.png" width="800" height="742" alt="SciDraw 原图 · 散点图+线性拟合" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">148</span><span>散点/气泡图</span><span class="tile-status">R</span></div>
 <h3>散点图+线性拟合</h3></a>
 <nav class="tile-links" aria-label="148 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/scatter2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/148/#tutorial">对应本图代码</a>
+<a href="cases/148/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-148" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="149" data-query="149 149 分组散点图+线性/对数拟合 散点/气泡图 scatter-fit r 对应本图代码" data-category="散点/气泡图" data-language="r" data-source="direct">
-<a href="cases/149/" class="tile">
+<a href="cases/149/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/scatter_fits_line_1.png" width="800" height="449" alt="SciDraw 原图 · 分组散点图+线性/对数拟合" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">149</span><span>散点/气泡图</span><span class="tile-status">R</span></div>
 <h3>分组散点图+线性/对数拟合</h3></a>
 <nav class="tile-links" aria-label="149 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/scatter_fits_line_1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/149/#tutorial">对应本图代码</a>
+<a href="cases/149/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-149" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="150" data-query="150 150 散点图+拟合曲线+均值+双向误差线 散点/气泡图 scatter-fit r 对应本图代码" data-category="散点/气泡图" data-language="r" data-source="direct">
-<a href="cases/150/" class="tile">
+<a href="cases/150/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/dot_group_bierrorbar.png" width="800" height="685" alt="SciDraw 原图 · 散点图+拟合曲线+均值+双向误差线" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">150</span><span>散点/气泡图</span><span class="tile-status">R</span></div>
 <h3>散点图+拟合曲线+均值+双向误差线</h3></a>
 <nav class="tile-links" aria-label="150 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/dot_group_bierrorbar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/150/#tutorial">对应本图代码</a>
+<a href="cases/150/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-150" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="151" data-query="151 151 差异 otu 曼哈顿图 散点/气泡图 manhattan r 对应本图代码" data-category="散点/气泡图" data-language="r" data-source="direct">
-<a href="cases/151/" class="tile">
+<a href="cases/151/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/beautiful_bubble.png" width="790" height="800" alt="SciDraw 原图 · 差异 OTU 曼哈顿图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">151</span><span>散点/气泡图</span><span class="tile-status">R</span></div>
 <h3>差异 OTU 曼哈顿图</h3></a>
 <nav class="tile-links" aria-label="151 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/beautiful_bubble.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/151/#tutorial">对应本图代码</a>
+<a href="cases/151/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-151" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="152" data-query="152 152 对角线散点图+直方图 散点/气泡图 scatter-marginal r 对应本图代码" data-category="散点/气泡图" data-language="r" data-source="direct">
-<a href="cases/152/" class="tile">
+<a href="cases/152/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/scatter_histogram.png" width="738" height="800" alt="SciDraw 原图 · 对角线散点图+直方图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">152</span><span>散点/气泡图</span><span class="tile-status">R</span></div>
 <h3>对角线散点图+直方图</h3></a>
 <nav class="tile-links" aria-label="152 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/scatter_histogram.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/152/#tutorial">对应本图代码</a>
+<a href="cases/152/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-152" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="153" data-query="153 153 拟合趋势线 平滑曲线图 trend-smooth r 对应本图代码" data-category="平滑曲线图" data-language="r" data-source="direct">
-<a href="cases/153/" class="tile">
+<a href="cases/153/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/smooth_line1.png" width="800" height="581" alt="SciDraw 原图 · 拟合趋势线" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">153</span><span>平滑曲线图</span><span class="tile-status">R</span></div>
 <h3>拟合趋势线</h3></a>
 <nav class="tile-links" aria-label="153 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/smooth_line1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/153/#tutorial">对应本图代码</a>
+<a href="cases/153/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-153" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="154" data-query="154 154 美化线条路径 平滑曲线图 trend-smooth r 对应本图代码" data-category="平滑曲线图" data-language="r" data-source="direct">
-<a href="cases/154/" class="tile">
+<a href="cases/154/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/smooth_line2.png" width="800" height="800" alt="SciDraw 原图 · 美化线条路径" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">154</span><span>平滑曲线图</span><span class="tile-status">R</span></div>
 <h3>美化线条路径</h3></a>
 <nav class="tile-links" aria-label="154 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/smooth_line2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/154/#tutorial">对应本图代码</a>
+<a href="cases/154/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-154" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="155" data-query="155 155 定制化的平滑曲线 平滑曲线图 trend-smooth r 对应本图代码" data-category="平滑曲线图" data-language="r" data-source="direct">
-<a href="cases/155/" class="tile">
+<a href="cases/155/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/smooth_line3.png" width="711" height="800" alt="SciDraw 原图 · 定制化的平滑曲线" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">155</span><span>平滑曲线图</span><span class="tile-status">R</span></div>
 <h3>定制化的平滑曲线</h3></a>
 <nav class="tile-links" aria-label="155 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/smooth_line3.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/155/#tutorial">对应本图代码</a>
+<a href="cases/155/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-155" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="156" data-query="156 156 拟合趋势线+配对数据 平滑曲线图 trend-smooth r 对应本图代码" data-category="平滑曲线图" data-language="r" data-source="direct">
-<a href="cases/156/" class="tile">
+<a href="cases/156/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/paired_scatter.png" width="800" height="550" alt="SciDraw 原图 · 拟合趋势线+配对数据" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">156</span><span>平滑曲线图</span><span class="tile-status">R</span></div>
 <h3>拟合趋势线+配对数据</h3></a>
 <nav class="tile-links" aria-label="156 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/paired_scatter.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/156/#tutorial">对应本图代码</a>
+<a href="cases/156/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-156" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="157" data-query="157 157 点线图+取对数 平滑曲线图 trend r 对应本图代码" data-category="平滑曲线图" data-language="r" data-source="direct">
-<a href="cases/157/" class="tile">
+<a href="cases/157/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/line_dot.png" width="800" height="363" alt="SciDraw 原图 · 点线图+取对数" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">157</span><span>平滑曲线图</span><span class="tile-status">R</span></div>
 <h3>点线图+取对数</h3></a>
 <nav class="tile-links" aria-label="157 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/line_dot.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/157/#tutorial">对应本图代码</a>
+<a href="cases/157/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-157" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="158" data-query="158 158 折线图+柱形图（嵌套） 折线图 trend-bar  暂无归档代码" data-category="折线图" data-language="" data-source="no-archive">
-<a href="cases/158/" class="tile">
+<a href="cases/158/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/line_bar_errorbar_significant.png" width="685" height="800" alt="SciDraw 原图 · 折线图+柱形图（嵌套）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">158</span><span>折线图</span><span class="tile-status">暂无归档代码</span></div>
 <h3>折线图+柱形图（嵌套）</h3></a>
 <nav class="tile-links" aria-label="158 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/line_bar_errorbar_significant.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/158/#tutorial">暂无归档代码</a>
+<a href="cases/158/index.html#tutorial">暂无归档代码</a><button class="star" type="button" data-save="scidraw-158" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="159" data-query="159 159 折线图+柱形图（组合） 折线图 trend-bar r 对应本图代码" data-category="折线图" data-language="r" data-source="direct">
-<a href="cases/159/" class="tile">
+<a href="cases/159/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/groups_bar_line.png" width="800" height="500" alt="SciDraw 原图 · 折线图+柱形图（组合）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">159</span><span>折线图</span><span class="tile-status">R</span></div>
 <h3>折线图+柱形图（组合）</h3></a>
 <nav class="tile-links" aria-label="159 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/groups_bar_line.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/159/#tutorial">对应本图代码</a>
+<a href="cases/159/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-159" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="160" data-query="160 160 环状分组折线图+显著性 折线图 radial-line r 对应本图代码" data-category="折线图" data-language="r" data-source="direct">
-<a href="cases/160/" class="tile">
+<a href="cases/160/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/circlize_group_line.png" width="800" height="800" alt="SciDraw 原图 · 环状分组折线图+显著性" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">160</span><span>折线图</span><span class="tile-status">R</span></div>
 <h3>环状分组折线图+显著性</h3></a>
 <nav class="tile-links" aria-label="160 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/circlize_group_line.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/160/#tutorial">对应本图代码</a>
+<a href="cases/160/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-160" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="161" data-query="161 161 分组-山脊图 山脊/峰峦图 ridge r 对应本图代码" data-category="山脊/峰峦图" data-language="r" data-source="direct">
-<a href="cases/161/" class="tile">
+<a href="cases/161/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ridges.png" width="738" height="800" alt="SciDraw 原图 · 分组-山脊图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">161</span><span>山脊/峰峦图</span><span class="tile-status">R</span></div>
 <h3>分组-山脊图</h3></a>
 <nav class="tile-links" aria-label="161 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ridges.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/161/#tutorial">对应本图代码</a>
+<a href="cases/161/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-161" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="162" data-query="162 162 分面-山脊图 山脊/峰峦图 ridge r 对应本图代码" data-category="山脊/峰峦图" data-language="r" data-source="direct">
-<a href="cases/162/" class="tile">
+<a href="cases/162/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ridges_facet1.png" width="800" height="307" alt="SciDraw 原图 · 分面-山脊图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">162</span><span>山脊/峰峦图</span><span class="tile-status">R</span></div>
 <h3>分面-山脊图</h3></a>
 <nav class="tile-links" aria-label="162 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ridges_facet1.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/162/#tutorial">对应本图代码</a>
+<a href="cases/162/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-162" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="163" data-query="163 163 分组+分面-山脊图 山脊/峰峦图 ridge r 对应本图代码" data-category="山脊/峰峦图" data-language="r" data-source="direct">
-<a href="cases/163/" class="tile">
+<a href="cases/163/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ridges_facet2.png" width="800" height="471" alt="SciDraw 原图 · 分组+分面-山脊图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">163</span><span>山脊/峰峦图</span><span class="tile-status">R</span></div>
 <h3>分组+分面-山脊图</h3></a>
 <nav class="tile-links" aria-label="163 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ridges_facet2.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/163/#tutorial">对应本图代码</a>
+<a href="cases/163/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-163" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="164" data-query="164 164 渐变色山脊图+双向柱形图 山脊/峰峦图 ridge-effects r 对应本图代码" data-category="山脊/峰峦图" data-language="r" data-source="direct">
-<a href="cases/164/" class="tile">
+<a href="cases/164/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/bidirect_ridge_bar.png" width="800" height="742" alt="SciDraw 原图 · 渐变色山脊图+双向柱形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">164</span><span>山脊/峰峦图</span><span class="tile-status">R</span></div>
 <h3>渐变色山脊图+双向柱形图</h3></a>
 <nav class="tile-links" aria-label="164 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/bidirect_ridge_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/164/#tutorial">对应本图代码</a>
+<a href="cases/164/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-164" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="165" data-query="165 165 分面-山脊图+垂直刻度 山脊/峰峦图 ridge r 对应本图代码" data-category="山脊/峰峦图" data-language="r" data-source="direct">
-<a href="cases/165/" class="tile">
+<a href="cases/165/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/ridge_plot.png" width="800" height="761" alt="SciDraw 原图 · 分面-山脊图+垂直刻度" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">165</span><span>山脊/峰峦图</span><span class="tile-status">R</span></div>
 <h3>分面-山脊图+垂直刻度</h3></a>
 <nav class="tile-links" aria-label="165 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/ridge_plot.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/165/#tutorial">对应本图代码</a>
+<a href="cases/165/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-165" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="166" data-query="166 166 渐变型：等高线颜色随密度水平渐变 等高线/核密度图 contour r 对应本图代码" data-category="等高线/核密度图" data-language="r" data-source="direct">
-<a href="cases/166/" class="tile">
+<a href="cases/166/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/contour_gradient.png" width="800" height="585" alt="SciDraw 原图 · 渐变型：等高线颜色随密度水平渐变" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">166</span><span>等高线/核密度图</span><span class="tile-status">R</span></div>
 <h3>渐变型：等高线颜色随密度水平渐变</h3></a>
 <nav class="tile-links" aria-label="166 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/contour_gradient.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/166/#tutorial">对应本图代码</a>
+<a href="cases/166/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-166" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="167" data-query="167 167 填充型：密度区域以不同颜色填充 等高线/核密度图 density r 对应本图代码" data-category="等高线/核密度图" data-language="r" data-source="direct">
-<a href="cases/167/" class="tile">
+<a href="cases/167/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/contour_filled.png" width="800" height="266" alt="SciDraw 原图 · 填充型：密度区域以不同颜色填充" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">167</span><span>等高线/核密度图</span><span class="tile-status">R</span></div>
 <h3>填充型：密度区域以不同颜色填充</h3></a>
 <nav class="tile-links" aria-label="167 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/contour_filled.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/167/#tutorial">对应本图代码</a>
+<a href="cases/167/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-167" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="168" data-query="168 168 联合密度图+边缘直方图（python版） 等高线/核密度图 density-marginal python 对应本图代码" data-category="等高线/核密度图" data-language="python" data-source="direct">
-<a href="cases/168/" class="tile">
+<a href="cases/168/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/kde_margin_hist.png" width="800" height="774" alt="SciDraw 原图 · 联合密度图+边缘直方图（Python版）" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">168</span><span>等高线/核密度图</span><span class="tile-status">PYTHON</span></div>
 <h3>联合密度图+边缘直方图（Python版）</h3></a>
 <nav class="tile-links" aria-label="168 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/kde_margin_hist.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/168/#tutorial">对应本图代码</a>
+<a href="cases/168/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-168" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="169" data-query="169 169 分组-和弦图+外围条形图 其他未分类图 network-outer-bars r 对应本图代码" data-category="其他未分类图" data-language="r" data-source="direct">
-<a href="cases/169/" class="tile">
+<a href="cases/169/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/group_chord_bar.png" width="800" height="800" alt="SciDraw 原图 · 分组-和弦图+外围条形图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">169</span><span>其他未分类图</span><span class="tile-status">R</span></div>
 <h3>分组-和弦图+外围条形图</h3></a>
 <nav class="tile-links" aria-label="169 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/group_chord_bar.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/169/#tutorial">对应本图代码</a>
+<a href="cases/169/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-169" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="170" data-query="170 170 表格形式的热图 其他未分类图 heatmap-table r 对应本图代码" data-category="其他未分类图" data-language="r" data-source="direct">
-<a href="cases/170/" class="tile">
+<a href="cases/170/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/table_heatmap.png" width="800" height="707" alt="SciDraw 原图 · 表格形式的热图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">170</span><span>其他未分类图</span><span class="tile-status">R</span></div>
 <h3>表格形式的热图</h3></a>
 <nav class="tile-links" aria-label="170 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/table_heatmap.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/170/#tutorial">对应本图代码</a>
+<a href="cases/170/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-170" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="171" data-query="171 171 分面-散点饼图 其他未分类图 spatial-pie r 对应本图代码" data-category="其他未分类图" data-language="r" data-source="direct">
-<a href="cases/171/" class="tile">
+<a href="cases/171/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/scatterpie.png" width="800" height="305" alt="SciDraw 原图 · 分面-散点饼图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">171</span><span>其他未分类图</span><span class="tile-status">R</span></div>
 <h3>分面-散点饼图</h3></a>
 <nav class="tile-links" aria-label="171 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/scatterpie.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/171/#tutorial">对应本图代码</a>
+<a href="cases/171/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-171" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li>
 <li class="entry" data-key="172" data-query="172 172 模型参数恢复验证图 其他未分类图 model-recovery r 对应本图代码" data-category="其他未分类图" data-language="r" data-source="direct">
-<a href="cases/172/" class="tile">
+<a href="cases/172/index.html" class="tile">
 <div class="tile-plot"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/Model_Recovery.png" width="800" height="342" alt="SciDraw 原图 · 模型参数恢复验证图" loading="lazy" decoding="async"><span class="reference-unavailable" hidden>原图暂不可预览</span></div>
 <div class="tile-meta"><span class="number">172</span><span>其他未分类图</span><span class="tile-status">R</span></div>
 <h3>模型参数恢复验证图</h3></a>
 <nav class="tile-links" aria-label="172 的来源">
 <a class="tile-reference" href="https://scidraw.msttnote.cn/figure/Model_Recovery.png" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
-<a href="cases/172/#tutorial">对应本图代码</a>
+<a href="cases/172/index.html#tutorial">对应本图代码</a><button class="star" type="button" data-save="scidraw-172" aria-pressed="false">☆ 收藏</button>
 </nav>
 </li></ul>
 </section></main>

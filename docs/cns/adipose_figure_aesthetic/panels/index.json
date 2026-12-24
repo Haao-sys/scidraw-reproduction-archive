@@ -1,0 +1,140 @@
+{
+  "note": "队列和网络使用演示数值。",
+  "items": [
+    {
+      "id": "a",
+      "title": "队列特征与测序方法",
+      "kind": "矩阵",
+      "edit": "队列、组织来源、年龄、BMI、测序方法与整合指标",
+      "inputs": [],
+      "terms": "",
+      "refs": [
+        {
+          "file": "panel_a.py",
+          "name": "draw_panel_a",
+          "start": 32,
+          "end": 276
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        3882,
+        1966
+      ],
+      "sha256": {
+        "export_a.py": "c3d82a8d1cbea2174f925dbcdca9e813bd262f37a6712eecafd1c353742d11dc",
+        "a.png": "6e10b2c7490920db66c00792ec073688eade9c1b0c5c781a7aa5786f9f35f6cc",
+        "a.thumb.png": "6e6327b0845771d416a4d897f4a378c3a7e9108b48beb5483a3ca0ea42117714",
+        "a.pdf": "94e353fed85a0a5d4c54189beac037a91c7c70e28af781a88a0ecc1da93ad739"
+      }
+    },
+    {
+      "id": "b",
+      "title": "细胞亚群关联网络",
+      "kind": "网络图",
+      "edit": "节点、分类、坐标、节点大小和边",
+      "inputs": [],
+      "terms": "network",
+      "refs": [
+        {
+          "file": "panel_b.py",
+          "name": "draw_panel_b",
+          "start": 130,
+          "end": 190
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1717,
+        1825
+      ],
+      "sha256": {
+        "export_b.py": "c72f576dbe05ef2b6df405ee260a40009888de5425872c76a0dde815efec5c99",
+        "b.png": "a6daae6e1a2b08336267c5b5ca434c01b052fded69476e45cfa2257280f20d37",
+        "b.thumb.png": "6aa4ef74bae00e3fe8e084e75145e83bb42a0b2ac93b7d70b238e5fef3076ad4",
+        "b.pdf": "3fe6ea272d3b900043eb0ee1b09e085356e7065c730b65b3feae995eaf65bbcb"
+      }
+    },
+    {
+      "id": "c",
+      "title": "不同测序方法的细胞比例",
+      "kind": "条形图",
+      "edit": "按细胞类型和测序方法分组的样本比例",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_panel_c",
+          "start": 98,
+          "end": 117
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1108,
+        1768
+      ],
+      "sha256": {
+        "export_c.py": "7a94c59da9d025ebcfb31a885d962c782d9e11749ff8de576baee5bfef23eadc",
+        "c.png": "0dcecc108c0ffa4a00cea0790e4d4477c64f3aca47dacbb8bd38bd555e648768",
+        "c.thumb.png": "50b5964451b35d5772d6924728cbf13ab827f857776a56b10a419d42d5c77244",
+        "c.pdf": "63cdecb81902764aa2b40012a606fa750a6d72c7f1c0c641d8ce26df2a25e610"
+      }
+    },
+    {
+      "id": "d",
+      "title": "不同脂肪部位的细胞比例",
+      "kind": "条形图",
+      "edit": "按细胞类型和组织部位分组的样本比例",
+      "inputs": [],
+      "terms": "bar 柱状图",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_panel_d",
+          "start": 120,
+          "end": 144
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1010,
+        1768
+      ],
+      "sha256": {
+        "export_d.py": "d0ad512480d4ac0e1787bf5ebb1d29c007842e66c02e1ff114e0b5c6e6b3bdd2",
+        "d.png": "b638491ca9c93cfaeb9b8ef494ca4c7740b68585a531b00be4a756188d77d292",
+        "d.thumb.png": "93583fcca88b4acf7b1835ecd0ff7356f804657fef315e9c0659632870dc35ba",
+        "d.pdf": "bf890020b57903dcb6ff146474f9d996f2362aaad67f6cc95149d8693f0beef5"
+      }
+    },
+    {
+      "id": "e",
+      "title": "整合方法的 kBET 与 ARI",
+      "kind": "雷达图",
+      "edit": "RADAR_DATA 中的分层方式、方法与五个维度",
+      "inputs": [],
+      "terms": "radar",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_panel_e",
+          "start": 193,
+          "end": 259
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        3945,
+        1438
+      ],
+      "sha256": {
+        "export_e.py": "5d7a7e24ac0ed79abf259c5a04de9576d5306957e0f7936cd489b80479355f81",
+        "e.png": "dc33a2f026e4790ea586383b9b379bf96c64a36a87a983a31de36ecc7c7b1c5f",
+        "e.thumb.png": "84caa630f47225194e4295955b6168674b298cf7d04fbb38a5b48900cfcc6958",
+        "e.pdf": "410ff12b7fdc23e1587f7259c0f409e9d810ad162a225c08f07b17755918af38"
+      }
+    }
+  ]
+}

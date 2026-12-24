@@ -25,7 +25,7 @@ PACKAGES = {
 CODE_TYPES = {".py", ".r", ".rmd", ".jl", ".m", ".sh", ".cmd", ".ps1"}
 SUPPORT = {
     "README.md", "使用说明.md", "FIGURE_CONTRACT.md",
-    "requirements.txt", "style.json", "figure_manifest.json", "environment.yml", "pyproject.toml",
+    "requirements.txt", "settings.json", "requirements-h5ad.txt", "style.json", "figure_manifest.json", "environment.yml", "pyproject.toml",
 }
 CENTRAL_NOTE = "figure_aesthetic_style_notes.md"
 SECRET = re.compile(

@@ -1,0 +1,117 @@
+{
+  "note": "点云按图形采样，表达量与细胞组成采用模拟值。",
+  "items": [
+    {
+      "id": "A",
+      "title": "脑细胞类型与簇标注",
+      "kind": "嵌入图",
+      "edit": "xy、cell_type 与 cell_types",
+      "inputs": [
+        "source_data/embedding_demo.npz"
+      ],
+      "terms": "umap tsne 降维 聚类 细胞注释 scatter",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_panel_a",
+          "start": 89,
+          "end": 151
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1447,
+        1049
+      ],
+      "sha256": {
+        "export_A.py": "2104ad2e95f459a75e962a54967be706091cd5494ce026ddf68323e9e34f1c89",
+        "A.png": "39aadcfb10d2d3e396c2e5faf4439cd71cdd0d88097bbdb4200cc797b7e0045c",
+        "A.thumb.png": "0176cae0e11e8e128daf51fc9051b170430068f388090e0129d2f8bc88e02710",
+        "A.pdf": "cc172b030e7b10481c8af582910e125a8e0d9d1894dbf50d7dd5ee415e814281"
+      }
+    },
+    {
+      "id": "B",
+      "title": "七类脑细胞的 marker 表达",
+      "kind": "气泡图",
+      "edit": "marker_demo.csv 中的表达比例和平均表达量",
+      "inputs": [],
+      "terms": "dotplot bubble 点图",
+      "refs": [
+        {
+          "file": "panel_quant.py",
+          "name": "draw_panel_b",
+          "start": 171,
+          "end": 232
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1932,
+        982
+      ],
+      "sha256": {
+        "export_B.py": "8948f947c1ea3bdd30f7fe77cf94906fb35b99b9e1191b93b8c67b8aa9c27690",
+        "B.png": "e4f197bf3acc6764d81e3f61001ac947e754725578ea60b539b0558552154a59",
+        "B.thumb.png": "0d8e45490236da27575ff125b0bd722a9b6a6c3da97058af4d44ebcf80e64b37",
+        "B.pdf": "1988ea7bc2dc84514028253ea0554ee9c39280f6e9eee43a9dfa142a572de9a2"
+      }
+    },
+    {
+      "id": "C",
+      "title": "六个 marker 的空间分布",
+      "kind": "表达图",
+      "edit": "xy、expression、genes 与 vmax",
+      "inputs": [
+        "source_data/embedding_demo.npz"
+      ],
+      "terms": "featureplot 表达 基因 umap marker",
+      "refs": [
+        {
+          "file": "Fig1.py",
+          "name": "draw_panel_c",
+          "start": 154,
+          "end": 176
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        2126,
+        1203
+      ],
+      "sha256": {
+        "export_C.py": "180989a852513a65a9dc47ef156ea7d9d72d191a2a13487a24fb1c7f494d503a",
+        "C.png": "3480f571116e9b90838f5c16bbe4689a348ce4f3cdc303a531ed764be0629bea",
+        "C.thumb.png": "abaf180b7237cefa001e0ae68b15273c1b773ff33dd9aca410849ae142dc810e",
+        "C.pdf": "ac715473360810b97f96e3ee32892c6c702fe5205bd119c46e1931764c1d3d87"
+      }
+    },
+    {
+      "id": "D",
+      "title": "Control 与 AD 细胞组成",
+      "kind": "堆叠柱图",
+      "edit": "composition_demo.csv 中各组样本的细胞组成",
+      "inputs": [],
+      "terms": "stacked bar 细胞比例 组成 柱状图",
+      "refs": [
+        {
+          "file": "panel_quant.py",
+          "name": "draw_panel_d",
+          "start": 235,
+          "end": 285
+        }
+      ],
+      "adjustment": "",
+      "px": [
+        1203,
+        1217
+      ],
+      "sha256": {
+        "export_D.py": "26c7e2439fcd405da1dfcba9d7c34fab09d8ba3743337a7efa473a036e975701",
+        "D.png": "923ac23e666afadaacb3e99222a4714843c54ccceeee8201f46c5e59eab02859",
+        "D.thumb.png": "5e1a190ad794a27d093b61e37d99760ee729286b134fe5f844fd037423556fee",
+        "D.pdf": "35122f59eff28f82c7d0605404899ed53eab968681829fc853c60784a0145d61"
+      }
+    }
+  ]
+}
