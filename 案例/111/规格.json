@@ -1,0 +1,101 @@
+{
+  "case": "111",
+  "section": "base-bar",
+  "title": "分组-柱形图+方差分析+LSD",
+  "category": "柱形图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 绘出均值、样本离散度和原始点；未复建断轴或 LSD 检验。",
+  "canvas_px": [
+    800,
+    600
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/groups-bar-dot-errorbar-break-LSD.png",
+  "colors": "#848588 #e0833c #5166af",
+  "template": "group-bar",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/tV64PBExIW8E_pSXzaG2EA",
+    "article_title": "Nature 复现 | 分组柱状图：方差分析(ANOVA)+事后多重比较(post-hoc comparison)",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 16,
+        "sha256": "0483fb0af0b51c35f4a478bc0ac9b6d9f05ffc374bfe6786e4dc878df7cfe784",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 54,
+        "sha256": "0bd59c11b5395484e4f93106f60b1711e0b580e1f9ddb7516ba19ad11c0fac53",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 35,
+        "sha256": "227d3148725a3957b3bcdfff876840749bdb66cb0418c7920fcbfcfed60b6d91",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 17,
+        "sha256": "b941dd7a1236c3e1341b38423124a68dca4ba0edf5a9b80893f1d280211c01e0",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 52,
+        "sha256": "bda4d8060c523d4f9862e57f8aacadf36424b7bc1a7f431344c08980658b2403",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 40,
+        "sha256": "d43e0a60c6b7074f54a0f480cda1f7b4db23f229cafdc6fa7a4ceeef7c1acc8a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/053_groups-bar-dot-errorbar-break-lsd_tV64PBExIW/block_06.R"
+      }
+    ],
+    "variant_blocks": [
+      1,
+      2,
+      3
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

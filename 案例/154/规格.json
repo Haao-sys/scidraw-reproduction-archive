@@ -1,0 +1,110 @@
+{
+  "case": "154",
+  "section": "smooth-line",
+  "title": "美化线条路径",
+  "category": "平滑曲线图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/smooth_line2.png",
+  "colors": "#2A328D #0C8040 #E41E26",
+  "template": "trend-smooth",
+  "input_columns": [
+    "x",
+    "y",
+    "lower",
+    "upper",
+    "group",
+    "facet"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/KA6UW4q-BzmnIdpqvoI5lQ",
+    "article_title": "Nature 复现 | 散点图+平滑曲线（3种方法）",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/080_smooth-line1_KA6UW4q-Bz.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/080_smooth-line1_KA6UW4q-Bz.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 14,
+        "sha256": "ef7e0528684b5bdf5ea1c01d3d3ddba182aaf14af88c90d40ddb122ea1e500a0",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 28,
+        "sha256": "11b899f6bae5e143ca8d46db66e0d15df6ee379b5562b45ef2e460b413f4fe99",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 22,
+        "sha256": "824d8bf4dd62687614ef390c1adb4352dc91ab4830eab3024ab5ca8cbf3c96cc",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 29,
+        "sha256": "2f73fa2fea36c3f51b8598693f070da9d064f621b9b0244d947a42119c59822e",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 15,
+        "sha256": "0b82681a31ae87f83f7933cdc6d8d93a49f289192b5e50c85a32e5f3c6695049",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 12,
+        "sha256": "01040f30b10537affb73b7f66cfdeaac79fb8550355b140727cdba2394bb0ec1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 19,
+        "sha256": "ad221ee5844ba712c32a8b8397131933f0d751fc769cdf39fd51e7c0ed3d8d0e",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/080_smooth-line1_KA6UW4q-Bz/block_07.R"
+      }
+    ],
+    "variant_blocks": [
+      3,
+      4
+    ],
+    "variant_note": "",
+    "images_in_article": 3
+  }
+}

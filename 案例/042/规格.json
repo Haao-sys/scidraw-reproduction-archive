@@ -1,0 +1,89 @@
+{
+  "case": "042",
+  "section": "RCS",
+  "title": "限制性立方样条(RCS)分析",
+  "category": "限制性立方样条图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 读取已拟合样条和区间；不在画图时拟合 RCS 模型。",
+  "canvas_px": [
+    800,
+    658
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/RCS.png",
+  "colors": "#c6e4c5 #f4e29d #e9d4e6 #ecbdaf",
+  "template": "trend-smooth",
+  "input_columns": [
+    "x",
+    "y",
+    "lower",
+    "upper",
+    "group",
+    "facet"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/sgNPHr405xBXptTumdj10g",
+    "article_title": "Nature 复现 | 限制性立方样条(RCS)分析",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/022_rcs_sgNPHr405x.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/022_rcs_sgNPHr405x.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 30,
+        "sha256": "fbf42578b6782de0f8a3950c972dc35ade06b9fb901d9b76f0c8bcc79aca84bc",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 28,
+        "sha256": "e7703b6b2c4d61d0bd31cc6f505b850a5bea1601d63a55c09dcf349c74ff9009",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 21,
+        "sha256": "bdf3f4f48831e60b0d6550914e721e9e26e320a2df41951599930997e9516c30",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 25,
+        "sha256": "1c1988bcb163b8407d3f1b70fd103019f5ed4891b6b91c4c81cc291c38b045d3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 1,
+        "sha256": "0a6a1b936d465f26389ccaf9d3a07dad3503345ac4722034b2ab4b9afe3f2092",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/022_rcs_sgNPHr405x/block_05.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

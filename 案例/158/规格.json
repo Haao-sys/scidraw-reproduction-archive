@@ -1,0 +1,33 @@
+{
+  "case": "158",
+  "section": "line-plot",
+  "title": "折线图+柱形图（嵌套）",
+  "category": "折线图",
+  "preview_level": "专用版式",
+  "layout": "下方为分组时间曲线与误差线，上方并排两个汇总 iAUC 插图。 使用模拟数据，可替换为同结构的真实数据。",
+  "canvas_px": [
+    685,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/line_bar_errorbar_significant.png",
+  "colors": "#FDAE5B #FD5A5A #509DA6 #16043C",
+  "template": "trend-bar",
+  "input_columns": [
+    "group",
+    "day",
+    "value",
+    "replicate"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/专用变体.py",
+  "tutorial_code": {
+    "url": "",
+    "article_title": null,
+    "author": null,
+    "combined": [],
+    "blocks": [],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 0
+  }
+}

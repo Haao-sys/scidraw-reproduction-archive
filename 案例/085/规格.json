@@ -1,0 +1,62 @@
+{
+  "case": "085",
+  "section": "swimmer-plot",
+  "title": "分组-患者泳道图(R版)",
+  "category": "三元图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    457
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/swimmer_plot_2.png",
+  "colors": "#9cc2dd #fdc583 #8fd2c5 #6aaed6 #193068 #b5d88b #00665e #f69274 #993218",
+  "template": "swimmer",
+  "input_columns": [
+    "subject",
+    "start",
+    "end",
+    "group",
+    "event_at",
+    "ongoing"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/structures.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/DWxaxZvIFW0_Ve1yDRYSZQ",
+    "article_title": "Nature 复现 | 患者泳道图 Swimmer’s plot",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/042_swimmer-plot-1_DWxaxZvIFW/042_swimmer-plot-1_DWxaxZvIFW.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/042_swimmer-plot-1_DWxaxZvIFW/042_swimmer-plot-1_DWxaxZvIFW.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 26,
+        "sha256": "6f300d129e07e07de406ef76817b8bafb9805360f41a792835080e2b3e18ebf1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/042_swimmer-plot-1_DWxaxZvIFW/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/042_swimmer-plot-1_DWxaxZvIFW/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 103,
+        "sha256": "103ff576f92b56119cd69f059381660ca7b510808b656edcf726cbdf320a75a0",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/042_swimmer-plot-1_DWxaxZvIFW/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/042_swimmer-plot-1_DWxaxZvIFW/block_02.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

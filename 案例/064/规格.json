@@ -1,0 +1,100 @@
+{
+  "case": "064",
+  "section": "logFC-FC",
+  "title": "logFC-FC-象限1",
+  "category": "基因/蛋白表达图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    514
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/FC-FC_grid_1.png",
+  "colors": "#eb9776 #891a19 #a8c9de #1e468f #afd89d #285836",
+  "template": "effect-quadrant",
+  "input_columns": [
+    "x",
+    "y",
+    "group",
+    "size"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/1Mv-fsKQnkrbi-YL4-yOMQ",
+    "article_title": "Nature 复现 | log2FC-FC 散点+象限图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/034_fc-fc-grid-1_1Mv-fsKQnk.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/034_fc-fc-grid-1_1Mv-fsKQnk.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 21,
+        "sha256": "13feef29d01d0fbf353b6583df56e07bd8991e4a0b4e5e8ef3b6efde1f4540bb",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 45,
+        "sha256": "3da562a0ebdb8c29fc9b04840b76ad5835db3c32ad89f581ece471b4821c27b8",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 5,
+        "sha256": "c92c466a55d8cae6db436173e185b85e2ce0cf1f7c157542ba81cc87d4f4a2c3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 16,
+        "sha256": "1d574648578f3419f15d4f1f81d40b187fbeb3d0425e60c1a4b92c3daa20e203",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 17,
+        "sha256": "0a11086649e59586f1783ccb23f942386625778604ab5c12333f0192954111b8",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 11,
+        "sha256": "e7b02f5cf801e3cf6917861f05e1af021efbda14f8cd28d7aa76b9fdf1607eda",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/034_fc-fc-grid-1_1Mv-fsKQnk/block_06.R"
+      }
+    ],
+    "variant_blocks": [
+      1,
+      2,
+      3
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

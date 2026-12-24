@@ -1,0 +1,88 @@
+{
+  "case": "115",
+  "section": "stacked-bar",
+  "title": "堆积柱形图+散点图",
+  "category": "柱形图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 已实现组成堆积，不叠加分组显著性点。",
+  "canvas_px": [
+    800,
+    533
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/stacked_bar.png",
+  "colors": "#CED6C3 #98C9DD #207CB5 #A6D38E #37A849 #F69595 #EB2A2A #FCBA71 #f78200 #869560 #b1d068 #ecf5cf",
+  "template": "stacked-bar",
+  "input_columns": [
+    "sample",
+    "category",
+    "value",
+    "group",
+    "facet"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/13HZqQU5AhK3-Ib2UKt4YQ",
+    "article_title": "如何把普通的堆积柱形图，做成顶刊里的样子？",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/055_stacked-bar_13HZqQU5Ah.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/055_stacked-bar_13HZqQU5Ah.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 10,
+        "sha256": "3eda6ecff7f546c5d943378060731c404f1fd66eb1ae76014a373c2168f8ae53",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 36,
+        "sha256": "c3fd2c6caa60198057bded008f1b56408f19111c6030f71195c00710bc14960b",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 28,
+        "sha256": "1b76ddfccc08fb6dd5cd9d3f31cf168948b516addded02724c55d782f2a577a1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 20,
+        "sha256": "87722d42cef1da05a228ef0d6ec47f740b382f7a666b89a4320cea9c9d1500c3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 12,
+        "sha256": "da98c61987ad2fba095f2d82098383a617d11faa19b6e145ab806006bbf18938",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/055_stacked-bar_13HZqQU5Ah/block_05.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

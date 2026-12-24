@@ -1,0 +1,80 @@
+{
+  "case": "156",
+  "section": "smooth-line",
+  "title": "拟合趋势线+配对数据",
+  "category": "平滑曲线图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 曲线或点；配对个体轨迹可按 sample 字段拆分。",
+  "canvas_px": [
+    800,
+    550
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/paired_scatter.png",
+  "colors": "#223F9A",
+  "template": "trend-smooth",
+  "input_columns": [
+    "x",
+    "y",
+    "lower",
+    "upper",
+    "group",
+    "facet"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/1gINDSVRDbki20IhG6VGxw",
+    "article_title": "Nature 复现 | 两个条件下的配对散点图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/081_paired-scatter_1gINDSVRDb.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/081_paired-scatter_1gINDSVRDb.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 19,
+        "sha256": "be391f5ad79c1af05979c33ca1c19086858ef6acecc62df93110ce5aa9f7387a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 30,
+        "sha256": "dfd5ecfeb8251f7b15eac428487e5e6699770a58e85208705258b47ad214807c",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 12,
+        "sha256": "ff5a26e288d38a1bbc5da037dc35d4afa6b605c59b47887204246133b6e630d9",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 5,
+        "sha256": "9b981fa4ab1b626ea435d10e530e33d601ff6bd510553a459569ef75d751b446",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/081_paired-scatter_1gINDSVRDb/block_04.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case": "033",
+  "section": "correlation-matrix",
+  "title": "一维变量+核密度(R版)-彩虹色",
+  "category": "相关性图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    651
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/density_corr_matrix.rainbow.png",
+  "colors": "",
+  "template": "correlation-matrix",
+  "input_columns": [
+    "x",
+    "y",
+    "size",
+    "w"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/comparisons.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/8h2-V8zBuGzTdpHwmBwQbg",
+    "article_title": "R版 | 如何让你的多维度数据呈现出秩序感？",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/018_density-corr-matrix-rainbow_8h2-V8zBuG/018_density-corr-matrix-rainbow_8h2-V8zBuG.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/018_density-corr-matrix-rainbow_8h2-V8zBuG/018_density-corr-matrix-rainbow_8h2-V8zBuG.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 10,
+        "sha256": "5fb7dd80b186a62fdcfc6e1611b120f0d46f09135009df78e662916c976453ff",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/018_density-corr-matrix-rainbow_8h2-V8zBuG/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/018_density-corr-matrix-rainbow_8h2-V8zBuG/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 32,
+        "sha256": "ce223fe5f12559d9b435026af06fbe3807aae2ce2360fe9a9c93b37991b19631",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/018_density-corr-matrix-rainbow_8h2-V8zBuG/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/018_density-corr-matrix-rainbow_8h2-V8zBuG/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 10,
+        "sha256": "c69f779ff5e5c1aea9317e7c27405006a6cf62ded8da24e89352b6a1a86e6eb6",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/018_density-corr-matrix-rainbow_8h2-V8zBuG/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/018_density-corr-matrix-rainbow_8h2-V8zBuG/block_03.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

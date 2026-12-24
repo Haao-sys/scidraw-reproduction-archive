@@ -1,0 +1,86 @@
+{
+  "case": "049",
+  "section": "exp-diff",
+  "title": "火山图+GSEA_MSigDB富集得分",
+  "category": "基因/蛋白表达图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    640
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/volcano_ES.png",
+  "colors": "#DCEABB #CCDFF1 #FFBF00 #07F1F9",
+  "template": "volcano-gsea",
+  "input_columns": [
+    "panel",
+    "effect",
+    "p",
+    "q",
+    "label"
+  ],
+  "auxiliary": {
+    "ranks": [
+      "rank",
+      "score",
+      "hit",
+      "metric"
+    ]
+  },
+  "local_implementation": "共用代码/compound.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/kihdXkAsiznY5ibzRq8VpQ",
+    "article_title": "如何把普通的火山图，做成顶刊里的样子？",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/027_volcano-es_kihdXkAsiz.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/027_volcano-es_kihdXkAsiz.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 41,
+        "sha256": "84bfbabef19ed007071e0fef874952cd2caa1d2774c1f3eebdb0c0f1e6be82d5",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 19,
+        "sha256": "12f18996b6dcc6c25f83b47a7adffdd6d045bed668d0a708241bd5c838b7e8c4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 7,
+        "sha256": "801a7d71d738460813d29a2d687125cfcc8294a868a67d09972a41ba2d3629b3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 11,
+        "sha256": "7955c28725a208e271162906bcee2ed3cfdb8aa8c29b2283a504c6adefb37b7f",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/027_volcano-es_kihdXkAsiz/block_04.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

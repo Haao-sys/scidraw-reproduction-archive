@@ -1,0 +1,87 @@
+{
+  "case": "164",
+  "section": "ridge",
+  "title": "渐变色山脊图+双向柱形图",
+  "category": "山脊/峰峦图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    742
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/bidirect_ridge_bar.png",
+  "colors": "#2E7AB8 #80D3A9",
+  "template": "ridge-effects",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {
+    "effects": [
+      "label",
+      "value",
+      "other",
+      "lower",
+      "upper"
+    ]
+  },
+  "local_implementation": "共用代码/compound.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/nPp9dMmQeaF_jNjMr-ORrQ",
+    "article_title": "山脊图还能炫出什么新花样？叠加双向柱形图更有表达力",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/086_bidirect-ridge-bar_nPp9dMmQea.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/086_bidirect-ridge-bar_nPp9dMmQea.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 7,
+        "sha256": "69d5492f2bb0a810ca803965ac48652c5bdfed96a02afca6a8ceab15ed24c4a3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 18,
+        "sha256": "6226433324fe8aac092eec5714f304932a0e4f6820645dddfc7cc97930ed1270",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 33,
+        "sha256": "72c242cdd6fbb856ce06dc08b74c32bd3a0c4dec076a4cec5f6651e05ca6ecdc",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 2,
+        "sha256": "81447e5cada66eb23ddbd6e3bd4e6a5968090dd5841c7f866e066e270b4bc690",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/086_bidirect-ridge-bar_nPp9dMmQea/block_04.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

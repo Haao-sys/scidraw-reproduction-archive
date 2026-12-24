@@ -1,0 +1,69 @@
+{
+  "case": "045",
+  "section": "exp-heatmap",
+  "title": "添加显著性星号的热图-空白行",
+  "category": "基因/蛋白表达图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 支持传入标记；空白行通过输入矩阵留空实现。",
+  "canvas_px": [
+    400,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/heatmap-significant.png",
+  "colors": "#6FCFCF #DD6048",
+  "template": "heatmap-marked",
+  "input_columns": [
+    "row",
+    "column",
+    "value",
+    "mark"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/comparisons.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/McDhZRHN4YzB8T5xvV-eKQ",
+    "article_title": "Nature复现 | 添加显著性星号标记的热图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/025_heatmap-significant_McDhZRHN4Y/025_heatmap-significant_McDhZRHN4Y.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/025_heatmap-significant_McDhZRHN4Y/025_heatmap-significant_McDhZRHN4Y.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 12,
+        "sha256": "5231b4e397d38a3758fd09cd86fb26942ef7653321b5f8b9d93f5a21949e61d5",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/025_heatmap-significant_McDhZRHN4Y/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/025_heatmap-significant_McDhZRHN4Y/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 35,
+        "sha256": "2fe2afa3f8c3d93f62075e6d96ff047ce5573f48b0d2e37b1d30d30c7490c6d4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/025_heatmap-significant_McDhZRHN4Y/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/025_heatmap-significant_McDhZRHN4Y/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 7,
+        "sha256": "bcee0aba9328c20617600ac991bf090058b75713d265a2b1e4677e3e442a755f",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/025_heatmap-significant_McDhZRHN4Y/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/025_heatmap-significant_McDhZRHN4Y/block_03.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "case": "132",
+  "section": "violin-box",
+  "title": "比较小提琴图（一）",
+  "category": "小提琴/箱线图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    514
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/compare_violin_1.png",
+  "colors": "#F1BED4 #143E96 #2FA83B #A8D98B #E53935 #FDB36A #9C4F1E #C9B0D9 #F7C4D7",
+  "template": "violin",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/HVDv4c_DPHzLhVoDVdLQcg",
+    "article_title": "顶刊复现 | 带显著性的小提琴图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/066_compare-violin-1_HVDv4c_DPH.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/066_compare-violin-1_HVDv4c_DPH.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 16,
+        "sha256": "f50a18ee495f492a4fae7db575bf398ddf934deffc1471dd71392a6381fa584a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 25,
+        "sha256": "ee1b51e4df9a9b3c03f0d894e50fc224526e65510c123cf8709b36e62d2445b5",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 52,
+        "sha256": "76b789798f7052fc784e01e7b4f6cf7f8a0930d976ac2884c87d712cc6773327",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 28,
+        "sha256": "0ad29fce51a5fd50b55fce53976bd3ca5d8c97f0ca6a56cf4f4bfcd11a548b12",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 26,
+        "sha256": "4897a1ff85fea80a4a197509496ecb36c19c01e0df11d8246e354bcd677f49fc",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 15,
+        "sha256": "4ba8da7949732124de20c6877c103b71534bde234f9a48c2f7e42df5d5130eb8",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/066_compare-violin-1_HVDv4c_DPH/block_06.R"
+      }
+    ],
+    "variant_blocks": [
+      1,
+      2
+    ],
+    "variant_note": "",
+    "images_in_article": 3
+  }
+}

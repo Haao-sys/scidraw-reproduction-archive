@@ -1,0 +1,33 @@
+{
+  "case": "126",
+  "section": "circ-bar",
+  "title": "内向环形图",
+  "category": "柱形图",
+  "preview_level": "专用版式",
+  "layout": "扇区宽度随观察数变化，外部设灰阶轨道，色条向内展开。 使用模拟数据，可替换为同结构的真实数据。",
+  "canvas_px": [
+    1482,
+    1253
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/inner_circular_bar.png",
+  "colors": "#F65A3A #7BC242 #4C63B6 #FFE31A #C066B0 #73C7D9 #F28A1C #7A5AAE #95C93D #E61E8C #4DB4E6 #FFD100 #B7D92D #F65A3A #6CC36C #D97A26 #6666CC #F2A8C3 #28B7B2 #D95A4A #B22222",
+  "template": "radial-inward",
+  "input_columns": [
+    "sector",
+    "position",
+    "value",
+    "level"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/专用变体.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/pO7QNCogIm8jxh3LwC4Miw",
+    "article_title": null,
+    "author": null,
+    "combined": [],
+    "blocks": [],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 0
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "case": "120",
+  "section": "circ-bar",
+  "title": "网络+环形柱形图",
+  "category": "柱形图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/network_bar.png",
+  "colors": "#f76502 #f41237 #026026 #2f0d06 #0372e9 #f00a0b #2e3426 #dea34a #aa1f19 #5728a0",
+  "template": "network-outer-bars",
+  "input_columns": [
+    "source",
+    "target",
+    "weight"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/structures.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/m0zb6F7PpycKcGABHt-qqw",
+    "article_title": "Nature 复现 | 网络条形图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/059_network-bar_m0zb6F7Ppy.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/059_network-bar_m0zb6F7Ppy.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 11,
+        "sha256": "bff5e326a104e76f70e398ba8580cbed50d53591d455c60e9ed6a22150cd7295",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 10,
+        "sha256": "9d85dbdcd4973de9aefece0d6e523d7c525bb170648c8da3ccf816c40021b989",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 20,
+        "sha256": "5b3792432fc530444b2c72833a2c676d2516e95450076e984a8b6bcd348ed5cc",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 21,
+        "sha256": "0c47d9291f8fbbde2391e1ed0b1ada70c9aa93c7d9e6288a213c1d89f80743d3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 27,
+        "sha256": "921e8e042d31b97b0fa58cbe6390282f578e3bbcbbfaca3749f03918b31f98c0",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/059_network-bar_m0zb6F7Ppy/block_05.R"
+      }
+    ],
+    "variant_blocks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

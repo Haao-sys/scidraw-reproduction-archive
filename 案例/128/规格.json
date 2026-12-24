@@ -1,0 +1,130 @@
+{
+  "case": "128",
+  "section": "doubleY-bar",
+  "title": "嵌套柱形图",
+  "category": "柱形图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    400
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/doubleY_nested-bar.png",
+  "colors": "#ece7ca #cae2f5",
+  "template": "nested-bars",
+  "input_columns": [
+    "label",
+    "value",
+    "other",
+    "lower",
+    "upper"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/compound.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/2FDViuydPNLybOrfM9eW9w",
+    "article_title": "顶刊复现 | 双Y轴+GO富集/嵌套柱形图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/063_doubley-go-enrich_2FDViuydPN.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/063_doubley-go-enrich_2FDViuydPN.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 5,
+        "sha256": "c34e8926789e7175e0ecab6a54705b83045232b3f4a137411ce0d2720fe68336",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 15,
+        "sha256": "77bb24b7f06bbe5b74f1cee1d5b2dda85181272cf7e4fc86e0b4b0e54bd42bef",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 11,
+        "sha256": "d1e59ec724de7e47c63c525d4a710b923047e3747adcb1d9427d7f7917b874f0",
+        "note": "源归档含疑似网页转码残片，请与公众号原文核对。",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 3,
+        "sha256": "c12a30e55898cb437375c138d9a9d10faf01020bed059f2142783dfcd99694ed",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 11,
+        "sha256": "e7988249442034df796f023a2fd9d47a75473610571ca06c8290f95917f06823",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 32,
+        "sha256": "d6e70f9ea88e67fc6071b7840ef4fbbf31cc69817b37801fd996b136d2d51a70",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 15,
+        "sha256": "6ea84fc1c77abae8dbb3169fde4eeb0de061ee1c916fd883b6ed389ecddd5396",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_07.R"
+      },
+      {
+        "index": 8,
+        "language": "r",
+        "lines": 22,
+        "sha256": "128a6ba850d198c9720618cb5fd250c65c5d1cd9227ab410a0dae58fbe8ff946",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_08.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_08.R"
+      },
+      {
+        "index": 9,
+        "language": "r",
+        "lines": 20,
+        "sha256": "97d853f7f3b030923d54fa9b53aeb2adcd3dcab5a613953663a50bb75094c5ea",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_09.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/063_doubley-go-enrich_2FDViuydPN/block_09.R"
+      }
+    ],
+    "variant_blocks": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

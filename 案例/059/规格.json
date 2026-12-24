@@ -1,0 +1,39 @@
+{
+  "case": "059",
+  "section": "exp-diff",
+  "title": "火山图+内嵌富集条形图2",
+  "category": "基因/蛋白表达图",
+  "preview_level": "专用版式",
+  "layout": "上方放两列方向性富集条形图，下方画双曲线阈值火山图。 使用模拟数据，可替换为同结构的真实数据。",
+  "canvas_px": [
+    1200,
+    1560
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/hyperbolic_volcano_KEGGbar.png",
+  "colors": "#D8BFD8 #ADD8E6 #626262",
+  "template": "volcano-inset",
+  "input_columns": [
+    "effect",
+    "p",
+    "label"
+  ],
+  "auxiliary": {
+    "terms": [
+      "direction",
+      "term",
+      "p",
+      "genes"
+    ]
+  },
+  "local_implementation": "共用代码/专用变体.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/DelCE0gKppR62QWuzmjYcg",
+    "article_title": null,
+    "author": null,
+    "combined": [],
+    "blocks": [],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 0
+  }
+}

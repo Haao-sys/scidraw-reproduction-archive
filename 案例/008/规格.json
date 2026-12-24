@@ -1,0 +1,61 @@
+{
+  "case": "008",
+  "section": "raincloud-basic",
+  "title": "小提琴图+箱式图+蜂窝图",
+  "category": "云雨图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 采用固定种子抖动点，连续蜂窝散点仍用同类模板。",
+  "canvas_px": [
+    800,
+    560
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/raincloud.png",
+  "colors": "#A7CEE2 #CCBE93 #24B99A #E21F26 #000000",
+  "template": "raincloud",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/registry.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/EtPC_It96I7duu5vHkbhOQ",
+    "article_title": "Nature 复现 | 小提琴图+箱式图+蜂窝图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/004_raincloud_EtPC_It96I/004_raincloud_EtPC_It96I.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/004_raincloud_EtPC_It96I/004_raincloud_EtPC_It96I.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 12,
+        "sha256": "40fb214b14ee2eca9064cb78ba442c4347646202fb6994d5454cec2fc91fbe4f",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/004_raincloud_EtPC_It96I/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/004_raincloud_EtPC_It96I/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 22,
+        "sha256": "9bdee253294c7fa758d7da796b89cb5f2ab0c716f5115eaccb1b2fd04b888b0b",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/004_raincloud_EtPC_It96I/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/004_raincloud_EtPC_It96I/block_02.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

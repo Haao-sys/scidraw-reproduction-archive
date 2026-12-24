@@ -1,0 +1,128 @@
+{
+  "case": "053",
+  "section": "exp-diff",
+  "title": "多个细胞群-火山图",
+  "category": "基因/蛋白表达图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    300
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/volcano_facet2.png",
+  "colors": "#C0322F #26AEE7 #96CA39 #51AA44 #F7BCD0 #F1BD58 #68C2B2 #F74141 #B783B6",
+  "template": "faceted-volcano",
+  "input_columns": [
+    "panel",
+    "effect",
+    "p",
+    "q",
+    "label"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/registry.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/yeMUSZIac-nHXA-WY6P08Q",
+    "article_title": "顶刊复现 | 多分组火山图-3个案例",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/029_volcano-facet1_yeMUSZIac-.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/029_volcano-facet1_yeMUSZIac-.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 21,
+        "sha256": "e8171b0c242a0c1d5dfa33c4f5a2337a7fc106335fbf8cf2c0693bbe8ac9804c",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 23,
+        "sha256": "3572163941b80fcc5608fb0cebeb6630bce84a472240cc7f74f449d836df6f2b",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 12,
+        "sha256": "28d3531b8c099b59a5b2c37e79ff120f71a76062820ef072c6f63d4496f5a510",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 2,
+        "sha256": "6f65d77a0fe16d536b45ce12b9f55535c22798db9971e940074dcc6ffe9dae79",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 35,
+        "sha256": "6a2814904d347ccb98623cac28ff693488ab8a0029dcf08e338b0c04e4f1017e",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 8,
+        "sha256": "aeed2139a0cdcdcd32c0a22347835ef09262ccab149c9fc33ed9b72316e9677d",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 10,
+        "sha256": "9e21ab6e530b00ae80a2796738c3cec4828fb4d03367eaa466d5e0a5539f74fd",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_07.R"
+      },
+      {
+        "index": 8,
+        "language": "r",
+        "lines": 11,
+        "sha256": "86ce116ee24991a27af4ad5588966e5f838afb352dcd8c5963ea1c579c2b723e",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_08.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_08.R"
+      },
+      {
+        "index": 9,
+        "language": "r",
+        "lines": 14,
+        "sha256": "03dfed175aa36bc0966cbe6acf29d017b911f1ecb29e05e1ee53fe37d60cb80b",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_09.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/029_volcano-facet1_yeMUSZIac-/block_09.R"
+      }
+    ],
+    "variant_blocks": [
+      5,
+      6,
+      7
+    ],
+    "variant_note": "",
+    "images_in_article": 3
+  }
+}

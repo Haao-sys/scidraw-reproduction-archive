@@ -1,0 +1,90 @@
+{
+  "case": "167",
+  "section": "contour",
+  "title": "填充型：密度区域以不同颜色填充",
+  "category": "等高线/核密度图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    266
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/contour_filled.png",
+  "colors": "",
+  "template": "density",
+  "input_columns": [
+    "x",
+    "y",
+    "group",
+    "size"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/9e0xS2_mVg4DXiAwwgJbiQ",
+    "article_title": "Nature 复现 | 等高线图也可以很炫酷！",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/088_contour-gradient_9e0xS2_mVg.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/088_contour-gradient_9e0xS2_mVg.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 33,
+        "sha256": "77bc43756643569488380c2486553b3aa75f275a894a423b41338dc27ff58dfa",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 8,
+        "sha256": "860492cb9810adaa89478820663903f401801e47320f6b9457379f31f66b8da1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 7,
+        "sha256": "78415806fa0848b99da52d4feda9c8cf32f2f3d1937cfecf7b0ede3334879f64",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 41,
+        "sha256": "f6dfde69c5e41ba1b88ce5e74cf25eb0451a04248e714dcb4e0adf2985d8cc04",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 42,
+        "sha256": "40121e833e7320fcab3669b7962a46c6610a3b812c32fe5df18972bfe0876c58",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/088_contour-gradient_9e0xS2_mVg/block_05.R"
+      }
+    ],
+    "variant_blocks": [
+      4,
+      5
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

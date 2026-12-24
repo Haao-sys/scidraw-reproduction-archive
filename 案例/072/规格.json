@@ -1,0 +1,106 @@
+{
+  "case": "072",
+  "section": "pca",
+  "title": "UMAP可视化 + 多维分组信息",
+  "category": "PCoA/NMDS/UMAP图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/Circos_UMAP.png",
+  "colors": "#0073a8 #434da2 #00afcc #00a497 #d70035 #ea5549 #00984f #d9e367 #7f1184 #fcc800 #e5a323 #ff69b4",
+  "template": "ring-umap",
+  "input_columns": [
+    "x",
+    "y",
+    "category",
+    "Condition",
+    "Batch"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/registry.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/jq4mmMURtIK6R4Twm8CXXA",
+    "article_title": "Cell 深度复刻 | UMAP + 多维分组信息",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/039_circos-umap_jq4mmMURtI.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/039_circos-umap_jq4mmMURtI.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 42,
+        "sha256": "9af62506596ee01525595b377f52fe00a682441c1d56f50b23fa896f442a6190",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 30,
+        "sha256": "da6fa84c8b425d756076a740376c77c72ebff6f514f618fe980f4e6408cc7bb1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 11,
+        "sha256": "76b0c8351246917c430b79164cd12af2c9183408e16a2edb7422bf25fd6a9d4e",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 23,
+        "sha256": "baab73ab696acfac319eb7ae2427a09aefd4df8bd8ee854c02e20c852808c1c3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 23,
+        "sha256": "438f91c9b600fbce4661131eb46ae6a07be946595fb431580a96578786e084f4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 5,
+        "sha256": "6d2b923cbcd766801d4aa11d80c5d4fbb24577760652927b1af0305a5342fd9f",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 21,
+        "sha256": "85c2ec7859ab8759df3dd64b81dd844ed0ccb27b17394b2074ab20c4be2d709a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/039_circos-umap_jq4mmMURtI/block_07.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

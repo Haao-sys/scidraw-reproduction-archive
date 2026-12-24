@@ -1,0 +1,69 @@
+{
+  "case": "070",
+  "section": "pca",
+  "title": "PCoA可视化+多分组边缘箱式图",
+  "category": "PCoA/NMDS/UMAP图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    776
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/pcoa_with_marginal_boxplots.png",
+  "colors": "#a6bbc9 #f1ba7b #7eae87 #acabd2 #d6876c #84a4d2 #c7352a #2c7fc3",
+  "template": "ordination-marginal",
+  "input_columns": [
+    "x",
+    "y",
+    "group",
+    "size"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/u9Ofi4AH4LRV_GImI-777w",
+    "article_title": "Nature 复现 | PCoA + 多组边缘箱线图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 11,
+        "sha256": "d21bf9b64369473b5bb4fcbd69b5535c4631fdd6d3de8a70646f44569c8eb4b1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 19,
+        "sha256": "3c5fc900cad691b949a9eafb4ad7e472e4baadc8cb6318c4209235017b414c5f",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 32,
+        "sha256": "89dde709beabbb950ffdc08a60e12832b9c4f150b5054aaee9865ae70266e9b7",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/037_pcoa-with-marginal-boxplots_u9Ofi4AH4L/block_03.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "case": "109",
+  "section": "base-bar",
+  "title": "分组-柱形图+方差分析+Tukey HSD（Python版）",
+  "category": "柱形图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 绘出均值、样本离散度和原始点；检验需另行计算。",
+  "canvas_px": [
+    800,
+    613
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/group_bar_sig1.png",
+  "colors": "#7b7d7f #bd8f31 #6da94e",
+  "template": "group-bar",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/sLD_pYGzzKsF6ms1LjFZmA",
+    "article_title": "如何把普通的柱形图，做成顶刊里的样子",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "python",
+        "source_blocks": [
+          1,
+          2,
+          3
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/052_group-bar-sig1_sLD_pYGzzK/052_group-bar-sig1_sLD_pYGzzK.py",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/052_group-bar-sig1_sLD_pYGzzK/052_group-bar-sig1_sLD_pYGzzK.py"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "python",
+        "lines": 32,
+        "sha256": "4bbb00df9978070dc01423674e19e3e47898ce476f6d3ea0a5039b5b2e49fa3b",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/052_group-bar-sig1_sLD_pYGzzK/block_01.py",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/052_group-bar-sig1_sLD_pYGzzK/block_01.py"
+      },
+      {
+        "index": 2,
+        "language": "python",
+        "lines": 35,
+        "sha256": "e6de83b7418bfac59bd21a210497a372d3d8e693fcb581233e0f4bafe1fda463",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/052_group-bar-sig1_sLD_pYGzzK/block_02.py",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/052_group-bar-sig1_sLD_pYGzzK/block_02.py"
+      },
+      {
+        "index": 3,
+        "language": "python",
+        "lines": 100,
+        "sha256": "03cdaa1a6908d96a2708ad992c34a116ad379b493053cbe497fd786b15359b24",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/052_group-bar-sig1_sLD_pYGzzK/block_03.py",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/052_group-bar-sig1_sLD_pYGzzK/block_03.py"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

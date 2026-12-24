@@ -1,0 +1,61 @@
+{
+  "case": "161",
+  "section": "ridge",
+  "title": "分组-山脊图",
+  "category": "山脊/峰峦图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    738,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/ridges.png",
+  "colors": "#1C273B #2B4960 #386D75 #4B9085 #6EAD92 #91C7A3 #29203F #4D3565 #724C85 #96659F #B781B3 #D39FC6 #1F253F #334667 #436485 #58849F #71A4B7 #90C1C6",
+  "template": "ridge",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/IakGolDzxg90zqkg1eichw",
+    "article_title": "如何把普通的山脊图，做成顶刊里的样子？",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/084_ridges_IakGolDzxg/084_ridges_IakGolDzxg.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/084_ridges_IakGolDzxg/084_ridges_IakGolDzxg.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 27,
+        "sha256": "ad49c7cdb8369300a9bd8055d9b25ac9d1497786e4c0cac8d250b898cf832a4d",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/084_ridges_IakGolDzxg/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/084_ridges_IakGolDzxg/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 81,
+        "sha256": "4cfcca6a8a65357d47e5275629e6991652c884ff5b1ac6e2907264d15d1414f0",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/084_ridges_IakGolDzxg/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/084_ridges_IakGolDzxg/block_02.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

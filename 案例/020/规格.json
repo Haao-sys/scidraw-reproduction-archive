@@ -1,0 +1,69 @@
+{
+  "case": "020",
+  "section": "correlation-heatmap",
+  "title": "一维变量(seaborn库)+层次聚类（Python版）",
+  "category": "相关性图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    669
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/double_clustermap.AI.png",
+  "colors": "",
+  "template": "correlation-clustered",
+  "input_columns": [
+    "x",
+    "y",
+    "size",
+    "w"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/comparisons.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/nB4W7qAnHsZ5M1fkxftgVA",
+    "article_title": "Cell 复现|惊艳审稿人的相关性聚类热图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "python",
+        "source_blocks": [
+          1,
+          2,
+          3
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/010_double-clustermap-ai_nB4W7qAnHs/010_double-clustermap-ai_nB4W7qAnHs.py",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/010_double-clustermap-ai_nB4W7qAnHs/010_double-clustermap-ai_nB4W7qAnHs.py"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "python",
+        "lines": 10,
+        "sha256": "efe7352f13250d1d987820451ff28214c458344910c2e4e3a4fadb0da889cd8d",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/010_double-clustermap-ai_nB4W7qAnHs/block_01.py",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/010_double-clustermap-ai_nB4W7qAnHs/block_01.py"
+      },
+      {
+        "index": 2,
+        "language": "python",
+        "lines": 35,
+        "sha256": "9cdb5960f418e06d538c4ec97fa34ac2a4958d82d8f4e72b484cf4b345b75471",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/010_double-clustermap-ai_nB4W7qAnHs/block_02.py",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/010_double-clustermap-ai_nB4W7qAnHs/block_02.py"
+      },
+      {
+        "index": 3,
+        "language": "python",
+        "lines": 53,
+        "sha256": "73c87799cd09ea50517c62a4657f26b501aeecd71576cb4c1f7b0a8306f8ac73",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/010_double-clustermap-ai_nB4W7qAnHs/block_03.py",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/010_double-clustermap-ai_nB4W7qAnHs/block_03.py"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

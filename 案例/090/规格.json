@@ -1,0 +1,130 @@
+{
+  "case": "090",
+  "section": "butterfly",
+  "title": "蝶状小提琴图",
+  "category": "蝴蝶状(背靠背)图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    654
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/butterfly_violin.png",
+  "colors": "#66a686 #52be87 #b47a3d #5292c4 #fbcdcb #c1938d #f8a4d5 #c7a8d9 #e56ebe #a4e0e4 #b3c8ea #a6dfbe",
+  "template": "butterfly-violin",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/compound.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/fbRUFLBirVnyHD32Pvp1jg",
+    "article_title": "顶刊复现 | 蝴蝶图-小提琴图/堆积柱形图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/045_butterfly-violin_fbRUFLBirV.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/045_butterfly-violin_fbRUFLBirV.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 33,
+        "sha256": "685ac65066b91c2aa8139d59cf0110834113d82967b385e0d865b67393097471",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 16,
+        "sha256": "fbc8c3acbfeffc5e97ec58387576dd1b1956efb3ed63a9019c95953436d34927",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 18,
+        "sha256": "43a922b6bb2eb51e3e5c29a9ec1eff918ce90ec4a9f48d319cd95bbb0ec1bb8c",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 1,
+        "sha256": "5964f8518bdb31e3b205e7b850284ea52877ee0a9cd24e597c9b0a521fa41096",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 18,
+        "sha256": "db99da27adb272e9ae05e69a5fa5e454820b1ca5f39971845b1cf228ee1a3012",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 15,
+        "sha256": "8b584c34198f8c19493d10444d83c96d715989dd6231227b6711f988c9819ed6",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 20,
+        "sha256": "a9fb803fd541dd288d6313b94290fd6046c1d5d2550e5108755116d9bee190e1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_07.R"
+      },
+      {
+        "index": 8,
+        "language": "r",
+        "lines": 3,
+        "sha256": "7fd32915855fb62b8c90b044a0b065a79599ac9736bb4af7837e14ba27acf4f1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_08.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_08.R"
+      },
+      {
+        "index": 9,
+        "language": "r",
+        "lines": 5,
+        "sha256": "73fc8a568f5d42972772fbe89dcfac3d1118827b49894cde21c0f6f95fccb681",
+        "note": "源归档含疑似网页转码残片，请与公众号原文核对。",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_09.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/045_butterfly-violin_fbRUFLBirV/block_09.R"
+      }
+    ],
+    "variant_blocks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

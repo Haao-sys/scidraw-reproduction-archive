@@ -1,0 +1,79 @@
+{
+  "case": "108",
+  "section": "base-bar",
+  "title": "柱形图+方差分析+Tukey's Test",
+  "category": "柱形图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 绘出均值、样本离散度和原始点；检验需另行计算。",
+  "canvas_px": [
+    600,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/bar.png",
+  "colors": "#0B753B black",
+  "template": "group-bar",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/mJVug47j9AtoThD1TiQcVg",
+    "article_title": "深度复刻 | Nature 经典柱形图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/051_bar_mJVug47j9A.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/051_bar_mJVug47j9A.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 16,
+        "sha256": "c0803b87df533912944717fe6c7cee75a18e6888cc7bbb09662f958f5f6ea590",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 25,
+        "sha256": "d02649ce662912d0105f169c1d5d0bf7ef0ad3e2e7e02f80a2ff37ff94b075ad",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 5,
+        "sha256": "513f447e33c60559b020cdadfb188613260eca901a10a10565e799da1b862152",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 41,
+        "sha256": "6ae23e2e816973c7bb0c14cba41749591558f8f74103e5f18d51a80c4fb1a171",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/051_bar_mJVug47j9A/block_04.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

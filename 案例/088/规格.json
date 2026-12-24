@@ -1,0 +1,130 @@
+{
+  "case": "088",
+  "section": "forest-plot",
+  "title": "双分组 HR 森林图",
+  "category": "三元图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 分面数值森林图；比值轴如需对数请传对数效应及相应轴标签。",
+  "canvas_px": [
+    800,
+    680
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/forest_plot_2.png",
+  "colors": "red black",
+  "template": "forest-subgroups",
+  "input_columns": [
+    "label",
+    "n",
+    "estimate",
+    "minimum",
+    "maximum",
+    "stat",
+    "group"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/compound.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/2B95P3is3_NWGJmcY9prsQ",
+    "article_title": "复现 3 种森林图｜纯 ggplot2 从零搭建",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/044_forest-plot-1_2B95P3is3_.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/044_forest-plot-1_2B95P3is3_.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 51,
+        "sha256": "23cb4eb529fe9a6cfe37b91a2ba187ca5dbeb161f54519ee566514d46a883f40",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 53,
+        "sha256": "d9dfeeca3235f3a9d925d50beb2c2179e911c0a2d78da2dc4227cf1ed9063020",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 25,
+        "sha256": "eebec07c36df39ad0363ad21371c586b83b8d0765a6bac2f9d9be6d71bf8c099",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 55,
+        "sha256": "aa5004552d01975c1189ee8fe265b5651fb6fe6cef04d3c93f258a36215a6739",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 67,
+        "sha256": "82398bc3df82e2ba964ae9ab0c3db184c911a4c064f01931aa598585049552b4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 16,
+        "sha256": "3fd69148f3a75a53c099ba8a4bc86ce5a3840bcddb86abd1bd4d48de6dfde853",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 41,
+        "sha256": "89fd9883bb48b9699217d721bcd5499a8a400e86416bc4f44b42fd9499ab3b5c",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_07.R"
+      },
+      {
+        "index": 8,
+        "language": "r",
+        "lines": 60,
+        "sha256": "5d5d1dd180ec94403835c52e8ec48ce00b26dea45e92196c4b09b050805f67ca",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_08.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_08.R"
+      },
+      {
+        "index": 9,
+        "language": "r",
+        "lines": 30,
+        "sha256": "dddc740dcb85b13037be80492e96aa1e09ac788c2c8f468febed488be870ec7c",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_09.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/044_forest-plot-1_2B95P3is3_/block_09.R"
+      }
+    ],
+    "variant_blocks": [
+      4,
+      5,
+      6
+    ],
+    "variant_note": "",
+    "images_in_article": 3
+  }
+}

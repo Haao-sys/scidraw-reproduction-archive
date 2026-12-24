@@ -1,0 +1,78 @@
+{
+  "case": "149",
+  "section": "scatter-bubble",
+  "title": "分组散点图+线性/对数拟合",
+  "category": "散点/气泡图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    449
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/scatter_fits_line_1.png",
+  "colors": "#ff8c00 #e4191b #7f0000 #ff00ff #1fb2aa #7f7f00 #007f00 #0000ff #1e90ff",
+  "template": "scatter-fit",
+  "input_columns": [
+    "x",
+    "y",
+    "group",
+    "size"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/EDjgOE62QrZBx0B06wxObA",
+    "article_title": "Nature 复现 | 分组散点+线性/对数拟合线",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/076_scatter-fits-line-1_EDjgOE62Qr.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/076_scatter-fits-line-1_EDjgOE62Qr.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 28,
+        "sha256": "79d8afd54bdad0ce1ed6b22878387773876ba69d5b309cfdc82f4acb6da1c32e",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 39,
+        "sha256": "d2c1898ed3d6518dfc6484d311cc90f89262d3d9a92e0475e43af7029d36c1a4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 17,
+        "sha256": "a3a28b984d96d71df61af9ca92fb03e836f09e6dd4a4bd42f89aa72122cabb8a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 10,
+        "sha256": "938efac943fc520b0b4f974667312766c0a707636a2d9b381ca49f8e85d07365",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/076_scatter-fits-line-1_EDjgOE62Qr/block_04.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

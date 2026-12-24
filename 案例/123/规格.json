@@ -1,0 +1,101 @@
+{
+  "case": "123",
+  "section": "circ-bar",
+  "title": "单组-渐变-环状柱形图",
+  "category": "柱形图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 可指定每类颜色；连续上色由颜色配置映射。",
+  "canvas_px": [
+    800,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/circlize_gradient_bar.png",
+  "colors": "",
+  "template": "radial-bar",
+  "input_columns": [
+    "sample",
+    "category",
+    "value",
+    "group",
+    "facet"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/15YaYQ8sKLOXf37odotKYA",
+    "article_title": "顶刊复现 | 环状条形图：两个场景的最佳案例",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/060_circlize-group-bar_15YaYQ8sKL.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/060_circlize-group-bar_15YaYQ8sKL.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 17,
+        "sha256": "6840780954a6686a009baa7712940ee29b402ca4cd80c0822b0ded3794a82e9a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 76,
+        "sha256": "19356ee3307d9b42c97b125664d628e028cb3472b6239b5edb7132f243ceb3c6",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 25,
+        "sha256": "5fc046dedbe916d86735ab98182cada8cd8726ad923d5dffc4b8b5acd356e697",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 18,
+        "sha256": "06a88a99568b2a297c822fad73c8c3c70c22a3af09e4ee7a850a3f5fc998008e",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 59,
+        "sha256": "cece307a197e159213c1297310a62d551143185df99be417a8763b9a7524fa48",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 3,
+        "sha256": "7c77c2d8df094255d7f36979e79576f3449f94abdc8d9a4e879ffba4bf0f3288",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/060_circlize-group-bar_15YaYQ8sKL/block_06.R"
+      }
+    ],
+    "variant_blocks": [
+      4,
+      5,
+      6
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

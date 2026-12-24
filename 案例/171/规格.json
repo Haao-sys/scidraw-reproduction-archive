@@ -1,0 +1,71 @@
+{
+  "case": "171",
+  "section": "other-plot",
+  "title": "分面-散点饼图",
+  "category": "其他未分类图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    305
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/scatterpie.png",
+  "colors": "#3ccc3e #e39541 #ed4ba2 #3c3be0 #868686",
+  "template": "spatial-pie",
+  "input_columns": [
+    "site",
+    "x",
+    "y",
+    "category",
+    "value",
+    "facet"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/structures.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/tU4NvjPzjzDxUxHjuSAW6Q",
+    "article_title": "Nature 复现 | 分面散点饼图全网最详细教程（附代码，文末有福利）",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/092_scatterpie_tU4NvjPzjz/092_scatterpie_tU4NvjPzjz.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/092_scatterpie_tU4NvjPzjz/092_scatterpie_tU4NvjPzjz.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 8,
+        "sha256": "8ac1427aaa38bee76866ff3f9d2c3692e84bbffc30e0f7850d31fc507c39ab8b",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/092_scatterpie_tU4NvjPzjz/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/092_scatterpie_tU4NvjPzjz/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 26,
+        "sha256": "623bd97ff7511a9f5a9c4040d8ff55a22031b8e886264f649ef3c837406fe8b2",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/092_scatterpie_tU4NvjPzjz/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/092_scatterpie_tU4NvjPzjz/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 7,
+        "sha256": "c24efab99b139635457fe139a727a93e42ebbd507c68da0ee7a0509520649b78",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/092_scatterpie_tU4NvjPzjz/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/092_scatterpie_tU4NvjPzjz/block_03.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

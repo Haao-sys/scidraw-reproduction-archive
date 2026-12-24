@@ -1,0 +1,91 @@
+{
+  "case": "139",
+  "section": "violin-box",
+  "title": "分面-配对箱线图",
+  "category": "小提琴/箱线图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    205
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/paired_box_2.png",
+  "colors": "#bf812d #35978f",
+  "template": "paired-box",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/82Pmi41CjpUtQrm5Rvzezw",
+    "article_title": "Nature 复现 | 高级配对箱线图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/068_paired-box-1_82Pmi41Cjp.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/068_paired-box-1_82Pmi41Cjp.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 15,
+        "sha256": "7502712d609845902d5cb172ab91110b01de69fcd8b553a3a291ffc20282200d",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 31,
+        "sha256": "c1c48005ec517cbb590c2d4f986f36385e6e068d65889d2f2037a239ee356b14",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 38,
+        "sha256": "625420c75a5536344f90a81887a388f2e2b8b44438d33562b5cf24766a6ff949",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 30,
+        "sha256": "31cf6939ce0af4d478340a2dc5eb78715d8cbd10ec8be3e27ae7a0e726a94cca",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 35,
+        "sha256": "c5d9e98aca31471e56a1567d0c06a5b9b45e4fde83c87a3f68f3b43ff4c4662d",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/068_paired-box-1_82Pmi41Cjp/block_05.R"
+      }
+    ],
+    "variant_blocks": [
+      4,
+      5
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

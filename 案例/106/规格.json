@@ -1,0 +1,44 @@
+{
+  "case": "106",
+  "section": "cytoscape",
+  "title": "富集通路circos图+网络图",
+  "category": "网络关系图",
+  "preview_level": "专用版式",
+  "layout": "左侧弦图与圆形分组轨道，右侧放有节点标签的富集网络。 使用模拟数据，可替换为同结构的真实数据。",
+  "canvas_px": [
+    800,
+    309
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/demo3.png",
+  "colors": "#da1a27 #51ab4b #3f7cac #6d5ca2",
+  "template": "network-outer-bars",
+  "input_columns": [
+    "group",
+    "node",
+    "x",
+    "y",
+    "category",
+    "pi",
+    "zi",
+    "label"
+  ],
+  "auxiliary": {
+    "edges": [
+      "group",
+      "source",
+      "target",
+      "weight"
+    ]
+  },
+  "local_implementation": "共用代码/专用变体.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/DwjznCDs5N5c3VdcwI6ZMQ",
+    "article_title": "如何绘制多个基因集之间的富集通路的网络图？",
+    "author": "MsTt笔记",
+    "combined": [],
+    "blocks": [],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

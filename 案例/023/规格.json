@@ -1,0 +1,114 @@
+{
+  "case": "023",
+  "section": "correlation-heatmap",
+  "title": "一维变量(ggplot2包)+层次聚类",
+  "category": "相关性图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    517
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/correlation_heatmap_hcluster.png",
+  "colors": "#A69900 #8F1D00 #056258 #6A478F",
+  "template": "correlation-clustered",
+  "input_columns": [
+    "x",
+    "y",
+    "size",
+    "w"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/comparisons.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/MQxVax8taUCEYOZR9zF2iQ",
+    "article_title": "Nature 复现 | 倒三角相关性热图+层次聚类树",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/012_correlation-heatmap-hcluster_MQxVax8taU.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/012_correlation-heatmap-hcluster_MQxVax8taU.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 12,
+        "sha256": "66e7860011fe895b32cd842fecff355d8deaf05162f2a74a7bab87feae7bba84",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 21,
+        "sha256": "9c2280490a57dbdbe89ad5128511d7803597978fca7fa64e24b2661fe9d1f993",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 11,
+        "sha256": "a0da9a42b6c4d69580f8afc67453e8ffba6ce13e6fa1fe989d597412fdf009a9",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 15,
+        "sha256": "21d33a84cc39a46e7488fb6a1d98fed1be6b698d5e47ff3f16840977aed6fcf4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 15,
+        "sha256": "473ab2a90df93c69140db9c5c6fb30dbddaf1672cef7c1c40e8a4a35f4e04e77",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 18,
+        "sha256": "9d2ec2a66b6695b8e7e492b7a9c126386950849832c41191fdb5f71516e276f8",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 4,
+        "sha256": "686b5d57219538f0dd63adccde793a59331498a0d8273360b4fed1df5ef36409",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_07.R"
+      },
+      {
+        "index": 8,
+        "language": "r",
+        "lines": 6,
+        "sha256": "141918ba93322f39c38a5cbaa6131a94d77cd589a6005a4a6935eb581717e55b",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_08.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/012_correlation-heatmap-hcluster_MQxVax8taU/block_08.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

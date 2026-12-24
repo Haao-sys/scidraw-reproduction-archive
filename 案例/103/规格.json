@@ -1,0 +1,34 @@
+{
+  "case": "103",
+  "section": "map",
+  "title": "双层地图-均值（Python 版本）",
+  "category": "样本地理分布图",
+  "preview_level": "专用版式",
+  "layout": "四组双层三维地图，提高观察仰角并调整透视角度。 使用模拟数据，可替换为同结构的真实数据。",
+  "canvas_px": [
+    800,
+    701
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/fig3d_replication_city.png",
+  "colors": "",
+  "template": "geo-surface",
+  "input_columns": [
+    "event",
+    "x",
+    "y",
+    "rainfall",
+    "runoff"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/专用变体.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/3twTnARqlg7b_wtBhzvVCw",
+    "article_title": null,
+    "author": null,
+    "combined": [],
+    "blocks": [],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 0
+  }
+}

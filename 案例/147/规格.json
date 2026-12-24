@@ -1,0 +1,130 @@
+{
+  "case": "147",
+  "section": "scatter-bubble",
+  "title": "分组气泡图+线性拟合",
+  "category": "散点/气泡图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    711,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/scatter1.png",
+  "colors": "#07DDFB #FB5454 #179DFC #FC7C1F #8484FC #FCBC10 #2E3AFC #FCFC00",
+  "template": "scatter-fit",
+  "input_columns": [
+    "x",
+    "y",
+    "group",
+    "size"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/KiDCwCBvTZaQ8cdUKB8NBw",
+    "article_title": "顶刊复现 | 气泡图/散点图+线性回归",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/075_scatter1_KiDCwCBvTZ.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/075_scatter1_KiDCwCBvTZ.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 14,
+        "sha256": "aa86231a2592892f2759fcde2b5728c66295e0794b3936755cf1947eaa00254d",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 14,
+        "sha256": "6bd5f7ed327e837de08dc35f6688a4f1862c1f7d31a2b003fe1b435e032814ec",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 14,
+        "sha256": "0d071aa5167c2b4dcff75abe6c6b544272b0d374317aecd6aab3eb322b78f99f",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 20,
+        "sha256": "47dff5ff59d047bbdab80613aae11239d87fd7ed80694745ac1b4c303cb61cb3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 20,
+        "sha256": "0acaf40d4e15049a93e4d654f599c5caaf1aee74331d63d33c381b871942a079",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 12,
+        "sha256": "17598d1d438aeb60be9f8462bf0568245de3d5c3b2b2006ad0113fa796e483c2",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 17,
+        "sha256": "55b17e196238a63cecec8ac8a17389f48dfd429040745ba910c1140051f1c638",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_07.R"
+      },
+      {
+        "index": 8,
+        "language": "r",
+        "lines": 32,
+        "sha256": "ad069a498f3aea329825eb6182be9d5e24658c753d35836373ec166f9c314d7f",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_08.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_08.R"
+      },
+      {
+        "index": 9,
+        "language": "r",
+        "lines": 26,
+        "sha256": "796e0d992e6c13d868ac2168fc9783d092ba8fcc9fe4c21214cb9688df536e14",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_09.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/075_scatter1_KiDCwCBvTZ/block_09.R"
+      }
+    ],
+    "variant_blocks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

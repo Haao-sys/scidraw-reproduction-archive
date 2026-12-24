@@ -1,0 +1,254 @@
+{
+  "case": "077",
+  "section": "tree",
+  "title": "系统发育树+背景高亮+分支点+热图",
+  "category": "系统发育树",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 树与注释对齐；指定分支的高亮可用先导出的各分支视图。",
+  "canvas_px": [
+    800,
+    640
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/figure/example3.png",
+  "colors": "#FEA443 #B8DFD8 #FF616D #D5C455 #957DAD #F8C3AF",
+  "template": "tree-radial-heatmap",
+  "input_columns": [
+    "parent",
+    "child",
+    "length"
+  ],
+  "auxiliary": {
+    "tips": [
+      "tip",
+      "Set 1",
+      "Set 2",
+      "Set 3",
+      "bar"
+    ]
+  },
+  "local_implementation": "共用代码/structures.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/cRhAFPWWalGdtNhRMKDHJg",
+    "article_title": "顶刊复现 | 系统发育树+外圈热图/条形图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/040_example1_cRhAFPWWal.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/040_example1_cRhAFPWWal.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 25,
+        "sha256": "e33a8d75123b6b3c567d0680610662654a4bf557f0fffdb6c7a269bd79e9a1e1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 15,
+        "sha256": "7d77be05b922a9ad4b640f8e412a704b0be0171577e8311716d88c2ada3e864a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 16,
+        "sha256": "61a073e48f0d1a789e81f422133aea1887c4de80e457229fbd6e7d1609be28a4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 15,
+        "sha256": "50fb1eb41ea360efa4dc107f699b1941b10d2ad633b063b48a00efe26fb2074c",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 18,
+        "sha256": "c890db52677aa92aa2ce69f99296bc07d3d8b02c6d149cd1066f4534ead1e0fd",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 3,
+        "sha256": "d18a753a73282517078a4ef2f2128ebc51044bbd840bb85aa69dbc2fbdca3812",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 25,
+        "sha256": "c284dabc303b1f7b07a518750d375e6e625c12a5f17f1653a9a8fd6d6b03cefb",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_07.R"
+      },
+      {
+        "index": 8,
+        "language": "r",
+        "lines": 3,
+        "sha256": "f846cd8e38119fae840f09b4cf37fb114e240b2689fb98f9b87875c38f3ab2b4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_08.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_08.R"
+      },
+      {
+        "index": 9,
+        "language": "r",
+        "lines": 12,
+        "sha256": "21e8e754f1cc0188f249809c433989033a1e61859bc09a8c9d95fe1c70b31385",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_09.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_09.R"
+      },
+      {
+        "index": 10,
+        "language": "r",
+        "lines": 15,
+        "sha256": "9ce345c2240930a49e54ebec7eadf64a40c6c28ea490c3d06a21c81ffe3234ad",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_10.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_10.R"
+      },
+      {
+        "index": 11,
+        "language": "r",
+        "lines": 14,
+        "sha256": "87f4f25e2e40a2f1a2ebbdb31d045b9ab16b2a09e65cdaf721e6047f97cee659",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_11.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_11.R"
+      },
+      {
+        "index": 12,
+        "language": "r",
+        "lines": 6,
+        "sha256": "f615309af49a4a52e49ba81fb62a5ad92cc80514acf72ba354e8f1bf5d321d0c",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_12.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_12.R"
+      },
+      {
+        "index": 13,
+        "language": "r",
+        "lines": 12,
+        "sha256": "c0bca3e4f75e62b6b3731e5176781e702ed938b779bc58c353f6b01687f0ad7b",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_13.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_13.R"
+      },
+      {
+        "index": 14,
+        "language": "r",
+        "lines": 11,
+        "sha256": "fa56f5f079049547835116ce66e8d9d8360ceda9603068258c1b744a8d255a59",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_14.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_14.R"
+      },
+      {
+        "index": 15,
+        "language": "r",
+        "lines": 11,
+        "sha256": "29f5a1f64d9b76fda5b8e3e3c1c4cab019d84587d08dcf59cecda92776519aa4",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_15.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_15.R"
+      },
+      {
+        "index": 16,
+        "language": "r",
+        "lines": 3,
+        "sha256": "5334b9b6b1a31b8d0c7f038a185bfd4349ac840d5375bdd0d529120b6b06aec5",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_16.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_16.R"
+      },
+      {
+        "index": 17,
+        "language": "r",
+        "lines": 8,
+        "sha256": "67f0d4c2bf5c42a578ea8272d1688cbf4c4c37f65efe3e20e6e5b9177966a608",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_17.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_17.R"
+      },
+      {
+        "index": 18,
+        "language": "r",
+        "lines": 9,
+        "sha256": "c8d4aefb24b05066eee86b4c7dcbf6790aec31b25455614dc638d26f66d63979",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_18.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_18.R"
+      },
+      {
+        "index": 19,
+        "language": "r",
+        "lines": 12,
+        "sha256": "7377f88613c2fdd63ffe79f533cd19cb064012be5bdd1150aed93dc0e434a857",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_19.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_19.R"
+      },
+      {
+        "index": 20,
+        "language": "r",
+        "lines": 13,
+        "sha256": "6c0f3dcdec319f6f941505df2cbe2f9a3805426c482292bc77b8c6ade3adf8f1",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_20.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_20.R"
+      },
+      {
+        "index": 21,
+        "language": "r",
+        "lines": 10,
+        "sha256": "12f514e87538412c2b77fd0a5d8b5adaa24f7bd7040c2ed18a721eb83e2a0cdc",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_21.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_21.R"
+      },
+      {
+        "index": 22,
+        "language": "r",
+        "lines": 17,
+        "sha256": "16aa1ba1ce0c29ba5419a4f4e3a4179ad2509b68abd27d72d213bbdeea99b18a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_22.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/040_example1_cRhAFPWWal/block_22.R"
+      }
+    ],
+    "variant_blocks": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "variant_note": "",
+    "images_in_article": 4
+  }
+}

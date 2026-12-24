@@ -1,0 +1,33 @@
+{
+  "case": "073",
+  "section": "pca",
+  "title": "细胞大类UMAP图",
+  "category": "PCoA/NMDS/UMAP图",
+  "preview_level": "专用版式",
+  "layout": "大类 UMAP，以浅色点云与紧邻点簇的有底色标签呈现。 使用模拟数据，可替换为同结构的真实数据。",
+  "canvas_px": [
+    2100,
+    2100
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/umap_major_celltype.png",
+  "colors": "#0d0887 #33a02c #88b817 #0067a5 #be0032 #e68fac #d3d3d3 #fe00fe #f48400 #00a9b5 #f3c300",
+  "template": "embedding",
+  "input_columns": [
+    "x",
+    "y",
+    "group",
+    "label"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/专用变体.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/bvrBzBvUyKaxmy_WJ7PoZw",
+    "article_title": null,
+    "author": null,
+    "combined": [],
+    "blocks": [],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 0
+  }
+}

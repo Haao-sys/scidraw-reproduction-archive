@@ -1,0 +1,98 @@
+{
+  "case": "080",
+  "section": "ternary",
+  "title": "三元图(CD4 T 细胞状态)",
+  "category": "三元图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/ternary_plot2_1.png",
+  "colors": "#35978F #BF812D",
+  "template": "ternary",
+  "input_columns": [
+    "A",
+    "B",
+    "C",
+    "group"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/r8eg8BJffDzg9FCDmbT6Zg",
+    "article_title": "从 Cell 到 Nature：5 篇顶刊里的三元图怎么画、怎么看",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/041_ternary-plot1_r8eg8BJffD.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/041_ternary-plot1_r8eg8BJffD.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 20,
+        "sha256": "eceed02210ab044e9a6807a65448af7a1e10d2d33adc090935994161362a7d05",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 34,
+        "sha256": "c0c5e7503c18f19909867d8083b5f329fd7638c460cb70a0db27dd03785507d0",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 23,
+        "sha256": "f68a16ed44e8d27f8b8f0939f87d1413bf1286f787bd2c255daf312772536906",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 72,
+        "sha256": "1247e2af0f07e0301c997c4d4ef79535adac8fe7afe331c40c544e03f169a8d3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 22,
+        "sha256": "6a1c3ccf8d1ba5ebcec62e0cd95236564b0f16c70625dbada8af886c2375dacf",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 29,
+        "sha256": "6b6168dac906a07b2318b99ea8bd38df61df6e18a80c0b5bec3f5319e4d5c392",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/041_ternary-plot1_r8eg8BJffD/block_06.R"
+      }
+    ],
+    "variant_blocks": [
+      2
+    ],
+    "variant_note": "",
+    "images_in_article": 5
+  }
+}

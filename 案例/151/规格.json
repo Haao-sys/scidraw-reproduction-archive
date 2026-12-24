@@ -1,0 +1,68 @@
+{
+  "case": "151",
+  "section": "scatter-bubble",
+  "title": "差异 OTU 曼哈顿图",
+  "category": "散点/气泡图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    790,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/beautiful_bubble.png",
+  "colors": "#dd504e #eb784c #f3a13d #f5d46b #d8f090 #b0d6a7 #69c477 #8bb2c3 #3881ae #dacce3 #ac87bd #ebc5de #ce73b0 #ba4093 #ccdeb6 #a1c273 #658b3c #f2e7c9 #dec575 #947a23 #87d1d0 #41aba9 #b5c4d7 #879ebe #9a9192",
+  "template": "manhattan",
+  "input_columns": [
+    "chromosome",
+    "position",
+    "q"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/QtTyTtYYjik1QGwcGE9F2w",
+    "article_title": "顶刊复现 | 差异 OTU 曼哈顿图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/078_beautiful-bubble_QtTyTtYYji/078_beautiful-bubble_QtTyTtYYji.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/078_beautiful-bubble_QtTyTtYYji/078_beautiful-bubble_QtTyTtYYji.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 43,
+        "sha256": "7632534fba7c1c8e29130f7e6f34b624e457df595c53dc3d512a51b98c7a266a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/078_beautiful-bubble_QtTyTtYYji/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/078_beautiful-bubble_QtTyTtYYji/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 16,
+        "sha256": "837c6bab17ea4438025f39039ae2f07dc174147cd6ffecac4bc00d2e0c86d3f6",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/078_beautiful-bubble_QtTyTtYYji/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/078_beautiful-bubble_QtTyTtYYji/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 3,
+        "sha256": "f36ab6cd3e900123c0ea1d932405ec3dc143fdd726132239fcf262d43042b378",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/078_beautiful-bubble_QtTyTtYYji/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/078_beautiful-bubble_QtTyTtYYji/block_03.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

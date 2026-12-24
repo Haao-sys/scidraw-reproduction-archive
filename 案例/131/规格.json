@@ -1,0 +1,61 @@
+{
+  "case": "131",
+  "section": "violin-box",
+  "title": "分面-小提琴图",
+  "category": "小提琴/箱线图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 分面支持；显著性检验数值由用户输入分析结果。",
+  "canvas_px": [
+    800,
+    733
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/violin_facet_sig.png",
+  "colors": "#E57164 #A184BC #0EACC9",
+  "template": "violin",
+  "input_columns": [
+    "group",
+    "pair",
+    "facet",
+    "feature",
+    "value"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/Rr5VIMvWEnOCSabPP32gWw",
+    "article_title": "复现一张\"不一样\"的小提琴图，被炫到了！",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/065_violin-facet-sig_Rr5VIMvWEn/065_violin-facet-sig_Rr5VIMvWEn.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/065_violin-facet-sig_Rr5VIMvWEn/065_violin-facet-sig_Rr5VIMvWEn.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 41,
+        "sha256": "deb2eec2a1257a651274a49b519122fe946efb8b473ba6b55594603198c36441",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/065_violin-facet-sig_Rr5VIMvWEn/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/065_violin-facet-sig_Rr5VIMvWEn/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 40,
+        "sha256": "40b6cfd6ad02af2ea63e73959856e0290733411d493ef382c0d2c7b0818b7179",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/065_violin-facet-sig_Rr5VIMvWEn/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/065_violin-facet-sig_Rr5VIMvWEn/block_02.R"
+      }
+    ],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 1
+  }
+}

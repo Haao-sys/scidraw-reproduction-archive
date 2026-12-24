@@ -1,0 +1,157 @@
+{
+  "case": "096",
+  "section": "time",
+  "title": "时序图4：重复测量方差分析+事后检验",
+  "category": "时间序列图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 展现已有区间；重复测量检验由分析步骤提供。",
+  "canvas_px": [
+    800,
+    533
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/time_series_4.png",
+  "colors": "#FFC000 #dae2f3",
+  "template": "trend-errors",
+  "input_columns": [
+    "x",
+    "y",
+    "lower",
+    "upper",
+    "group",
+    "facet"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/mAOgsMJJJnHVHHMteS5O_A",
+    "article_title": "Nature 复现 | 绝美时间序列图",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/046_time-series-1_mAOgsMJJJn.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/046_time-series-1_mAOgsMJJJn.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 20,
+        "sha256": "1a6ee20e7482eb9478b252b248f697b6d6003b61f6da1667b8ef0ca44912abab",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 23,
+        "sha256": "3d687c684801cab59348f256f58d5358d86eb059ca959ed573b087dde36ebb5a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 10,
+        "sha256": "913c3187fc969b76a1de74d829b1f40bd6c936b4a22040fbc050d13d9efb6aca",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 13,
+        "sha256": "0f7b7813d86176f85e6bb5208bbf032556776ba4d8c867da7c8f57c4220bb2cb",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 11,
+        "sha256": "cb28c54bc576c91b31157fbc71a318082134a1f163f9cdc29c3ce2698ffb9d75",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 34,
+        "sha256": "0cb65d8988373cfec2056fe0e1f584388fcd0c9b9f5f5a373876334b80745567",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 18,
+        "sha256": "24d70f3a8b3cad5eac874fcc9358c20b406cd6bac720899e90bafe55963b3150",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_07.R"
+      },
+      {
+        "index": 8,
+        "language": "r",
+        "lines": 11,
+        "sha256": "dd7d3010faec37f2eee2ac827a467a6063a386a24ab08ef66491f3b516491890",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_08.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_08.R"
+      },
+      {
+        "index": 9,
+        "language": "r",
+        "lines": 23,
+        "sha256": "7f0eb2734a994e1b2ac9abd52171f4b5e5bf1807cf4f6dd718dc10f5a43cf640",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_09.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_09.R"
+      },
+      {
+        "index": 10,
+        "language": "r",
+        "lines": 21,
+        "sha256": "dfd782960fe5cd9715662f8e02902e48ec28ac18cd99033cdeb740cccae594cd",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_10.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_10.R"
+      },
+      {
+        "index": 11,
+        "language": "r",
+        "lines": 31,
+        "sha256": "4b6983aa6581ca209b024d7f91921f7e785d7b82f9742264b7d161eb95dc1474",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_11.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_11.R"
+      },
+      {
+        "index": 12,
+        "language": "r",
+        "lines": 12,
+        "sha256": "4156d09d1039cea58d434259e42106262d5740716486a79e9260a5f0bb3d97aa",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_12.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/046_time-series-1_mAOgsMJJJn/block_12.R"
+      }
+    ],
+    "variant_blocks": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "variant_note": "",
+    "images_in_article": 4
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "case": "068",
+  "section": "pca",
+  "title": "PCoA可视化+边缘箱式图",
+  "category": "PCoA/NMDS/UMAP图",
+  "preview_level": "同类示例",
+  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "canvas_px": [
+    800,
+    800
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/results/PCoA_box_dot_combine.png",
+  "colors": "#B2182B #E69F00 #56B4E9",
+  "template": "ordination-marginal",
+  "input_columns": [
+    "x",
+    "y",
+    "group",
+    "size"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/measurements.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/deuYTanHaDr6D8y3lKjW-Q",
+    "article_title": "如何把普通的 PCoA 图，做成顶刊里的样子？",
+    "author": "MsTt笔记",
+    "combined": [
+      {
+        "language": "r",
+        "source_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/036_pcoa-box-dot-combine_deuYTanHaD.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/036_pcoa-box-dot-combine_deuYTanHaD.R"
+      }
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "r",
+        "lines": 33,
+        "sha256": "7d3c4841cfe597ab551ccc1391303b02ddc7209bf62cd85066f9e86010f1cb2a",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_01.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_01.R"
+      },
+      {
+        "index": 2,
+        "language": "r",
+        "lines": 19,
+        "sha256": "0a791eb674dba57b92a4fd712bd5bec5c2f99909f96839c9ff65c8f0f9006022",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_02.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_02.R"
+      },
+      {
+        "index": 3,
+        "language": "r",
+        "lines": 7,
+        "sha256": "ab6eaac885cd94fbb716417c4005e970e0691eb90338276d38e389aa242fd7a3",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_03.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_03.R"
+      },
+      {
+        "index": 4,
+        "language": "r",
+        "lines": 23,
+        "sha256": "1c9b54f050f5e95e2c54d704b50fdbc2b8b503de083a071afe097bc8ceb54539",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_04.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_04.R"
+      },
+      {
+        "index": 5,
+        "language": "r",
+        "lines": 29,
+        "sha256": "79dcf8f093f91198b9ec5512eb282c577f7809d77675b49b146dd951391ecbcf",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_05.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_05.R"
+      },
+      {
+        "index": 6,
+        "language": "r",
+        "lines": 11,
+        "sha256": "f82d94ef8b55681b294201eccd7c4632838916d5d0dc4eb76d2df332b73736b2",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_06.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_06.R"
+      },
+      {
+        "index": 7,
+        "language": "r",
+        "lines": 2,
+        "sha256": "a8c51e25d7ddbee0a362b738061b11f8b30eab081034bc819711a1f84105348d",
+        "github": "https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_07.R",
+        "raw": "https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_07.R"
+      }
+    ],
+    "variant_blocks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "variant_note": "",
+    "images_in_article": 2
+  }
+}

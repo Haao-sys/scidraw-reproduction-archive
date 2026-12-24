@@ -1,0 +1,33 @@
+{
+  "case": "015",
+  "section": "zoom",
+  "title": "局部放大散点图",
+  "category": "zoom",
+  "preview_level": "专用版式",
+  "layout": "上下布置紫色散点图，上方全局，下方放大低数值区域。 使用模拟数据，可替换为同结构的真实数据。",
+  "canvas_px": [
+    800,
+    1029
+  ],
+  "image_url": "https://scidraw.msttnote.cn/figure/zoom_scatter.png",
+  "colors": "#602f99",
+  "template": "scatter-zoom",
+  "input_columns": [
+    "x",
+    "y",
+    "group",
+    "label"
+  ],
+  "auxiliary": {},
+  "local_implementation": "共用代码/专用变体.py",
+  "tutorial_code": {
+    "url": "https://mp.weixin.qq.com/s/_e6qydJ5NCKijWEhmKPdsQ",
+    "article_title": null,
+    "author": null,
+    "combined": [],
+    "blocks": [],
+    "variant_blocks": [],
+    "variant_note": "",
+    "images_in_article": 0
+  }
+}
