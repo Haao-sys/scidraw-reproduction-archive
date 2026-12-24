@@ -15,6 +15,7 @@ from demo_data import build
 from 数据接口 import case_colors, options, parse_extras, read_table
 from registry import TEMPLATES
 from 原样校准 import raincloud_007
+import 原图版式
 from 专用变体 import DRAW, render as render_variant, sampled
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -35,6 +36,8 @@ def source_data(profile):
     if code=="007":
         data, _, _=raincloud_007._fixture()
         return data,{}
+    if code in 原图版式.CASES:
+        return 原图版式.inputs(code)
     if code in DRAW:
         return sampled(code)
     spec=TEMPLATES[profile["template"]]
@@ -61,6 +64,11 @@ def render_case(profile,data,extras,plot_options,demo):
             params={"order":order,"ylabel":"Number of BGCs" if demo else "Value",
                     "brackets":brackets,"demo":demo,"use_reference_widths":demo}
             figure=raincloud_007._figure(data,**{**params,**plot_options})
+        elif code in 原图版式.CASES:
+            if plot_options:
+                raise ValueError("Edit the figure parameters in 共用代码/原图版式.py.")
+            figure=plt.figure(figsize=size,dpi=dpi)
+            原图版式.draw(figure,code,data)
         elif code in DRAW:
             if plot_options:
                 raise ValueError("Edit the figure parameters in 共用代码/专用变体.py.")
@@ -71,7 +79,7 @@ def render_case(profile,data,extras,plot_options,demo):
             params={**spec.options,**case_colors(profile["template"],profile,data),**plot_options,**extras}
             figure=spec.function(data,**params)
         figure.set_size_inches(*size)
-        if code not in DRAW and code!="007":
+        if code not in DRAW and code not in 原图版式.CASES and code!="007":
             compact_typography(figure)
         if demo and code!="007":
             figure.text(.992,.008,"SIMULATED DATA",ha="right",va="bottom",color="#5A5A5A",fontsize=6.8)

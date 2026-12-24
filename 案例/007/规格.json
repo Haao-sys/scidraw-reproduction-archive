@@ -54,5 +54,9 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_layout_checked": true,
+  "tutorial_input_files": [
+    "BGCs_numbers_per_genomes.csv"
+  ]
 }

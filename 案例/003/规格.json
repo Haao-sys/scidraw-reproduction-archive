@@ -3,8 +3,8 @@
   "section": "radar-basic",
   "title": "圆形雷达图+分面(ggiraphExtra包)",
   "category": "雷达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "专用版式",
+  "layout": "一行五个圆形分面，按组绘制彩色条带，并在右边放组别说明。 样图使用模拟数据。",
   "canvas_px": [
     800,
     228
@@ -16,10 +16,11 @@
     "axis",
     "group",
     "value",
-    "facet"
+    "facet",
+    "display"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/原图版式.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/DIgq_16wimecJ3HH5ITO2Q",
     "article_title": "Nature 复现 | 绝美雷达图",
@@ -187,5 +188,9 @@
     ],
     "variant_note": "",
     "images_in_article": 4
-  }
+  },
+  "reference_layout_checked": true,
+  "tutorial_input_files": [
+    "data_3.xlsx"
+  ]
 }

@@ -45,21 +45,29 @@ def options(values):
     return "".join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in values)
 
 
+def preview_status(case):
+    if case.get("reference_layout_checked"):
+        return "原图版式校准"
+    if case["preview_level"] == "专用版式":
+        return "专用模拟重绘"
+    return "通用图型示例"
+
+
 def card(d):
     key = d["case"]
     caption = d["title"]
     category = d["category"]
     w,h = d["canvas_px"]
-    treatment = d["preview_level"]
     t = d["tutorial_code"]
-    status = "专用版式" if treatment == "专用版式" else "同类示例"
+    status = preview_status(d)
     has = "archive" if t["blocks"] else "no-archive"
     search = " ".join([key, str(int(key)), caption, category, d["template"], status]).lower()
-    return f"""<li class="entry" data-key="{key}" data-query="{esc(search)}" data-category="{esc(category)}" data-level="{esc(treatment)}" data-source="{has}">
+    return f"""<li class="entry" data-key="{key}" data-query="{esc(search)}" data-category="{esc(category)}" data-level="{esc(status)}" data-source="{has}">
 <a href="cases/{key}/" class="tile">
 <div class="tile-plot"><img src="samples/{key}.png" width="{w}" height="{h}" alt="{esc(caption+'的模拟数据预览')}" loading="lazy" decoding="async"></div>
 <div class="tile-meta"><span class="number">{key}</span><span>{esc(category)}</span><span class="tile-status">{status}</span></div>
 <h3>{esc(caption)}</h3></a>
+<a class="tile-reference" href="{esc(d["image_url"])}" target="_blank" rel="noopener noreferrer">原站原图 <span aria-hidden="true">↗</span></a>
 </li>"""
 
 
@@ -67,21 +75,22 @@ def index(cases):
     categories = list(dict.fromkeys(x["category"] for x in cases))
     cards = "\n".join(map(card, cases))
     count = len(cases)
+    preview_options = options(dict.fromkeys(map(preview_status, cases)))
     content = f"""<section class="intro" aria-labelledby="title">
 <div><h1 id="title">科研绘图<br>复刻档案</h1>
-<p>按 SciDraw 原站编号查找案例，预览模拟样图，查看教程代码，或用自己的数据重新绘图。</p>
+<p>按 SciDraw 原站编号查找原图和教程。本站样图由独立的 Python 脚本使用模拟数据生成。</p>
 <nav aria-label="快速入口"><a class="button" href="#catalog">浏览 {count} 个案例 <span aria-hidden="true">↓</span></a><a class="text-link" href="{FORK}">上游代码归档 <span aria-hidden="true">↗</span></a></nav>
 </div><a href="cases/007/" class="featured">
 <div><img src="samples/007.png" width="800" height="600" alt="007 云雨图，由四组模拟数据的小提琴图、箱线与散点组成" fetchpriority="high"></div>
-<span><b class="number">007</b> 小提琴图、箱线图与散点 <span aria-hidden="true">↗</span></span>
+<span><b class="number">007</b> 原图版式校准 · 模拟数据 <span aria-hidden="true">↗</span></span>
 </a></section>
 <section id="catalog" aria-labelledby="catalog-title" class="catalog">
 <div class="catalog-heading"><h2 id="catalog-title">案例目录</h2><p id="visible-count" aria-live="polite">{count} 个案例</p></div>
 <form class="filters" role="search" aria-label="搜索图表" autocomplete="off">
 <label>搜索<input id="query" type="search" placeholder="例如 007、UMAP、火山图"></label>
 <label>图型<select id="category"><option value="">全部图型</option>{options(categories)}</select></label>
-<label>实现<select id="level"><option value="">全部实现</option><option>专用版式</option><option>同类示例</option></select></label>
-<label>源码<select id="source"><option value="">全部来源</option><option value="archive">有教程归档</option><option value="no-archive">专用重绘，无归档</option></select></label>
+<label>样图状态<select id="level"><option value="">全部状态</option>{preview_options}</select></label>
+<label>源码<select id="source"><option value="">全部来源</option><option value="archive">有教程归档</option><option value="no-archive">无教程归档</option></select></label>
 </form>
 <p id="empty" hidden>没有匹配的案例。<button class="reset" type="button" id="reset">清除筛选</button></p>
 <ul class="entries" id="entries">{cards}</ul>
@@ -100,6 +109,10 @@ def source_panel(d):
     if not t["blocks"]:
         return opening+'<p>公开归档中无可用教程代码。本案例提供按原图布局编写的 Python 例程。</p></section>'
     note = f'<p>{esc(t["variant_note"])}</p>' if t["variant_note"] else ""
+    if d.get("tutorial_input_files"):
+        filenames = " ".join(f"<code>{esc(file)}</code>" for file in d["tutorial_input_files"])
+        note += f"<p>教程脚本读取的输入文件为 {filenames}。这些输入表未随归档提供。</p>"
+    note += "<p>下方为上游教程代码。本站的 PNG 和 PDF 由本地 Python 例程生成。</p>"
     if t["images_in_article"] > 1:
         note += f'<p>本教程关联 {t["images_in_article"]} 张图。'
         if t["variant_blocks"]:
@@ -136,16 +149,18 @@ def detail(d):
     w,h = d["canvas_px"]
     t = d["tutorial_code"]
     path = d["local_implementation"]
+    status = preview_status(d)
+    reference = esc(d["image_url"])
     fields = field_line("主表", d["input_columns"])
     fields += "".join(field_line(name, cols) for name,cols in d["auxiliary"].items())
     palette = re.findall(r"#[0-9A-Fa-f]{8}(?![0-9A-Fa-f])|#[0-9A-Fa-f]{6}(?![0-9A-Fa-f])",d["colors"])
     swatches = "".join(f'<span style="--swatch:{color}"><i aria-hidden="true"></i>{color}</span>' for color in dict.fromkeys(palette))
     colors = f'<h3>原站配色</h3><div class="swatches">{swatches}</div>' if swatches else ""
     info = f"""<div class="crumb"><a href="../../index.html#catalog">案例目录</a> / {esc(d['category'])} / <span class="number">{key}</span></div>
-<header class="case-head"><p><span class="number">{key}</span> {esc(d['category'])} / {esc(d['preview_level'])}</p><h1>{esc(caption)}</h1></header>
+<header class="case-head"><p><span class="number">{key}</span> {esc(d['category'])} / {status}</p><h1>{esc(caption)}</h1></header>
 <div class="case-layout"><figure class="case-figure">
 <img src="../../samples/{key}.png" width="{w}" height="{h}" alt="{esc(caption+'的本地模拟样图')}" fetchpriority="high">
-<figcaption><span>模拟数据 · {w} × {h} px</span><nav><a href="../../samples/{key}.png">PNG</a><a href="../../samples/{key}.pdf">PDF</a></nav></figcaption>
+<figcaption><span>本站模拟样图 · {w} × {h} px</span><nav><a href="{reference}" target="_blank" rel="noopener noreferrer">打开原图 ↗</a><a href="../../samples/{key}.png">PNG</a><a href="../../samples/{key}.pdf">PDF</a></nav></figcaption>
 </figure><aside class="case-aside" aria-label="案例规格">
 <h2>本地复现</h2><p>{esc(d['layout'])}</p>
 <nav><a href="{github(f'案例/{key}/复现.py')}">运行入口 ↗</a><a href="{github(path)}">绘图实现 ↗</a></nav>

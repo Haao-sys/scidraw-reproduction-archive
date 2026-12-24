@@ -3,8 +3,8 @@
   "section": "exp-diff",
   "title": "多个细胞群-火山图",
   "category": "基因/蛋白表达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "专用版式",
+  "layout": "九个细胞群横排，横轴为调整后 P 值的负对数，纵轴为 log₂FC，保留上下调标记。 样图使用模拟数据。",
   "canvas_px": [
     800,
     300
@@ -15,12 +15,11 @@
   "input_columns": [
     "panel",
     "effect",
-    "p",
     "q",
     "label"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/registry.py",
+  "local_implementation": "共用代码/原图版式.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/yeMUSZIac-nHXA-WY6P08Q",
     "article_title": "顶刊复现 | 多分组火山图-3个案例",
@@ -124,5 +123,9 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_layout_checked": true,
+  "tutorial_input_files": [
+    "data_facet2.xlsx"
+  ]
 }
