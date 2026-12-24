@@ -1,0 +1,23 @@
+{
+  "font_family": "Arial",
+  "font_size": 7.2,
+  "canvas_inches": [9.2, 6.1972222222],
+  "dpi": 600,
+  "preview_dpi": 160,
+  "scatter_size": 0.55,
+  "palette": {
+    "Excitatory": "#2E7EB3",
+    "Inhibitory": "#9AC4DA",
+    "Astrocyte": "#F19C41",
+    "Oligodendrocyte": "#7167A6",
+    "OPC": "#BAB9D8",
+    "Microglia": "#BD9D54",
+    "Vascular": "#CE75AD"
+  },
+  "expression_cmap": "turbo",
+  "dot_cmap": "inferno_r",
+  "dot_percent_max_area": 76,
+  "panel_label_size": 18,
+  "line_width": 0.5,
+  "synthetic_seed": 20261005
+}

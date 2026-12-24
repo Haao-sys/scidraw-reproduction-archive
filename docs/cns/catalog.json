@@ -1,0 +1,684 @@
+{
+  "projects": [
+    {
+      "key": "adipose_figure_aesthetic",
+      "title": "脂肪组织多面板图",
+      "description": "队列矩阵、细胞亚群网络、分组比例和雷达图。",
+      "entry": "Fig1.py",
+      "archive": "downloads/adipose_figure_aesthetic-code.zip",
+      "code_count": 3,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 14780,
+          "sha256": "3cd44ee9128d6238a5d482bf62a81dd43b264a7e22b4ed47bf79ed343654e16c",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_a.py",
+          "bytes": 13812,
+          "sha256": "e71c5cbe106a14a4967006da8b16df12a76f8ded9821d750e7c0d033ddd3922d",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_b.py",
+          "bytes": 7762,
+          "sha256": "197f2a447d88246b50066bf522c9bb30b9adec2d71f67a0fdfa794a3e990631a",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "FIGURE_CONTRACT.md",
+          "bytes": 1155,
+          "sha256": "83e4a404043775f92819f28e07a94bf18354d64f61d9fa1682a216f654436ca0",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 2844,
+          "sha256": "92b4d66190a7a6459c5aca50d986eb44b6ae10039814085defd35de217d51485",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "requirements.txt",
+          "bytes": 39,
+          "sha256": "89ee7476b3fa62da9e7a44a5110fed7ac17d7617859b53031075f2940bdf4deb",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 598,
+          "sha256": "0949d563d33c7a5087f28e14ca11b8c37edbb2ca38dcb8f879184fb00185aa2a",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "atf4_figure_aesthetic",
+      "title": "ATF4 多面板图",
+      "description": "小提琴图、表达矩阵、富集气泡、基因网络和火山图。",
+      "entry": "Fig1.py",
+      "archive": "downloads/atf4_figure_aesthetic-code.zip",
+      "code_count": 7,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 2249,
+          "sha256": "33a46f5e9cb1ad8b6f27331c504b1261afd4063ed294add33133480f9db185e9",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "layout.py",
+          "bytes": 2346,
+          "sha256": "1d2b88a4e27ce7fa1e378e569c6131e818d9ee0f9bacef7853c8644bffc1aa4c",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_bottom.py",
+          "bytes": 10764,
+          "sha256": "8d458f83e2cbd558dba43838897cedc64884506d3f715e93dd4b44833c11e89e",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_network.py",
+          "bytes": 11576,
+          "sha256": "bf2e041b6c06b123876b210c235ac5de957c36da56645a82bc2e5fa17358d7df",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_top.py",
+          "bytes": 7805,
+          "sha256": "aaf310e03f517d6e5ab4ff4b8e31e8499e932cb703a33cb23ce3c7bde35abcc8",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_violins.py",
+          "bytes": 7794,
+          "sha256": "a57ca76748504c5bdbc44c911f1638bdf9e762707d0790fa40ecb8cf25f56141",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "qa_figure.py",
+          "bytes": 2580,
+          "sha256": "69392d8d71b31263b7cee49b21ff9d24d81b9142f309ac3cceb98fa065d39799",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "FIGURE_CONTRACT.md",
+          "bytes": 1097,
+          "sha256": "484929744c0f5598bdbaa0435c082088566a7b90b6e3916c63d41fb37caa3678",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "figure_manifest.json",
+          "bytes": 2450,
+          "sha256": "23b87472f0fed43c298ae39ba68bf74634846bf2acc88a3653c52918f961ae4a",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 3616,
+          "sha256": "84117f86c062a4599a08fdf8d55fb855a1b4a7ad7b2d61d5fbf22b89c42be46a",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "requirements.txt",
+          "bytes": 78,
+          "sha256": "5e96f520423fb2ac7d20b42c337e93e27d9005054e1bff923d4dab2adaec9e51",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "brain_cell_figure_aesthetic",
+      "title": "脑细胞单细胞图",
+      "description": "嵌入散点、marker 气泡、空间散点和细胞组成。",
+      "entry": "Fig1.py",
+      "archive": "downloads/brain_cell_figure_aesthetic-code.zip",
+      "code_count": 4,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 9661,
+          "sha256": "f21dc57c879af2c73b29f4dd0c96cbf15054228026edef8de004258aa15b21e5",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_quant.py",
+          "bytes": 13205,
+          "sha256": "b5a9707bd34ce74546f81cd9218ad560ab7798ccf1d358d985cd7f7a5baa697a",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "prepare_demo.py",
+          "bytes": 10197,
+          "sha256": "92e6cc21d04dac918cd50d691c85d3cd194ff5f334aa61a445a948294df3a21c",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "qa_figure.py",
+          "bytes": 4026,
+          "sha256": "a3ff1e00a209ea662a42744444f97494d44bf3efaf15a8d159fe4a5ea63840f9",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "FIGURE_CONTRACT.md",
+          "bytes": 1337,
+          "sha256": "7878923d2883d989ed4ac1a7fa9b6a45d208779b7ef2f406aa1c877135b58dfd",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 6335,
+          "sha256": "2639c19ef2e1e899d50da86ac67ea6e29269393016c448dbe4a98fa5fadaddd2",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "requirements.txt",
+          "bytes": 51,
+          "sha256": "4486879f37da390f495a38b991723d9800b8831dab72a71f760580bbc2ba1361",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 529,
+          "sha256": "87ef4997648e37e3bddbfcb3f3545e5b7d6a87a97f9cd5f9616db38a5cb05116",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "clustered_heatmap_aesthetic",
+      "title": "四区聚类热图",
+      "description": "分块聚类热图、树状轨道和矢量导出。",
+      "entry": "Fig1.py",
+      "archive": "downloads/clustered_heatmap_aesthetic-code.zip",
+      "code_count": 2,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 11382,
+          "sha256": "f56975386a8be812b7ccbd567a1ee6a9c27bf280916b1749528be3e4dc468256",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "qa_figure.py",
+          "bytes": 4085,
+          "sha256": "0cf22162bd52f4bd74a2ebcbc5f9997d0f840a7283ad16c8f1affe183011232a",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "FIGURE_CONTRACT.md",
+          "bytes": 1401,
+          "sha256": "960333838ce8ecdb2b25f9c140fbe35f7aa28ada48487dfcd55cda9b53587701",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 3532,
+          "sha256": "cb60aecfb70dc6543e1ca8409858841b6f6f4f691ab1675559eff5f195228d48",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 868,
+          "sha256": "8367f5e2ce9a63814865345bca01ca7118beea3dd5267f3c98a393849fde6e37",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "cns_figure_aesthetic",
+      "title": "CNS 单细胞综合图",
+      "description": "组成、嵌入、箱线图和指标面板的固定画布。",
+      "entry": "Fig_reproduce.py",
+      "archive": "downloads/cns_figure_aesthetic-code.zip",
+      "code_count": 3,
+      "files": [
+        {
+          "name": "Fig_reproduce.py",
+          "bytes": 1616,
+          "sha256": "5bff4066c65cd79b57f15821da442689f5f422838b2a66c44204ba32f724b3be",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "figure_layout.py",
+          "bytes": 22346,
+          "sha256": "64941b8cc5b2700f561b65dd670084176f226a623c861453ea49f43cf413e45b",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "reference_data.py",
+          "bytes": 15125,
+          "sha256": "e3060cfdd40fead57e3cc161f3c9a899cd5acfd072dbd60d4ae85f02e4f845ef",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "FIGURE_CONTRACT.md",
+          "bytes": 845,
+          "sha256": "e45e9663ce83c54aefa3504c4c83489de4e3fc1a1a85c76fc5048962622f5888",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "figure_manifest.json",
+          "bytes": 3224,
+          "sha256": "ae5a27f106cba4772e88b809341e179df5f445c98568595d2ab971b9bc2c6015",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 1956,
+          "sha256": "b54b041e41a960c6242f2953e8a0c575a5e4108758a836ba24f9691457dac0e7",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 1050,
+          "sha256": "afee0b4f278e95813ba90b6fc998354271872885c58744b149e4afd097cfe5f7",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "fabp7_organoid_figure",
+      "title": "FABP7 类脑器官图",
+      "description": "A–L 面板与 Excel 驱动的数据输入。",
+      "entry": "Fig1.py",
+      "archive": "downloads/fabp7_organoid_figure-code.zip",
+      "code_count": 5,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 6981,
+          "sha256": "58425d9b2f4f85797088160a180565932b924cb7b47aa7660391217101341355",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "canvas.py",
+          "bytes": 6427,
+          "sha256": "9aa98e8c3085cd97a66b75beacb97d04c3fc740f69779dae96fe4d2f74aefea5",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panels_expression.py",
+          "bytes": 11093,
+          "sha256": "a1b69ca66212156363ae7dd044a70d28b7426b055c70d77335ad6c5d7770973f",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panels_validation.py",
+          "bytes": 7242,
+          "sha256": "37d7626cb1b043df7a1c35a8268aa157b232c941779330d6dd610b0aca61cce7",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "重新出图.cmd",
+          "bytes": 165,
+          "sha256": "59aecc5b5beb2a47f9e94193ec9722af647e380f5c9085d493d5ab4c44b5b484",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "requirements.txt",
+          "bytes": 67,
+          "sha256": "ea4dd49d8f2e6180b075913b3c0f022b8030a96ebd321d304972627d2f1e563e",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "使用说明.md",
+          "bytes": 4671,
+          "sha256": "ae2553b64987d0c833297644427acb68fd57d7f496f8cc6fa8bb43fc48383d6b",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "h3k36me3_figure_aesthetic",
+      "title": "H3K36me3 多面板图",
+      "description": "热图、实验流程示意和成图脚本。",
+      "entry": "Fig1.py",
+      "archive": "downloads/h3k36me3_figure_aesthetic-code.zip",
+      "code_count": 2,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 20357,
+          "sha256": "7e117ff0db8a384ca53f3385424abd1a76ac891870f33ea9d7df511ddcbadace",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_heat_workflow.py",
+          "bytes": 15281,
+          "sha256": "04397a729666f0632afacd8467020be5b3fe4001b5f15590b0938533e0602f57",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 1155,
+          "sha256": "ee7a83550603f456159f6a166cd96cc9294e18be13a6dba8b1db29efd45d0716",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 840,
+          "sha256": "8add679ad92967e60dd9eed2ff080c859f8095e213cf4f754604b9ace8b2d623",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "myt1l_figure_aesthetic",
+      "title": "MYT1L 胚胎脑单核图",
+      "description": "A–J 拼版、质控、嵌入散点和组别对照。",
+      "entry": "Fig1.py",
+      "archive": "downloads/myt1l_figure_aesthetic-code.zip",
+      "code_count": 8,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 2509,
+          "sha256": "ad6b8a051cb4acb6c8e451076e69df9b33d9efa56267968898a025183a018b7e",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "layout.py",
+          "bytes": 2066,
+          "sha256": "c1c534789a69eb28402448c7defd40db9b204d1cc217b2e6963395d558ebdd35",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_a.py",
+          "bytes": 7095,
+          "sha256": "803c76b160089c89eb9a29ff02fb9a4e3163cd47a94963f26505ad0180c68f4e",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_embeddings.py",
+          "bytes": 3402,
+          "sha256": "d7609de65b4d07527eb13da725abc0d6fbff71f41bcd11763aac5d57e5e9fb06",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_j.py",
+          "bytes": 13047,
+          "sha256": "abfe1af340df0371229f85b10cd215b68ea41b6ea7dde1f8031683a256bb36d4",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_qc.py",
+          "bytes": 5059,
+          "sha256": "e2b1bd88429ac8015a01ab898f16870ac757af451e1b885ec4719bed33247c99",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "prepare_embedding.py",
+          "bytes": 5318,
+          "sha256": "02aff5c3c56a9d0bd4ff69bca728506da4db834a625b04856e4b70c0509f39eb",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "qa_check.py",
+          "bytes": 1380,
+          "sha256": "ce8797053801482b0ee337d9b8680b0650312f9d33f9fb96da95a6f6b91e4865",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "FIGURE_CONTRACT.md",
+          "bytes": 1498,
+          "sha256": "5b0a21d9ef2c28913a6b74231976aa888f787ccff18fe3948027a0749f94bc86",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "figure_manifest.json",
+          "bytes": 6765,
+          "sha256": "1ebac14bc16e85e8dbaa5ea6b353be296bea31ba7ba4ae95fb3ddc61ca088545",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 1679,
+          "sha256": "e4f5f41ba2eb0890e1082635b941a937c3c9fd9d9477c79791cf7d1b5463a3ad",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 643,
+          "sha256": "a40d43b15e8d8ac2979e44fe55cb1a91a47b55e30e22edcb12cebce696315d52",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "myt1l_neuron_figure_aesthetic",
+      "title": "MYT1L 神经元图",
+      "description": "A–G 拼版、嵌入、GO 气泡、箱线和伪时间。",
+      "entry": "Fig1.py",
+      "archive": "downloads/myt1l_neuron_figure_aesthetic-code.zip",
+      "code_count": 8,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 2397,
+          "sha256": "c5fb46079a8a993a561af5ed3942fdca7704863d3fb0e4d60228b0de7a2ac566",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "layout.py",
+          "bytes": 2041,
+          "sha256": "3e5a6325d28b5dc4b1ad583eb66f3ed6b47bbd05078e790e565bfc36d4a9c014",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_b.py",
+          "bytes": 8030,
+          "sha256": "31baba9835c5feca6880a0db44e85b5edab5cafc49ff0f394681031201601d17",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_embeddings.py",
+          "bytes": 3702,
+          "sha256": "b7440af58fd3b74324ba297968a0374a6c0b2578c2634b6b529345cda784568b",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_go.py",
+          "bytes": 5650,
+          "sha256": "daa0df36989564429d6d1b42aeb1141f16edd6f47c4570c948e37aa562d4678e",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_trajectory.py",
+          "bytes": 11933,
+          "sha256": "8dbf765c55449afecb65b1804c52bf9100411d53eeeb4d30f0c832a50c52bb4f",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "prepare_geometry.py",
+          "bytes": 3381,
+          "sha256": "5a14f640c1debfb78b406716cb73673daa7b4adcd45027431c0c46a7d00735f3",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "qa_figure.py",
+          "bytes": 2914,
+          "sha256": "d3273fced3bf2b032f149d88ef9c89cb61c31463562b3d2965f35e753351fa58",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "FIGURE_CONTRACT.md",
+          "bytes": 1655,
+          "sha256": "bca1543015a088af67104c71a6f00853ace9a083a359cee5fd18ca010f027ac1",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "figure_manifest.json",
+          "bytes": 3447,
+          "sha256": "65ecf4ff43ed878e4ab0bc2da97f71b853c0a53b26064e9cfb967841693600ed",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 1860,
+          "sha256": "bf9991c3d2558fe6ba3c6047ad7deb9763d2fce1a3689327a0edc7449833ab80",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "requirements.txt",
+          "bytes": 84,
+          "sha256": "ee95961b16d94c52bc9c1ae4f867e4ec495d05d2fc1cddc1838e9522b8821275",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 518,
+          "sha256": "8532fcdf3d6d91bfa6e6404a4d8a85dcf193f1c085786a9abdb8fc081a547745",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "singlecell_style",
+      "title": "单细胞画图样式模板",
+      "description": "模拟分组、嵌入散点、marker 与真实 H5AD 输入入口。",
+      "entry": "Fig1.py",
+      "archive": "downloads/singlecell_style-code.zip",
+      "code_count": 3,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 21087,
+          "sha256": "80a7c6bd4cf0eaf99530ae0cbdfdadc088d98283feb092d29e020b306a6b474a",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "prepare_h5ad.py",
+          "bytes": 15949,
+          "sha256": "d5800772cac93cd45acebabb8157c5fce7138f3174133d65925714d6cd4ce033",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "singlecell_data.py",
+          "bytes": 14645,
+          "sha256": "12ae002ff867ec3c7f69b8571723f2a484c56a82d2124a83c4358eb74191e348",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "figure_manifest.json",
+          "bytes": 580,
+          "sha256": "7781f8b5482ef0c758bcf6fe8fe5679065350adce66e408a3d7b6489d914461a",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 6077,
+          "sha256": "4f62f9552f32841423d84f9b132e60fce3ea439c249a72938276f82a13c050bf",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "requirements.txt",
+          "bytes": 52,
+          "sha256": "c817d27abb45daf543c42d0ef6313f38b2aae5dbddb121ac0957a7ed971b087b",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 3572,
+          "sha256": "3e1a554036b2086557981a73dee789255d05d12053453abece02f4f7c7a014f9",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "key": "zbtb10_figure_aesthetic",
+      "title": "ZBTB10 多面板图",
+      "description": "A–J 布局、富集条形、热图和启动子示意。",
+      "entry": "Fig1.py",
+      "archive": "downloads/zbtb10_figure_aesthetic-code.zip",
+      "code_count": 8,
+      "files": [
+        {
+          "name": "Fig1.py",
+          "bytes": 2887,
+          "sha256": "cd8f006109d2dee18b6a9e694457595960734ae010ac0970a089faff014c87e4",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "finish_delivery.py",
+          "bytes": 2185,
+          "sha256": "57ecbfe6c068415368001d8af05d547124866ab52f86493ce38492fb13a00856",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "layout.py",
+          "bytes": 2339,
+          "sha256": "d5a589b02bbccbd1160026390da1fa7bbd0b70beece6eab5aa8d31b8a69d8b38",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_discovery.py",
+          "bytes": 9760,
+          "sha256": "aad9f31ed9907e46d1e1b272ba1ca01bc1d619004552b984dd21d966a062ff17",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_overlap_track.py",
+          "bytes": 5465,
+          "sha256": "3de8b61dcf7ddb143e53b0f351503f701c0a2b4801ef5b2ef7b316793c32c130",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_promoter.py",
+          "bytes": 9145,
+          "sha256": "af4c15da5d98e03a799819ffce6fd19cf92cb8b565f33f15a5f4d26470e81fd3",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "panel_validation.py",
+          "bytes": 5925,
+          "sha256": "e50cad6308bc5d59d9b8b66259417f4937ae24a3bfab7cdfccadbf5fd50753fb",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "qa_figure.py",
+          "bytes": 5440,
+          "sha256": "d19481aaa0050c0fc9bcd42b7feeb915b89381bf5fee99dc5fb602d368b0f26c",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "FIGURE_CONTRACT.md",
+          "bytes": 1750,
+          "sha256": "80a5fa2d6144038d0db1d6878df16fba60589ad19c737c66d509a7b76e4ad92e",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "figure_manifest.json",
+          "bytes": 2822,
+          "sha256": "7cfc56ca9b4e310686b0df5f5d180c86a8b25e4be283995e80a0ba4c2bd278ba",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "README.md",
+          "bytes": 3326,
+          "sha256": "4c203b60819a406e6e02e981d7dc5cf5f2f842d8e73e3a6edd4235fb6a8c6c54",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "requirements.txt",
+          "bytes": 67,
+          "sha256": "5a0b5fd8a2a5cc3d6dcd2de23f31a5459cb109a4a0bbd824cfbb54ddd9ec0c3e",
+          "encoding": "utf-8"
+        },
+        {
+          "name": "style.json",
+          "bytes": 708,
+          "sha256": "949c64da03f948b423ed9ac2e7a280bbaf4bc8c7956fbba4751abf1151db25c0",
+          "encoding": "utf-8"
+        }
+      ]
+    }
+  ],
+  "style_notes": {
+    "name": "figure_aesthetic_style_notes.md",
+    "bytes": 1394,
+    "sha256": "f976d9a742c7eea8044929bb8a8643abb5e738e882d5ebda4a4f8689ac09dd3d",
+    "encoding": "utf-8"
+  }
+}

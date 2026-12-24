@@ -1,0 +1,24 @@
+{
+  "data_mode": "demo",
+  "size_mm": [
+    183,
+    201
+  ],
+  "dpi": 450,
+  "expression_scale": "per_gene_p99",
+  "proportion_method": "mean of per-sample within-lineage percentages; samples weighted equally",
+  "score_statistics": "no tests or p-values; demo values are simulated sample-level scores",
+  "embedding": "synthetic 2D coordinates, not computed UMAP",
+  "n_cells": {
+    "lymphoid": 8500,
+    "myeloid": 10500
+  },
+  "n_samples": {
+    "lymphoid": 24,
+    "myeloid": 24
+  },
+  "missing_features": {
+    "lymphoid": [],
+    "myeloid": []
+  }
+}

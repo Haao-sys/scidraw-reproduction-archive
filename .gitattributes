@@ -7,3 +7,5 @@
 *.md text eol=lf
 *.png binary
 *.pdf binary
+docs/cns/files/** -text
+docs/cns/downloads/*.zip binary

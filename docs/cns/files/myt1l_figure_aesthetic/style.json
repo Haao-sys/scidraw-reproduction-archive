@@ -1,0 +1,20 @@
+{
+  "reference_canvas_px": [2000, 1885],
+  "design_canvas_px": [1629, 1536],
+  "canvas_mm": [183.0, 172.4775],
+  "font": ["Arial", "DejaVu Sans"],
+  "colors": {
+    "WT": "#C6DAEC",
+    "Het": "#6AACD6",
+    "KO": "#04539C",
+    "G1/G0": "#5679BA",
+    "S": "#FAE84D",
+    "G2M": "#F48070",
+    "group_bar": "#D0D2D4",
+    "significance": "#E53039",
+    "expression_low": "#42145D",
+    "expression_high": "#91CA70"
+  },
+  "export": {"png_dpi": 600, "tiff_dpi": 600, "preview_px": [2000, 1885], "svg_text": true, "pdf_fonttype": 42},
+  "data_status": "Synthetic or image-derived display examples; original numerical data were not provided."
+}

@@ -1,0 +1,19 @@
+{
+  "font_family": "Arial",
+  "font_size": 11.5,
+  "typography_scale": 1.18,
+  "figure_width_inches": 10.8,
+  "figure_height_inches": 14.1669094693,
+  "preview_dpi": 150,
+  "export_dpi": 450,
+  "line_width": 0.8,
+  "palette": {
+    "male": "#c1efcf", "female": "#69b88e", "na": "#d5d5d5",
+    "age": "#9b7ba1", "bmi": "#f2bd45",
+    "snSeq": "#719db6", "scSeq": "#d6e6f2", "STx": "#c7b1cc",
+    "adipocytes": "#c7a1d8", "immune": "#94b9cd",
+    "vascular": "#69b88e", "FAPs": "#f2bd45",
+    "raw": "#aeaeae", "Harmony": "#f2bd45", "scVI": "#409d70",
+    "BBKNN": "#205d7f", "rPCA": "#9b7ba1"
+  }
+}

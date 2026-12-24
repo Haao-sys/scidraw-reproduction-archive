@@ -1,0 +1,14 @@
+{
+  "canvas_reference_px": [2000, 1882],
+  "design_grid": [1632, 1535],
+  "canvas_mm": [183, 172.203],
+  "font": "Arial",
+  "font_design_sizes": {"panel": 40, "heading": 24, "body": 20},
+  "colors": {"WT": "#C3D8E8", "Het": "#66ADD2", "significance": "#E8343E", "text": "#222222"},
+  "colormaps": {"GO": "viridis", "pseudotime": "plasma"},
+  "fixed_canvas": true,
+  "svg_fonttype": "none",
+  "pdf_fonttype": 42,
+  "export_dpi": 600,
+  "data_status": "reference-image display estimates; not original scientific data"
+}

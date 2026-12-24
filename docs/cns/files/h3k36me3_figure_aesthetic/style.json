@@ -1,0 +1,19 @@
+{
+  "canvas": {"grid_px": [1880, 2500], "aspect": 0.752, "export_dpi": 600},
+  "fonts": {"family": ["Arial", "Helvetica", "DejaVu Sans", "Liberation Sans"], "panel_label_pt": 16, "title_pt": 9, "body_pt": 7.5},
+  "lines": {"profile_pt": 1.55, "axis_pt": 0.65, "track_baseline_pt": 0.32},
+  "colors": {
+    "WT": "#2737C7",
+    "Setd2_KO": "#F13D43",
+    "IgG_WT": "#3E9D48",
+    "No_treatment": "#2C2E86",
+    "Flavopiridol": "#42A6E6",
+    "THZ1": "#8FEA99",
+    "High_salt": "#F1A12B",
+    "track_background": "#DCEAF5",
+    "TSS_TES_highlight": "#FBE9DA",
+    "gene_model": "#233AA8"
+  },
+  "x_axis": {"limits": [-5, 5], "ticks": [-5, 0, 3.2, 5], "labels": ["-5.0", "TSS", "TES", "5.0 Kb"]},
+  "layout": {"top_profiles": ["a", "c", "e"], "middle": ["b", "d", "f"], "tracks": ["g", "k"], "bottom_profiles": ["i", "j"], "workflow": "h"}
+}

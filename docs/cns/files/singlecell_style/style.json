@@ -1,0 +1,44 @@
+{
+  "lymphoid": {
+    "prefix": "lyC",
+    "colors": ["#D6E6F5", "#AF7FD4", "#F5E357", "#F2BC48", "#95B7D0", "#E65819", "#C2F4CF", "#DBD9DA", "#4C82A4", "#429B66", "#185681"],
+    "features": [{"gene": "CCR7", "label": "CCR7"}, {"gene": "STAT4", "label": "STAT4"}, {"gene": "IFNG", "label": "IFNG"}, {"gene": "GZMB", "label": "GZMB"}, {"gene": "IL2RA", "label": "IL2RA"}],
+    "annotations": {
+      "lyC0": {"title": "CD4⁺ Th1 (lyC0)", "markers": "CD4, STAT4, HLA-DR", "side": "left"},
+      "lyC1": {"title": "CD4⁺ T_RM (lyC1)", "markers": "CD4, CD69, CD44", "side": "left"},
+      "lyC2": {"title": "CD8⁺ early-diff. (lyC2)", "markers": "CD8, IFNG", "side": "right"},
+      "lyC3": {"title": "CD8⁺ late-diff. (lyC3)", "markers": "CD8, GZMB, PRF1, GNLY", "side": "right"},
+      "lyC4": {"title": "CD4⁺ naïve/early-diff. (lyC4)", "markers": "CD4, CCR7, SELL, STAT4", "side": "left"},
+      "lyC5": {"title": "NKT (lyC5)", "markers": "NCAM1, CD16, GZMB", "side": "right"},
+      "lyC6": {"title": "CD16⁺ NK (lyC6)", "markers": "CD56, KLRF1, NKG7", "side": "right"},
+      "lyC7": {"title": "CD3⁻ cells (lyC7)", "markers": "MT1E, MT1X", "side": "right"},
+      "lyC8": {"title": "CD4⁺ naïve/T_REG (lyC8)", "markers": "CD4, IL2RA", "side": "left"},
+      "lyC9": {"title": "CD16⁻ NK (lyC9)", "markers": "CD56, CYRIB", "side": "right"},
+      "lyC10": {"title": "CD4⁺ T cell (lyC10)", "markers": "CD4, HLA-DR, LAMP1, CD69", "side": "left"}
+    }
+  },
+  "myeloid": {
+    "prefix": "myC",
+    "colors": ["#D7E4F4", "#B6CEE4", "#C1F0C9", "#F4E256", "#95B6CD", "#EEA63F", "#99DCAC", "#6D9BB7", "#DAB8EF", "#4B81A3", "#6CB888", "#2C6C92", "#AD7FD5", "#18567D", "#E5591B", "#419969"],
+    "features": [{"gene": "MRC1", "label": "MRC1"}, {"gene": "ITGAX", "label": "CD11c"}, {"gene": "FCGR3A", "label": "CD16"}, {"gene": "CD9", "label": "CD9"}, {"gene": "CD1C", "label": "CD1c"}],
+    "detail_features": [{"gene": "CALD1", "label": "CALD1", "cluster": "myC8"}, {"gene": "TIMP1", "label": "TIMP1", "cluster": "myC8"}, {"gene": "C3", "label": "C3", "cluster": "myC12"}, {"gene": "ACACB", "label": "ACACB", "cluster": "myC12"}],
+    "annotations": {
+      "myC0": {"title": "myC0", "markers": "", "show": false},
+      "myC1": {"title": "M2 (myC1)", "markers": "CD163, F13A1, PDE4D", "side": "left"},
+      "myC2": {"title": "LAM (myC2)", "markers": "TREM2, CD9", "side": "right"},
+      "myC3": {"title": "DC2 (myC3)", "markers": "CD1C, FCER1A, CD74", "side": "right"},
+      "myC4": {"title": "M2 (myC4)", "markers": "CD163, EGR1, LGMN", "side": "left"},
+      "myC5": {"title": "non-classical Mo (myC5)", "markers": "CD16, LST1, TCF7L2", "side": "right"},
+      "myC6": {"title": "M1/M2-like (myC6)", "markers": "CD11c, SLC16A10", "side": "right"},
+      "myC7": {"title": "M2 (myC7)", "markers": "FN1, MARCO, CD163", "side": "right"},
+      "myC8": {"title": "M2 (myC8)", "markers": "MT2A, ITLN1, TIMP1", "side": "left"},
+      "myC9": {"title": "M2 (myC9)", "markers": "MRC1, SEMA4A, USP36", "side": "left"},
+      "myC10": {"title": "MMe (myC10)", "markers": "PPARG, PLIN2", "side": "right"},
+      "myC11": {"title": "M2 (myC11)", "markers": "C1QA, C1QB, RNASE1", "side": "left"},
+      "myC12": {"title": "M2 (myC12)", "markers": "C3, FOXO1, ACACB", "side": "left"},
+      "myC13": {"title": "M2 (myC13)", "markers": "MRC1, MARCHF17", "side": "left"},
+      "myC14": {"title": "classical Mo (myC14)", "markers": "CD14, S100A8/9, LYZ", "side": "right"},
+      "myC15": {"title": "Mox (myC15)", "markers": "HMOX1, IL1B, NRF2", "side": "right"}
+    }
+  }
+}

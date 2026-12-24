@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "reference_grid": [
+    938.0,
+    752.0
+  ],
+  "canvas_inches": [
+    7.204724409448819,
+    5.776069036146602
+  ],
+  "size_mm": [
+    183,
+    146.71215351812367
+  ],
+  "font": "Arial",
+  "font_size_pt": 5.7,
+  "panel_letter_pt": 10.39,
+  "axis_linewidth_pt": 0.58,
+  "dpi": 600,
+  "treatment_bands": [
+    "#C4DFE0",
+    "#EEE0B8",
+    "#D9CDD9",
+    "#9FC793"
+  ],
+  "lineage_colors": {
+    "T cells": "#E69E53",
+    "B cells": "#AD4050",
+    "NK cells": "#99AC67",
+    "Myeloid": "#2B9297"
+  },
+  "D_top": [
+    "#ADCDDA",
+    "#729FB9",
+    "#99CFD2",
+    "#409CA2"
+  ],
+  "D_bottom": [
+    "#D5A0AC",
+    "#C46F81",
+    "#EDCB97",
+    "#D39C53"
+  ],
+  "G_colors": {
+    "Nab-PTX.R.Pre": "#ADCBD8",
+    "Nab-PTX.R.Post": "#739EB7",
+    "Nab-PTX+ATZ.R.Pre": "#EACA9B",
+    "Nab-PTX+ATZ.R.Post": "#D4A15B",
+    "PTX+ATZ.R.Pre": "#CEB6C7",
+    "PTX+ATZ.R.Post": "#A87C9C",
+    "PTX.R.Pre": "#BAD4A9",
+    "PTX.R.Post": "#8DB678"
+  },
+  "layout_source": "figure_layout.py"
+}

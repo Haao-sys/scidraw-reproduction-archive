@@ -3,37 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="PCoA可视化+边缘箱式图的复刻样图、数据字段和教程代码索引。">
-<title>068 · PCoA可视化+边缘箱式图 · SciDraw 复刻档案</title>
+<meta name="description" content="PCoA可视化+边缘箱式图的 SciDraw 原图与作者教程代码。">
+<title>068 · PCoA可视化+边缘箱式图 · SciDraw 原图与源码</title>
 <link rel="stylesheet" href="../../site.css">
+<script src="../../reference-images.js" defer></script>
 <script src="../../code-view.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳至内容</a>
 <header class="top"><div class="frame top-inner">
-<a class="wordmark" href="../../index.html">SciDraw <span>复刻档案</span></a>
-<nav aria-label="主导航"><a href="../../index.html#catalog">案例目录</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">GitHub</a></nav>
+<a class="wordmark" href="../../index.html">科研绘图<span>档案</span></a>
+<nav aria-label="主导航"><a href="../../index.html#catalog">SciDraw</a><a href="../../cns/index.html">CNS 模板</a><a href="https://github.com/Haao-sys/scidraw-gallery">源码仓库</a></nav>
 </div></header>
-<main id="main" class="frame"><div class="crumb"><a href="../../index.html#catalog">案例目录</a> / PCoA/NMDS/UMAP图 / <span class="number">068</span></div>
-<header class="case-head"><p><span class="number">068</span> PCoA/NMDS/UMAP图 / 逐图校正</p><h1>PCoA可视化+边缘箱式图</h1></header>
-<div class="case-layout"><figure class="case-figure">
-<img src="../../samples/068.png" width="800" height="800" alt="PCoA可视化+边缘箱式图的本地模拟样图" fetchpriority="high">
-<figcaption><span>本站模拟样图 · 800 × 800 px</span><nav><a href="https://scidraw.msttnote.cn/figure/results/PCoA_box_dot_combine.png" target="_blank" rel="noopener noreferrer">打开原图 ↗</a><a href="../../samples/068.png">PNG</a><a href="../../samples/068.pdf">PDF</a></nav></figcaption>
-</figure><aside class="case-aside" aria-label="案例规格">
-<h2>本地复现</h2><p>PCoA 与顶/右箱线、分组椭圆及右上统计文本位。 样图使用模拟输入。</p>
-<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/068/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/%E5%AF%B9%E7%85%A7%E6%95%A3%E7%82%B9.py">绘图实现 ↗</a></nav>
-<h3>数据字段</h3><dl class="fields"><div class="field-line"><dt>主表</dt><dd><code>x</code> <code>y</code> <code>group</code> <code>facet</code> <code>size</code> <code>label</code> <code>xerr</code> <code>yerr</code></dd></div></dl><h3>原站配色</h3><div class="swatches"><span style="--swatch:#B2182B"><i aria-hidden="true"></i>#B2182B</span><span style="--swatch:#E69F00"><i aria-hidden="true"></i>#E69F00</span><span style="--swatch:#56B4E9"><i aria-hidden="true"></i>#56B4E9</span></div>
+<main id="main" class="frame"><div class="crumb"><a href="../../index.html#catalog">原图目录</a> / PCoA/NMDS/UMAP图 / <span class="number">068</span></div>
+<header class="case-head"><p><span class="number">068</span> PCoA/NMDS/UMAP图 / 对应本图代码</p><h1>PCoA可视化+边缘箱式图</h1></header>
+<div class="case-layout"><figure class="case-figure reference-figure">
+<a class="reference-frame" href="https://scidraw.msttnote.cn/figure/results/PCoA_box_dot_combine.png" target="_blank" rel="noopener noreferrer"><img class="reference-image" src="https://scidraw.msttnote.cn/figure/results/PCoA_box_dot_combine.png" width="800" height="800" alt="SciDraw 原图 · PCoA可视化+边缘箱式图" fetchpriority="high"><span class="reference-unavailable" hidden>原图暂不可预览</span></a>
+<figcaption><span>SciDraw 原图 · 800 × 800 px</span><nav><a href="https://scidraw.msttnote.cn/figure/results/PCoA_box_dot_combine.png" target="_blank" rel="noopener noreferrer">打开原图 ↗</a></nav></figcaption>
+</figure><aside class="case-aside" aria-label="图表来源">
+<h2>原图与教程</h2>
+<p>来源为 MsTt 笔记与 SciDraw。</p>
+<h3>教程</h3><p>如何把普通的 PCoA 图，做成顶刊里的样子？</p>
+<nav><a href="https://mp.weixin.qq.com/s/deuYTanHaDr6D8y3lKjW-Q">公众号教程 ↗</a><a href="https://github.com/Haao-sys/scidraw-gallery/tree/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code">归档源码 ↗</a></nav>
+<a class="button jump-code" href="#tutorial">查看作者教程代码 <span aria-hidden="true">↓</span></a>
 </aside></div>
-<section class="detail-block" id="tutorial"><h2>原图与教程</h2><nav class="source-links"><a href="https://scidraw.msttnote.cn/figure/results/PCoA_box_dot_combine.png">SciDraw 原图 ↗</a><a href="https://mp.weixin.qq.com/s/deuYTanHaDr6D8y3lKjW-Q">公众号教程 ↗</a><a href="https://github.com/Haao-sys/scidraw-gallery">完整代码归档 ↗</a></nav><p>下方为上游教程代码。本站的 PNG 和 PDF 由本地 Python 例程生成。</p><p>本教程关联 2 张图。已定位的区段在代码列表中标记为对应本图。</p><details class="source-code" id="source-code">
-<summary>查看教程代码</summary>
-<div class="code-actions"><label>代码段<select id="code-choice"><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/036_pcoa-box-dot-combine_deuYTanHaD.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/036_pcoa-box-dot-combine_deuYTanHaD.R">整篇 R 代码</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_01.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_01.R">01 · R · 对应本图</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_02.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_02.R">02 · R · 对应本图</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_03.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_03.R">03 · R · 对应本图</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_04.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_04.R">04 · R · 对应本图</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_05.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_05.R">05 · R · 对应本图</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_06.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_06.R">06 · R · 对应本图</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_07.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_07.R">07 · R · 对应本图</option></select></label>
-<button id="code-copy" class="button secondary" type="button" disabled>复制代码</button><a href="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/036_pcoa-box-dot-combine_deuYTanHaD.R" id="code-file">在 GitHub 查看 ↗</a></div>
-<p id="code-status" aria-live="polite"></p><pre id="code-text" tabindex="0" aria-label="教程代码"></pre>
-</details></section>
-<section class="detail-block"><h2>运行样图</h2><p>进入已克隆的仓库，运行下列命令。PNG 和 PDF 会写入「输出」目录。</p>
-<pre class="terminal"><code>python -m pip install -r requirements.txt
-python 复现.py 068
-python 复现.py 068 --export-inputs 示例输入/068</code></pre><a href="https://github.com/Haao-sys/scidraw-reproduction-archive#本地运行">替换输入表 ↗</a></section></main>
-<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a><a href="../../calibration.tsv">逐图校正清单</a></nav></footer>
+<section class="detail-block" id="tutorial" aria-labelledby="code-title">
+<h2 id="code-title">作者教程代码</h2><p class="source-note">同篇教程包含 2 张图。下拉列表已标出对应本图的代码段。</p>
+<div class="source-code" id="source-code">
+<div class="code-actions"><label>选择脚本或代码段<select id="code-choice"><optgroup label="对应本图的代码段"><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_01.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_01.R" data-name="block_01.R">01 · R</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_02.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_02.R" data-name="block_02.R">02 · R</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_03.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_03.R" data-name="block_03.R">03 · R</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_04.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_04.R" data-name="block_04.R">04 · R</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_05.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_05.R" data-name="block_05.R">05 · R</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_06.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_06.R" data-name="block_06.R">06 · R</option><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_07.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_07.R" data-name="block_07.R">07 · R</option></optgroup><optgroup label="整篇教程脚本"><option value="https://raw.githubusercontent.com/Haao-sys/scidraw-gallery/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/036_pcoa-box-dot-combine_deuYTanHaD.R" data-file="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/036_pcoa-box-dot-combine_deuYTanHaD.R" data-name="036_pcoa-box-dot-combine_deuYTanHaD.R">整篇 R 脚本</option></optgroup></select></label>
+<button id="code-copy" class="button secondary" type="button" disabled>复制代码</button>
+<button id="code-download" class="button secondary" type="button" disabled>下载源文件</button>
+<a href="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/code/036_pcoa-box-dot-combine_deuYTanHaD/block_01.R" id="code-file">GitHub 原文件 ↗</a></div>
+<p id="code-status" aria-live="polite"></p><pre id="code-text" tabindex="0" aria-label="作者教程代码"></pre>
+</div>
+</section></main>
+<footer class="frame footer">
+<span>原图和教程来自 MsTt 笔记与 SciDraw。归档由 Avi7ii 整理。</span>
+<nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">归档副本</a><a href="https://github.com/Haao-sys/scidraw-gallery/blob/e54a5386c6ad58ac071016571c5b2b060d5b4ef2/LICENSE">归档许可证</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">本站仓库</a></nav></footer>
 </body>
 </html>

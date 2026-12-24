@@ -1,0 +1,11 @@
+{
+  "canvas": {"width_mm":183,"height_mm":237.66233766,"logical_width":1376,"logical_height":1787.012987},
+  "palette": {"teal":"#4C938F","purple":"#7363AC","mint":"#B4CFCA","lavender":"#CFD0E5","gold":"#E6C383","orange":"#E68131","ink":"#111111"},
+  "font":"Arial",
+  "data_status":"Demonstration only. Reference annotations are not calculated statistics.",
+  "panel_bounds_top_left_px": {
+    "A":[89,44,355,356],"B":[597,19,663,671],"C_IgG":[38,545,126,725],"C_ZBTB10":[234,545,134,725],
+    "D":[503,723,257,257],"E":[821,772,534,170],"F":[514,1008,335,338],"G":[937,1020,167,332],
+    "H":[1173,1020,200,332],"I_schematic":[20,1392,545,374],"I_reporter":[590,1414,365,265],"J":[1090,1480,234,238]
+  }
+}
