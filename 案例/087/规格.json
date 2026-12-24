@@ -3,8 +3,8 @@
   "section": "forest-plot",
   "title": "β 值森林图",
   "category": "三元图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "左临床表、中央方向性参考线和效应点、右数值表。 样图使用模拟输入。",
   "canvas_px": [
     800,
     435
@@ -22,7 +22,7 @@
     "group"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/registry.py",
+  "local_implementation": "共用代码/对照统计.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/2B95P3is3_NWGJmcY9prsQ",
     "article_title": "复现 3 种森林图｜纯 ggplot2 从零搭建",
@@ -126,5 +126,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "左临床表、中央方向性参考线和效应点、右数值表。",
+  "reconstruction_notes": ""
 }

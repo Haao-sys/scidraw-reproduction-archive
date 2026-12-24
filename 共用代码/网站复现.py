@@ -11,11 +11,13 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 from compact_layout import compact_typography
+from 对照基础 import readable
 from demo_data import build
 from 数据接口 import case_colors, options, parse_extras, read_table
 from registry import TEMPLATES
 from 原样校准 import raincloud_007
 import 原图版式
+import 逐图绘制
 from 专用变体 import DRAW, render as render_variant, sampled
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -31,7 +33,7 @@ def specs(code):
     return json.loads((CASES/code/"规格.json").read_text(encoding="utf-8"))
 
 
-def source_data(profile):
+def source_data(profile,*,generic=False):
     code=profile["case"]
     if code=="007":
         data, _, _=raincloud_007._fixture()
@@ -42,7 +44,11 @@ def source_data(profile):
         return sampled(code)
     spec=TEMPLATES[profile["template"]]
     tables=fixtures()
-    return tables[spec.primary],{name:tables[key] for name,key in spec.extras.items()}
+    data=tables[spec.primary]
+    extras={name:tables[key] for name,key in spec.extras.items()}
+    if code in 逐图绘制.NEW and not generic:
+        return 逐图绘制.fixture(profile,data,extras)
+    return data,extras
 
 
 def render_case(profile,data,extras,plot_options,demo):
@@ -74,12 +80,17 @@ def render_case(profile,data,extras,plot_options,demo):
                 raise ValueError("Edit the figure parameters in 共用代码/专用变体.py.")
             figure=plt.figure(figsize=size,dpi=dpi)
             render_variant(figure,code,data,extras,profile)
+        elif code in 逐图绘制.NEW and not plot_options:
+            figure=plt.figure(figsize=size,dpi=dpi)
+            figure=逐图绘制.render(figure,profile,data,extras)
+            readable(figure)
         else:
             spec=TEMPLATES[profile["template"]]
             params={**spec.options,**case_colors(profile["template"],profile,data),**plot_options,**extras}
             figure=spec.function(data,**params)
         figure.set_size_inches(*size)
-        if code not in DRAW and code not in 原图版式.CASES and code!="007":
+        if (code not in DRAW and code not in 原图版式.CASES and code!="007"
+                and (code not in 逐图绘制.NEW or plot_options)):
             compact_typography(figure)
         if demo and code!="007":
             figure.text(.992,.008,"SIMULATED DATA",ha="right",va="bottom",color="#5A5A5A",fontsize=6.8)
@@ -88,12 +99,12 @@ def render_case(profile,data,extras,plot_options,demo):
 
 def save_case(profile,stem,*,input_path=None,extras=None,plot_options=None,formats=("png","pdf")):
     if input_path is None:
-        data,tables=source_data(profile)
+        data,tables=source_data(profile,generic=bool(plot_options))
         if extras:
             raise ValueError("Supply --input when using --extra with your own data.")
     else:
         data,tables=read_table(input_path),extras or {}
-        missing=set(profile["auxiliary"]).difference(tables)
+        missing=set(profile["auxiliary"]).difference(tables,profile.get("optional_auxiliary",[]))
         unknown=set(tables).difference(profile["auxiliary"])
         if missing or unknown:
             raise ValueError(f"Auxiliary tables missing: {sorted(missing)}; unexpected: {sorted(unknown)}.")

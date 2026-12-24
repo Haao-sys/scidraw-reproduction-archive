@@ -128,5 +128,7 @@
   "reference_layout_checked": true,
   "tutorial_input_files": [
     "data_facet1.xlsx"
-  ]
+  ],
+  "reference_review": "左总火山图，右九图，蓝粉双色底色。",
+  "reconstruction_notes": ""
 }

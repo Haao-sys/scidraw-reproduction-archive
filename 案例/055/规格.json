@@ -3,8 +3,8 @@
   "section": "exp-diff",
   "title": "火山图+富集网络图",
   "category": "基因/蛋白表达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "左方向旋转火山，右紫色富集网络，等高分面条。 样图使用模拟输入。",
   "canvas_px": [
     800,
     386
@@ -19,14 +19,12 @@
   ],
   "auxiliary": {
     "genes": [
-      "panel",
       "effect",
-      "p",
       "q",
-      "label"
+      "p"
     ]
   },
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/对照结构.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/9q-SMHq0RHzn81n4KYuhtw",
     "article_title": "顶刊复现 | 火山图+富集网络图/条形图",
@@ -140,5 +138,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "左方向旋转火山，右紫色富集网络，等高分面条。",
+  "reconstruction_notes": ""
 }

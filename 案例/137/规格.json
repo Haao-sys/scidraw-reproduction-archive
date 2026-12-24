@@ -3,8 +3,8 @@
   "section": "violin-box",
   "title": "半圆形小提琴图",
   "category": "小提琴/箱线图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "半圆径向小提琴，半轴格线和类别标签。 样图使用模拟输入。",
   "canvas_px": [
     800,
     800
@@ -13,14 +13,17 @@
   "colors": "#b09ac9 #2ac4f4 #7aced6 #b09ac9 #f9af8b #f48d8e #2c165a #3364af #ed1d23 #007c8a #f16221",
   "template": "raincloud",
   "input_columns": [
+    "label",
     "group",
-    "pair",
-    "facet",
-    "feature",
-    "value"
+    "value",
+    "lower",
+    "upper",
+    "error",
+    "sample",
+    "category"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/registry.py",
+  "local_implementation": "共用代码/对照组成.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/cPBBUA1QLryNnMS554uCqw",
     "article_title": "Nature 复现 | (扇形/半圆形) 箱线图",
@@ -96,5 +99,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "半圆径向小提琴，半轴格线和类别标签。",
+  "reconstruction_notes": ""
 }

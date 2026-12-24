@@ -3,8 +3,8 @@
   "section": "correlation-network",
   "title": "多维变量(linkET包)",
   "category": "相关性图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 网络实现；Mantel 连线与矩阵的同画布组合尚未实现。",
+  "preview_level": "逐图校正",
+  "layout": "右上相关矩阵，左端四类节点连接右侧变量，显著性用线宽/色。 样图使用模拟输入。",
   "canvas_px": [
     800,
     517
@@ -13,9 +13,18 @@
   "colors": "",
   "template": "network",
   "input_columns": [
-    "source",
-    "target",
-    "weight"
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12"
   ],
   "auxiliary": {
     "positions": [
@@ -24,7 +33,7 @@
       "y"
     ]
   },
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/yPGgFO8Y050w5itmkcpvoQ",
     "article_title": "顶刊复现 | 一维/二维/多维变量间的相关性热图",
@@ -137,5 +146,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "右上相关矩阵，左端四类节点连接右侧变量，显著性用线宽/色。",
+  "reconstruction_notes": ""
 }

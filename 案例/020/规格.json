@@ -3,8 +3,8 @@
   "section": "correlation-heatmap",
   "title": "一维变量(seaborn库)+层次聚类（Python版）",
   "category": "相关性图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "聚类三角矩阵，双三角用不同的色带，树在顶边和底边。 样图使用模拟输入。",
   "canvas_px": [
     800,
     669
@@ -13,13 +13,13 @@
   "colors": "",
   "template": "correlation-clustered",
   "input_columns": [
-    "x",
-    "y",
-    "size",
-    "w"
+    "row",
+    "column",
+    "value",
+    "mark"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/nB4W7qAnHsZ5M1fkxftgVA",
     "article_title": "Cell 复现|惊艳审稿人的相关性聚类热图",
@@ -65,5 +65,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "聚类三角矩阵，双三角用不同的色带，树在顶边和底边。",
+  "reconstruction_notes": ""
 }

@@ -58,5 +58,7 @@
   "reference_layout_checked": true,
   "tutorial_input_files": [
     "BGCs_numbers_per_genomes.csv"
-  ]
+  ],
+  "reference_review": "同一坐标框内依次为左散点、箱线和右半密度。",
+  "reconstruction_notes": ""
 }

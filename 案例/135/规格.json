@@ -3,8 +3,8 @@
   "section": "violin-box",
   "title": "基础箱线图",
   "category": "小提琴/箱线图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "十二类细箱和同色观测点，横轴长标签。 样图使用模拟输入。",
   "canvas_px": [
     738,
     800
@@ -20,7 +20,7 @@
     "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/cPBBUA1QLryNnMS554uCqw",
     "article_title": "Nature 复现 | (扇形/半圆形) 箱线图",
@@ -96,5 +96,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "十二类细箱和同色观测点，横轴长标签。",
+  "reconstruction_notes": ""
 }

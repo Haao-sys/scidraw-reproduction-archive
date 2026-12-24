@@ -3,8 +3,8 @@
   "section": "raincloud-diff",
   "title": "差异云雨图+分组(gghalves包)",
   "category": "云雨图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 先将分析得到的分组差值传给模板。",
+  "preview_level": "逐图校正",
+  "layout": "两个大类，每类并排两组，左半密度、右侧箱和点。 样图使用模拟输入。",
   "canvas_px": [
     800,
     500
@@ -20,7 +20,7 @@
     "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/registry.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/CvT5LpM4d92sGxOImMgaYw",
     "article_title": "Nature 复现 | 差异云雨图",
@@ -114,5 +114,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "两个大类，每类并排两组，左半密度、右侧箱和点。",
+  "reconstruction_notes": ""
 }

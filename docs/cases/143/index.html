@@ -15,14 +15,14 @@
 <nav aria-label="主导航"><a href="../../index.html#catalog">案例目录</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">GitHub</a></nav>
 </div></header>
 <main id="main" class="frame"><div class="crumb"><a href="../../index.html#catalog">案例目录</a> / 棒棒糖/哑铃图 / <span class="number">143</span></div>
-<header class="case-head"><p><span class="number">143</span> 棒棒糖/哑铃图 / 通用图型示例</p><h1>空间转录组可视化</h1></header>
+<header class="case-head"><p><span class="number">143</span> 棒棒糖/哑铃图 / 逐图校正</p><h1>空间转录组可视化</h1></header>
 <div class="case-layout"><figure class="case-figure">
 <img src="../../samples/143.png" width="800" height="705" alt="空间转录组可视化的本地模拟样图" fetchpriority="high">
 <figcaption><span>本站模拟样图 · 800 × 705 px</span><nav><a href="https://scidraw.msttnote.cn/figure/demo1.png" target="_blank" rel="noopener noreferrer">打开原图 ↗</a><a href="../../samples/143.png">PNG</a><a href="../../samples/143.pdf">PDF</a></nav></figcaption>
 </figure><aside class="case-aside" aria-label="案例规格">
-<h2>本地复现</h2><p>样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 输入空间坐标和类别；组织学底图不内置。</p>
-<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/143/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/structures.py">绘图实现 ↗</a></nav>
-<h3>数据字段</h3><dl class="fields"><div class="field-line"><dt>主表</dt><dd><code>site</code> <code>x</code> <code>y</code> <code>category</code> <code>value</code> <code>facet</code></dd></div></dl><h3>原站配色</h3><div class="swatches"><span style="--swatch:#E07524"><i aria-hidden="true"></i>#E07524</span><span style="--swatch:#92CADE"><i aria-hidden="true"></i>#92CADE</span><span style="--swatch:#BCBEC0"><i aria-hidden="true"></i>#BCBEC0</span></div>
+<h2>本地复现</h2><p>左细胞类型排序，右基因表达点阵与距离条。 样图使用模拟输入。</p>
+<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/143/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/%E5%AF%B9%E7%85%A7%E7%9F%A9%E9%98%B5.py">绘图实现 ↗</a></nav>
+<h3>数据字段</h3><dl class="fields"><div class="field-line"><dt>主表</dt><dd><code>module</code> <code>feature</code> <code>column</code> <code>fraction</code> <code>value</code></dd></div></dl><h3>原站配色</h3><div class="swatches"><span style="--swatch:#E07524"><i aria-hidden="true"></i>#E07524</span><span style="--swatch:#92CADE"><i aria-hidden="true"></i>#92CADE</span><span style="--swatch:#BCBEC0"><i aria-hidden="true"></i>#BCBEC0</span></div>
 </aside></div>
 <section class="detail-block" id="tutorial"><h2>原图与教程</h2><nav class="source-links"><a href="https://scidraw.msttnote.cn/figure/demo1.png">SciDraw 原图 ↗</a><a href="https://mp.weixin.qq.com/s/wDHFHrAppGJbq-0-8wrpgA">公众号教程 ↗</a><a href="https://github.com/Haao-sys/scidraw-gallery">完整代码归档 ↗</a></nav><p>下方为上游教程代码。本站的 PNG 和 PDF 由本地 Python 例程生成。</p><details class="source-code" id="source-code">
 <summary>查看教程代码</summary>
@@ -34,6 +34,6 @@
 <pre class="terminal"><code>python -m pip install -r requirements.txt
 python 复现.py 143
 python 复现.py 143 --export-inputs 示例输入/143</code></pre><a href="https://github.com/Haao-sys/scidraw-reproduction-archive#本地运行">替换输入表 ↗</a></section></main>
-<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a></nav></footer>
+<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a><a href="../../calibration.tsv">逐图校正清单</a></nav></footer>
 </body>
 </html>

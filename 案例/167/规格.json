@@ -3,8 +3,8 @@
   "section": "contour",
   "title": "填充型：密度区域以不同颜色填充",
   "category": "等高线/核密度图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "四个并排填充密度面板，使用各自色带。 样图使用模拟输入。",
   "canvas_px": [
     800,
     266
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/9e0xS2_mVg4DXiAwwgJbiQ",
     "article_title": "Nature 复现 | 等高线图也可以很炫酷！",
@@ -86,5 +90,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "四个并排填充密度面板，使用各自色带。",
+  "reconstruction_notes": ""
 }

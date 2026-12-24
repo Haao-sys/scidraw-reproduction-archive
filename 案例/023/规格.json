@@ -3,8 +3,8 @@
   "section": "correlation-heatmap",
   "title": "一维变量(ggplot2包)+层次聚类",
   "category": "相关性图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "旋转 45 度的下三角相关热图，顶部树和边缘注释。 样图使用模拟输入。",
   "canvas_px": [
     800,
     517
@@ -13,13 +13,13 @@
   "colors": "#A69900 #8F1D00 #056258 #6A478F",
   "template": "correlation-clustered",
   "input_columns": [
-    "x",
-    "y",
-    "size",
-    "w"
+    "row",
+    "column",
+    "value",
+    "mark"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/MQxVax8taUCEYOZR9zF2iQ",
     "article_title": "Nature 复现 | 倒三角相关性热图+层次聚类树",
@@ -110,5 +110,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "旋转 45 度的下三角相关热图，顶部树和边缘注释。",
+  "reconstruction_notes": ""
 }

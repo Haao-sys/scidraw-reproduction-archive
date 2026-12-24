@@ -3,8 +3,8 @@
   "section": "violin-box",
   "title": "小提琴图+渐变背景",
   "category": "小提琴/箱线图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 白底小提琴；保留可控颜色和原始点。",
+  "preview_level": "逐图校正",
+  "layout": "三分面小提琴，渐变底和同色分面条。 样图使用模拟输入。",
   "canvas_px": [
     800,
     600
@@ -20,7 +20,7 @@
     "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/JNQ4iubLlNE8JMDEsdXvzA",
     "article_title": "如何把普通的小提琴图，做成顶刊里的样子？",
@@ -70,5 +70,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "三分面小提琴，渐变底和同色分面条。",
+  "reconstruction_notes": ""
 }

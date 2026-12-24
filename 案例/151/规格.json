@@ -3,8 +3,8 @@
   "section": "scatter-bubble",
   "title": "差异 OTU 曼哈顿图",
   "category": "散点/气泡图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "三个纵向对齐曼哈顿面板，带类别色和面积点。 样图使用模拟输入。",
   "canvas_px": [
     790,
     800
@@ -13,12 +13,17 @@
   "colors": "#dd504e #eb784c #f3a13d #f5d46b #d8f090 #b0d6a7 #69c477 #8bb2c3 #3881ae #dacce3 #ac87bd #ebc5de #ce73b0 #ba4093 #ccdeb6 #a1c273 #658b3c #f2e7c9 #dec575 #947a23 #87d1d0 #41aba9 #b5c4d7 #879ebe #9a9192",
   "template": "manhattan",
   "input_columns": [
-    "chromosome",
-    "position",
-    "q"
+    "x",
+    "y",
+    "group",
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/QtTyTtYYjik1QGwcGE9F2w",
     "article_title": "顶刊复现 | 差异 OTU 曼哈顿图",
@@ -64,5 +69,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "三个纵向对齐曼哈顿面板，带类别色和面积点。",
+  "reconstruction_notes": ""
 }

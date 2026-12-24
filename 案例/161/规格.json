@@ -3,8 +3,8 @@
   "section": "ridge",
   "title": "分组-山脊图",
   "category": "山脊/峰峦图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "三行递进密度山脊，逐行变色。 样图使用模拟输入。",
   "canvas_px": [
     738,
     800
@@ -14,13 +14,11 @@
   "template": "ridge",
   "input_columns": [
     "group",
-    "pair",
-    "facet",
-    "feature",
-    "value"
+    "value",
+    "facet"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/IakGolDzxg90zqkg1eichw",
     "article_title": "如何把普通的山脊图，做成顶刊里的样子？",
@@ -57,5 +55,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "三行递进密度山脊，逐行变色。",
+  "reconstruction_notes": ""
 }

@@ -3,8 +3,8 @@
   "section": "swimmer-plot",
   "title": "患者泳道图(R版)",
   "category": "三元图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "长患者列表、窄临床状态列和彩色事件/处理段。 样图使用模拟输入。",
   "canvas_px": [
     720,
     800
@@ -21,7 +21,7 @@
     "ongoing"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/对照结构.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/DWxaxZvIFW0_Ve1yDRYSZQ",
     "article_title": "Nature 复现 | 患者泳道图 Swimmer’s plot",
@@ -58,5 +58,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "长患者列表、窄临床状态列和彩色事件/处理段。",
+  "reconstruction_notes": "侧边状态列为模拟示例，病例级治疗和随访字段需原数据。"
 }

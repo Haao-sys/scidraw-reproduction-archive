@@ -3,8 +3,8 @@
   "section": "sankey",
   "title": "动态交互+渐变色+桑基图2",
   "category": "桑基/冲击图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 静态 Sankey；未实现网页悬浮交互。",
+  "preview_level": "逐图校正",
+  "layout": "三层桑基及长末级类别，节点顺序和着色按层。 样图使用模拟输入。",
   "canvas_px": [
     800,
     600
@@ -19,7 +19,7 @@
     "weight"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/对照结构.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/iDi21LdR2_V3fVRMos0LqQ",
     "article_title": "Nature 复现 | 动态交互桑基图全网最详细教程（附代码，文末有福利）",
@@ -86,5 +86,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "三层桑基及长末级类别，节点顺序和着色按层。",
+  "reconstruction_notes": "本地 PNG/PDF 为静态桑基图，网页交互见原教程。"
 }

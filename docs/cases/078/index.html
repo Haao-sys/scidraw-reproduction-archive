@@ -15,14 +15,14 @@
 <nav aria-label="主导航"><a href="../../index.html#catalog">案例目录</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">GitHub</a></nav>
 </div></header>
 <main id="main" class="frame"><div class="crumb"><a href="../../index.html#catalog">案例目录</a> / 系统发育树 / <span class="number">078</span></div>
-<header class="case-head"><p><span class="number">078</span> 系统发育树 / 通用图型示例</p><h1>系统发育树+背景颜色和名称+2层热图</h1></header>
+<header class="case-head"><p><span class="number">078</span> 系统发育树 / 逐图校正</p><h1>系统发育树+背景颜色和名称+2层热图</h1></header>
 <div class="case-layout"><figure class="case-figure">
 <img src="../../samples/078.png" width="800" height="600" alt="系统发育树+背景颜色和名称+2层热图的本地模拟样图" fetchpriority="high">
 <figcaption><span>本站模拟样图 · 800 × 600 px</span><nav><a href="https://scidraw.msttnote.cn/figure/Rimal.2024.Nature.figure1d/BSH.png" target="_blank" rel="noopener noreferrer">打开原图 ↗</a><a href="../../samples/078.png">PNG</a><a href="../../samples/078.pdf">PDF</a></nav></figcaption>
 </figure><aside class="case-aside" aria-label="案例规格">
-<h2>本地复现</h2><p>样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 支持多列热图，背景条和分支高亮部分使用独立色阶。</p>
-<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/078/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/structures.py">绘图实现 ↗</a></nav>
-<h3>数据字段</h3><dl class="fields"><div class="field-line"><dt>主表</dt><dd><code>parent</code> <code>child</code> <code>length</code></dd></div><div class="field-line"><dt>tips</dt><dd><code>tip</code> <code>Set 1</code> <code>Set 2</code> <code>Set 3</code> <code>bar</code></dd></div></dl><h3>原站配色</h3><div class="swatches"><span style="--swatch:#EBF7FA"><i aria-hidden="true"></i>#EBF7FA</span><span style="--swatch:#4DBBD5FF"><i aria-hidden="true"></i>#4DBBD5FF</span><span style="--swatch:#009f86"><i aria-hidden="true"></i>#009f86</span><span style="--swatch:#3c5487"><i aria-hidden="true"></i>#3c5487</span><span style="--swatch:#4dbad5"><i aria-hidden="true"></i>#4dbad5</span></div>
+<h2>本地复现</h2><p>开口环树，彩色分支扇区、两层外圈及右侧钥。 样图使用模拟输入。</p>
+<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/078/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/%E9%80%90%E5%9B%BE%E7%BB%98%E5%88%B6.py">绘图实现 ↗</a></nav>
+<h3>数据字段</h3><dl class="fields"><div class="field-line"><dt>主表</dt><dd><code>parent</code> <code>child</code> <code>length</code></dd></div><div class="field-line"><dt>tips</dt><dd><code>tip</code> <code>Track 1</code> <code>Track 2</code> <code>Track 3</code> <code>bar</code></dd></div></dl><h3>原站配色</h3><div class="swatches"><span style="--swatch:#EBF7FA"><i aria-hidden="true"></i>#EBF7FA</span><span style="--swatch:#4DBBD5FF"><i aria-hidden="true"></i>#4DBBD5FF</span><span style="--swatch:#009f86"><i aria-hidden="true"></i>#009f86</span><span style="--swatch:#3c5487"><i aria-hidden="true"></i>#3c5487</span><span style="--swatch:#4dbad5"><i aria-hidden="true"></i>#4dbad5</span></div>
 </aside></div>
 <section class="detail-block" id="tutorial"><h2>原图与教程</h2><nav class="source-links"><a href="https://scidraw.msttnote.cn/figure/Rimal.2024.Nature.figure1d/BSH.png">SciDraw 原图 ↗</a><a href="https://mp.weixin.qq.com/s/cRhAFPWWalGdtNhRMKDHJg">公众号教程 ↗</a><a href="https://github.com/Haao-sys/scidraw-gallery">完整代码归档 ↗</a></nav><p>下方为上游教程代码。本站的 PNG 和 PDF 由本地 Python 例程生成。</p><p>本教程关联 4 张图。已定位的区段在代码列表中标记为对应本图。</p><details class="source-code" id="source-code">
 <summary>查看教程代码</summary>
@@ -34,6 +34,6 @@
 <pre class="terminal"><code>python -m pip install -r requirements.txt
 python 复现.py 078
 python 复现.py 078 --export-inputs 示例输入/078</code></pre><a href="https://github.com/Haao-sys/scidraw-reproduction-archive#本地运行">替换输入表 ↗</a></section></main>
-<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a></nav></footer>
+<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a><a href="../../calibration.tsv">逐图校正清单</a></nav></footer>
 </body>
 </html>

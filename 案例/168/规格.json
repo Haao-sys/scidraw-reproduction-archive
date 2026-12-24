@@ -3,8 +3,8 @@
   "section": "contour",
   "title": "联合密度图+边缘直方图（Python版）",
   "category": "等高线/核密度图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "中心两组密度叠加，顶右按组直方图。 样图使用模拟输入。",
   "canvas_px": [
     800,
     774
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/c-NFJq2Erqn94lvdzKHmpQ",
     "article_title": "Python 绘制联合密度图+边缘直方图",
@@ -92,5 +96,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "中心两组密度叠加，顶右按组直方图。",
+  "reconstruction_notes": ""
 }

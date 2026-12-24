@@ -3,8 +3,8 @@
   "section": "Lollipop-dumbbell",
   "title": "空间转录组可视化",
   "category": "棒棒糖/哑铃图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 输入空间坐标和类别；组织学底图不内置。",
+  "preview_level": "逐图校正",
+  "layout": "左细胞类型排序，右基因表达点阵与距离条。 样图使用模拟输入。",
   "canvas_px": [
     800,
     705
@@ -13,15 +13,14 @@
   "colors": "#E07524 #92CADE #BCBEC0",
   "template": "spatial",
   "input_columns": [
-    "site",
-    "x",
-    "y",
-    "category",
-    "value",
-    "facet"
+    "module",
+    "feature",
+    "column",
+    "fraction",
+    "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/wDHFHrAppGJbq-0-8wrpgA",
     "article_title": "Nature 复现 | 单细胞空间转录组可视化",
@@ -175,5 +174,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "左细胞类型排序，右基因表达点阵与距离条。",
+  "reconstruction_notes": ""
 }

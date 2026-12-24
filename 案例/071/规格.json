@@ -3,8 +3,8 @@
   "section": "pca",
   "title": "小提琴图+NMDS分析",
   "category": "PCoA/NMDS/UMAP图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 排序与边际箱线；若要半小提琴，另有 raincloud 与 violin。",
+  "preview_level": "逐图校正",
+  "layout": "横向三联图，左双小提琴，右两幅 NMDS。 样图使用模拟输入。",
   "canvas_px": [
     800,
     247
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/i-DyiZ1EQaWwX-xp0k8FzA",
     "article_title": "Nature 复现 | 小提琴图 + NMDS分析",
@@ -74,5 +78,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "横向三联图，左双小提琴，右两幅 NMDS。",
+  "reconstruction_notes": ""
 }

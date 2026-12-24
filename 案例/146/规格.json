@@ -3,8 +3,8 @@
   "section": "scatter-bubble",
   "title": "散点+误差线+边际图（Python版）",
   "category": "散点/气泡图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 边际直方图，xerr/yerr 可加载外部区间。",
+  "preview_level": "逐图校正",
+  "layout": "上边际直方/密度、主图双向误差线与右侧渐阶。 样图使用模拟输入。",
   "canvas_px": [
     1387,
     1391
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/rIpqeAg2UM56fvSizaTUQg",
     "article_title": "Nature 复现| 带双线误差线的分类散点图",
@@ -92,5 +96,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "上边际直方/密度、主图双向误差线与右侧渐阶。",
+  "reconstruction_notes": ""
 }

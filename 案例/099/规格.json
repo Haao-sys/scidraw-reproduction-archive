@@ -3,8 +3,8 @@
   "section": "map",
   "title": "世界地图3",
   "category": "样本地理分布图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 使用提供经纬度与边界线，不含在线地图底图。",
+  "preview_level": "逐图校正",
+  "layout": "白色世界底图、局部蓝色行政分区和地理气泡。 样图使用模拟输入。",
   "canvas_px": [
     800,
     444
@@ -27,7 +27,7 @@
       "y"
     ]
   },
-  "local_implementation": "共用代码/registry.py",
+  "local_implementation": "共用代码/对照结构.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/mvTk5wcc_N7l5l4kHm3G0w",
     "article_title": "顶刊复现 | 样本地理分布图",
@@ -159,5 +159,10 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "白色世界底图、局部蓝色行政分区和地理气泡。",
+  "reconstruction_notes": "使用 Natural Earth 底图和模拟分区填色。",
+  "optional_auxiliary": [
+    "boundaries"
+  ]
 }

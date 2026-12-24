@@ -3,8 +3,8 @@
   "section": "scatter-bubble",
   "title": "分组散点图+线性/对数拟合",
   "category": "散点/气泡图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "三列两行拟合，按菌组和观察指标分面。 样图使用模拟输入。",
   "canvas_px": [
     800,
     449
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/EDjgOE62QrZBx0B06wxObA",
     "article_title": "Nature 复现 | 分组散点+线性/对数拟合线",
@@ -74,5 +78,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "三列两行拟合，按菌组和观察指标分面。",
+  "reconstruction_notes": ""
 }

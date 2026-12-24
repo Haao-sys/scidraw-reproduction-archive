@@ -3,8 +3,8 @@
   "section": "violin-box",
   "title": "配对箱线图",
   "category": "小提琴/箱线图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "四组配对箱线，虚线连接、配对点与小图例。 样图使用模拟输入。",
   "canvas_px": [
     640,
     800
@@ -20,7 +20,7 @@
     "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/82Pmi41CjpUtQrm5Rvzezw",
     "article_title": "Nature 复现 | 高级配对箱线图",
@@ -88,5 +88,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "四组配对箱线，虚线连接、配对点与小图例。",
+  "reconstruction_notes": ""
 }

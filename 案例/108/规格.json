@@ -3,8 +3,8 @@
   "section": "base-bar",
   "title": "柱形图+方差分析+Tukey's Test",
   "category": "柱形图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 绘出均值、样本离散度和原始点；检验需另行计算。",
+  "preview_level": "逐图校正",
+  "layout": "三组空心柱、带描点和顶部统计位置。 样图使用模拟输入。",
   "canvas_px": [
     600,
     800
@@ -20,7 +20,7 @@
     "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/mJVug47j9AtoThD1TiQcVg",
     "article_title": "深度复刻 | Nature 经典柱形图",
@@ -75,5 +75,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "三组空心柱、带描点和顶部统计位置。",
+  "reconstruction_notes": "显示模拟观测值、均值和误差。原图显著性来自作者的数据与检验结果。"
 }

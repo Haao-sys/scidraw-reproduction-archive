@@ -31,7 +31,7 @@ def html(title, description, prefix, content, script=None):
 <nav aria-label="主导航"><a href="{prefix}index.html#catalog">案例目录</a><a href="{REPO}">GitHub</a></nav>
 </div></header>
 <main id="main" class="frame">{content}</main>
-<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="{ORIGINAL}">SciDraw 原站</a><a href="{FORK}">上游归档副本</a></nav></footer>
+<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="{ORIGINAL}">SciDraw 原站</a><a href="{FORK}">上游归档副本</a><a href="{prefix}calibration.tsv">逐图校正清单</a></nav></footer>
 </body>
 </html>
 """
@@ -50,7 +50,7 @@ def preview_status(case):
         return "原图版式校准"
     if case["preview_level"] == "专用版式":
         return "专用模拟重绘"
-    return "通用图型示例"
+    return "逐图校正"
 
 
 def card(d):
@@ -151,6 +151,8 @@ def detail(d):
     path = d["local_implementation"]
     status = preview_status(d)
     reference = esc(d["image_url"])
+    note = d.get("reconstruction_notes","")
+    residual = f"<p>{esc(note)}</p>" if note else ""
     fields = field_line("主表", d["input_columns"])
     fields += "".join(field_line(name, cols) for name,cols in d["auxiliary"].items())
     palette = re.findall(r"#[0-9A-Fa-f]{8}(?![0-9A-Fa-f])|#[0-9A-Fa-f]{6}(?![0-9A-Fa-f])",d["colors"])
@@ -162,7 +164,7 @@ def detail(d):
 <img src="../../samples/{key}.png" width="{w}" height="{h}" alt="{esc(caption+'的本地模拟样图')}" fetchpriority="high">
 <figcaption><span>本站模拟样图 · {w} × {h} px</span><nav><a href="{reference}" target="_blank" rel="noopener noreferrer">打开原图 ↗</a><a href="../../samples/{key}.png">PNG</a><a href="../../samples/{key}.pdf">PDF</a></nav></figcaption>
 </figure><aside class="case-aside" aria-label="案例规格">
-<h2>本地复现</h2><p>{esc(d['layout'])}</p>
+<h2>本地复现</h2><p>{esc(d['layout'])}</p>{residual}
 <nav><a href="{github(f'案例/{key}/复现.py')}">运行入口 ↗</a><a href="{github(path)}">绘图实现 ↗</a></nav>
 <h3>数据字段</h3><dl class="fields">{fields}</dl>{colors}
 </aside></div>

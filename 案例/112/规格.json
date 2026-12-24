@@ -3,8 +3,8 @@
   "section": "base-bar",
   "title": "分组-柱形图+方差分析+Dunnett",
   "category": "柱形图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 绘出均值、样本离散度和原始点；检验需另行计算。",
+  "preview_level": "逐图校正",
+  "layout": "多类别四剂量，小柱带误差/标注空间。 样图使用模拟输入。",
   "canvas_px": [
     800,
     488
@@ -20,7 +20,7 @@
     "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/tV64PBExIW8E_pSXzaG2EA",
     "article_title": "Nature 复现 | 分组柱状图：方差分析(ANOVA)+事后多重比较(post-hoc comparison)",
@@ -97,5 +97,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "多类别四剂量，小柱带误差/标注空间。",
+  "reconstruction_notes": ""
 }

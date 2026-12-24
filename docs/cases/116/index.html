@@ -15,13 +15,13 @@
 <nav aria-label="主导航"><a href="../../index.html#catalog">案例目录</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">GitHub</a></nav>
 </div></header>
 <main id="main" class="frame"><div class="crumb"><a href="../../index.html#catalog">案例目录</a> / 柱形图 / <span class="number">116</span></div>
-<header class="case-head"><p><span class="number">116</span> 柱形图 / 通用图型示例</p><h1>堆积点图 + 内嵌饼图</h1></header>
+<header class="case-head"><p><span class="number">116</span> 柱形图 / 逐图校正</p><h1>堆积点图 + 内嵌饼图</h1></header>
 <div class="case-layout"><figure class="case-figure">
 <img src="../../samples/116.png" width="800" height="742" alt="堆积点图 + 内嵌饼图的本地模拟样图" fetchpriority="high">
 <figcaption><span>本站模拟样图 · 800 × 742 px</span><nav><a href="https://scidraw.msttnote.cn/figure/stacked_dot_plot_with_pie.png" target="_blank" rel="noopener noreferrer">打开原图 ↗</a><a href="../../samples/116.png">PNG</a><a href="../../samples/116.pdf">PDF</a></nav></figcaption>
 </figure><aside class="case-aside" aria-label="案例规格">
-<h2>本地复现</h2><p>样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。</p>
-<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/116/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/compound.py">绘图实现 ↗</a></nav>
+<h2>本地复现</h2><p>左底至右递增的堆积点，顶部内嵌汇总饼。 样图使用模拟输入。</p>
+<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/116/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/%E5%AF%B9%E7%85%A7%E7%BB%84%E6%88%90.py">绘图实现 ↗</a></nav>
 <h3>数据字段</h3><dl class="fields"><div class="field-line"><dt>主表</dt><dd><code>sample</code> <code>category</code> <code>value</code> <code>group</code> <code>facet</code></dd></div></dl><h3>原站配色</h3><div class="swatches"><span style="--swatch:#C8102E"><i aria-hidden="true"></i>#C8102E</span><span style="--swatch:#E6B794"><i aria-hidden="true"></i>#E6B794</span></div>
 </aside></div>
 <section class="detail-block" id="tutorial"><h2>原图与教程</h2><nav class="source-links"><a href="https://scidraw.msttnote.cn/figure/stacked_dot_plot_with_pie.png">SciDraw 原图 ↗</a><a href="https://mp.weixin.qq.com/s/4ambuuw1fI07X0PoipIGsA">公众号教程 ↗</a><a href="https://github.com/Haao-sys/scidraw-gallery">完整代码归档 ↗</a></nav><p>下方为上游教程代码。本站的 PNG 和 PDF 由本地 Python 例程生成。</p><details class="source-code" id="source-code">
@@ -34,6 +34,6 @@
 <pre class="terminal"><code>python -m pip install -r requirements.txt
 python 复现.py 116
 python 复现.py 116 --export-inputs 示例输入/116</code></pre><a href="https://github.com/Haao-sys/scidraw-reproduction-archive#本地运行">替换输入表 ↗</a></section></main>
-<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a></nav></footer>
+<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a><a href="../../calibration.tsv">逐图校正清单</a></nav></footer>
 </body>
 </html>

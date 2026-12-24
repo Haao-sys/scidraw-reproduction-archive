@@ -3,8 +3,8 @@
   "section": "exp-heatmap",
   "title": "添加显著性星号的热图-分面",
   "category": "基因/蛋白表达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 支持格内标记；多个独立矩阵可分别导出。",
+  "preview_level": "逐图校正",
+  "layout": "纵向差异热图，上部与下部以独立边框分块。 样图使用模拟输入。",
   "canvas_px": [
     400,
     800
@@ -19,7 +19,7 @@
     "mark"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/McDhZRHN4YzB8T5xvV-eKQ",
     "article_title": "Nature复现 | 添加显著性星号标记的热图",
@@ -65,5 +65,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "纵向差异热图，上部与下部以独立边框分块。",
+  "reconstruction_notes": ""
 }

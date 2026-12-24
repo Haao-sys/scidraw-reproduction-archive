@@ -3,8 +3,8 @@
   "section": "scatter-bubble",
   "title": "分组气泡图",
   "category": "散点/气泡图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "阶梯状矩阵气泡，抑制基序编号和右面积键。 样图使用模拟输入。",
   "canvas_px": [
     800,
     719
@@ -13,13 +13,14 @@
   "colors": "#73943c #5fb946 #75c492 #A8862E #F3D458 #00679A #4890CD #B3C5E4 #5F4A9E #9F90C4 #07733A #E71F8E #8B288E #C680B6 #7A1131 #D21F27 #F37A37 #8D55A1",
   "template": "scatter",
   "input_columns": [
-    "x",
-    "y",
-    "group",
-    "size"
+    "module",
+    "feature",
+    "column",
+    "fraction",
+    "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/qgYSXPXKQgWxvAV9JGCp2A",
     "article_title": "为什么你的图总是显得“土气”，而顶刊的图却看起来那么“高级”？",
@@ -96,5 +97,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "阶梯状矩阵气泡，抑制基序编号和右面积键。",
+  "reconstruction_notes": ""
 }

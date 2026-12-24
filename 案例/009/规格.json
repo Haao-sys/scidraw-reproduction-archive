@@ -3,8 +3,8 @@
   "section": "raincloud-diff",
   "title": "差异云雨图+分位数(gghalves包)",
   "category": "云雨图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 使用原始观测的半小提琴和箱线，差值与分位数需先由使用者给出。",
+  "preview_level": "逐图校正",
+  "layout": "与横轴对齐的两行半密度，逐组分位数小线与右侧键。 样图使用模拟输入。",
   "canvas_px": [
     800,
     387
@@ -20,7 +20,7 @@
     "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/registry.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/CvT5LpM4d92sGxOImMgaYw",
     "article_title": "Nature 复现 | 差异云雨图",
@@ -116,5 +116,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "与横轴对齐的两行半密度，逐组分位数小线与右侧键。",
+  "reconstruction_notes": ""
 }

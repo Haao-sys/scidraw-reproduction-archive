@@ -3,8 +3,8 @@
   "section": "smooth-line",
   "title": "拟合趋势线+配对数据",
   "category": "平滑曲线图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 曲线或点；配对个体轨迹可按 sample 字段拆分。",
+  "preview_level": "逐图校正",
+  "layout": "对向平滑点线，右侧边际密度及浅区间。 样图使用模拟输入。",
   "canvas_px": [
     800,
     550
@@ -21,7 +21,7 @@
     "facet"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/1gINDSVRDbki20IhG6VGxw",
     "article_title": "Nature 复现 | 两个条件下的配对散点图",
@@ -76,5 +76,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "对向平滑点线，右侧边际密度及浅区间。",
+  "reconstruction_notes": ""
 }

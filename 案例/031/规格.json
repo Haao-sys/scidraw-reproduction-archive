@@ -3,8 +3,8 @@
   "section": "correlation-matrix",
   "title": "一维变量+核密度(Python版)-彩虹色",
   "category": "相关性图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "下三角密度等高面，上三角彩虹正相关块，对角特征名。 样图使用模拟输入。",
   "canvas_px": [
     800,
     674
@@ -13,13 +13,16 @@
   "colors": "",
   "template": "correlation-matrix",
   "input_columns": [
-    "x",
-    "y",
-    "size",
-    "w"
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/PrtTG-kW2L9FjIdTFyLiBw",
     "article_title": "Python版 | 如何用一张图看透多变量间的“爱恨情仇”？",
@@ -74,5 +77,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "下三角密度等高面，上三角彩虹正相关块，对角特征名。",
+  "reconstruction_notes": ""
 }

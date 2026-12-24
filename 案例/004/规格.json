@@ -193,5 +193,7 @@
   "reference_layout_checked": true,
   "tutorial_input_files": [
     "data_4.xlsx"
-  ]
+  ],
+  "reference_review": "三幅八轴雷达，青灰双色外圈。",
+  "reconstruction_notes": ""
 }

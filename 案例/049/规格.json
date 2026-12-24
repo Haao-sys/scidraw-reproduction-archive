@@ -3,8 +3,8 @@
   "section": "exp-diff",
   "title": "火山图+GSEA_MSigDB富集得分",
   "category": "基因/蛋白表达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "主图双区域着色，底部另列两行命中刻线。 样图使用模拟输入。",
   "canvas_px": [
     800,
     640
@@ -27,7 +27,7 @@
       "metric"
     ]
   },
-  "local_implementation": "共用代码/compound.py",
+  "local_implementation": "共用代码/对照统计.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/kihdXkAsiznY5ibzRq8VpQ",
     "article_title": "如何把普通的火山图，做成顶刊里的样子？",
@@ -82,5 +82,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "主图双区域着色，底部另列两行命中刻线。",
+  "reconstruction_notes": ""
 }

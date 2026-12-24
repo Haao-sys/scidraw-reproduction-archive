@@ -191,5 +191,7 @@
   "reference_layout_checked": true,
   "tutorial_input_files": [
     "data_1.csv"
-  ]
+  ],
+  "reference_review": "单幅双层五轴多边形，内外数值与右下图例。",
+  "reconstruction_notes": ""
 }

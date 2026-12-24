@@ -3,8 +3,8 @@
   "section": "radar-diff",
   "title": "圆形雷达图+差值比较（黄点）",
   "category": "雷达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 雷达布局，其差值高亮未单列。",
+  "preview_level": "逐图校正",
+  "layout": "多轴折线闭环，紫红和黄点，图例在右。 样图使用模拟输入。",
   "canvas_px": [
     800,
     800
@@ -15,11 +15,10 @@
   "input_columns": [
     "axis",
     "group",
-    "value",
-    "facet"
+    "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照结构.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/GWJqUZJScfDEqgkJtmQXuQ",
     "article_title": "顶刊复现 | 差异雷达图",
@@ -114,5 +113,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "多轴折线闭环，紫红和黄点，图例在右。",
+  "reconstruction_notes": ""
 }

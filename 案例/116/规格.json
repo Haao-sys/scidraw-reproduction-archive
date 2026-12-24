@@ -3,8 +3,8 @@
   "section": "stacked-bar",
   "title": "堆积点图 + 内嵌饼图",
   "category": "柱形图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "左底至右递增的堆积点，顶部内嵌汇总饼。 样图使用模拟输入。",
   "canvas_px": [
     800,
     742
@@ -20,7 +20,7 @@
     "facet"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/compound.py",
+  "local_implementation": "共用代码/对照组成.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/4ambuuw1fI07X0PoipIGsA",
     "article_title": "Nature 复现 | 堆积点图 + 内嵌饼图",
@@ -84,5 +84,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "左底至右递增的堆积点，顶部内嵌汇总饼。",
+  "reconstruction_notes": ""
 }

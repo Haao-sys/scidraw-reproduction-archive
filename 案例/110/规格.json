@@ -3,8 +3,8 @@
   "section": "base-bar",
   "title": "分组-柱形图+方差分析+Tukey HSD（Python版）",
   "category": "柱形图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 绘出均值、样本离散度和原始点；检验需另行计算。",
+  "preview_level": "逐图校正",
+  "layout": "五组均值柱和观测点，柱为浅实色。 样图使用模拟输入。",
   "canvas_px": [
     800,
     613
@@ -20,7 +20,7 @@
     "value"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/sLD_pYGzzKsF6ms1LjFZmA",
     "article_title": "如何把普通的柱形图，做成顶刊里的样子",
@@ -66,5 +66,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "五组均值柱和观测点，柱为浅实色。",
+  "reconstruction_notes": "显示模拟观测值、均值和误差。原图显著性来自作者的数据与检验结果。"
 }

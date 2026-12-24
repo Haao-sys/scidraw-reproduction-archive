@@ -127,5 +127,7 @@
   "reference_layout_checked": true,
   "tutorial_input_files": [
     "data_facet2.xlsx"
-  ]
+  ],
+  "reference_review": "一行九组，显著性在横轴，效应量在纵轴。",
+  "reconstruction_notes": ""
 }

@@ -3,8 +3,8 @@
   "section": "other-plot",
   "title": "表格形式的热图",
   "category": "其他未分类图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "多列分段定性色阶表格，保留单元格数字和分组条。 样图使用模拟输入。",
   "canvas_px": [
     800,
     707
@@ -19,7 +19,7 @@
     "mark"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/0lwFmwrD7e5Pu8_fCUGv9Q",
     "article_title": "论文中的表多表大，怎么展示才好？",
@@ -101,5 +101,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "多列分段定性色阶表格，保留单元格数字和分组条。",
+  "reconstruction_notes": ""
 }

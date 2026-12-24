@@ -3,8 +3,8 @@
   "section": "correlation-heatmap",
   "title": "一维变量(corrplot包)",
   "category": "相关性图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "下三角相关矩阵，边缘分类、顶部小图和横向颜色标尺。 样图使用模拟输入。",
   "canvas_px": [
     800,
     729
@@ -13,13 +13,13 @@
   "colors": "#66009b #00DEFC #FF9933 #00089D",
   "template": "correlation-heatmap",
   "input_columns": [
-    "x",
-    "y",
-    "size",
-    "w"
+    "row",
+    "column",
+    "value",
+    "mark"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/yPGgFO8Y050w5itmkcpvoQ",
     "article_title": "顶刊复现 | 一维/二维/多维变量间的相关性热图",
@@ -134,5 +134,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "下三角相关矩阵，边缘分类、顶部小图和横向颜色标尺。",
+  "reconstruction_notes": ""
 }

@@ -3,8 +3,8 @@
   "section": "tree",
   "title": "系统发育树+背景高亮+分支点+热图",
   "category": "系统发育树",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 树与注释对齐；指定分支的高亮可用先导出的各分支视图。",
+  "preview_level": "逐图校正",
+  "layout": "较稀环树，彩色扇形底和节点、外圈一层热轨。 样图使用模拟输入。",
   "canvas_px": [
     800,
     640
@@ -20,13 +20,13 @@
   "auxiliary": {
     "tips": [
       "tip",
-      "Set 1",
-      "Set 2",
-      "Set 3",
+      "Track 1",
+      "Track 2",
+      "Track 3",
       "bar"
     ]
   },
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/逐图绘制.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/cRhAFPWWalGdtNhRMKDHJg",
     "article_title": "顶刊复现 | 系统发育树+外圈热图/条形图",
@@ -250,5 +250,7 @@
     ],
     "variant_note": "",
     "images_in_article": 4
-  }
+  },
+  "reference_review": "较稀环树，彩色扇形底和节点、外圈一层热轨。",
+  "reconstruction_notes": ""
 }

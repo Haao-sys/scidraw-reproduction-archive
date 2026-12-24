@@ -192,5 +192,7 @@
   "reference_layout_checked": true,
   "tutorial_input_files": [
     "data_3.xlsx"
-  ]
+  ],
+  "reference_review": "五个圆形分面横排，彩色分面条和右侧键。",
+  "reconstruction_notes": ""
 }

@@ -3,8 +3,8 @@
   "section": "logFC-FC",
   "title": "logFC-FC-象限1",
   "category": "基因/蛋白表达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "双效应坐标，四周阈值、斜带以及多层级效应色。 样图使用模拟输入。",
   "canvas_px": [
     800,
     514
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/1Mv-fsKQnkrbi-YL4-yOMQ",
     "article_title": "Nature 复现 | log2FC-FC 散点+象限图",
@@ -96,5 +100,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "双效应坐标，四周阈值、斜带以及多层级效应色。",
+  "reconstruction_notes": ""
 }

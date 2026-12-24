@@ -3,8 +3,8 @@
   "section": "time",
   "title": "时序图3：分组-分面+误差棒",
   "category": "时间序列图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 使用已计算的区间作为误差棒。",
+  "preview_level": "逐图校正",
+  "layout": "三面板横排，两组灰橙轨迹与误差带。 样图使用模拟输入。",
   "canvas_px": [
     800,
     292
@@ -21,7 +21,7 @@
     "facet"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/mAOgsMJJJnHVHHMteS5O_A",
     "article_title": "Nature 复现 | 绝美时间序列图",
@@ -152,5 +152,7 @@
     ],
     "variant_note": "",
     "images_in_article": 4
-  }
+  },
+  "reference_review": "三面板横排，两组灰橙轨迹与误差带。",
+  "reconstruction_notes": ""
 }

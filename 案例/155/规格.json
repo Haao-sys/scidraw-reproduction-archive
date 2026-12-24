@@ -3,8 +3,8 @@
   "section": "smooth-line",
   "title": "定制化的平滑曲线",
   "category": "平滑曲线图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "两组谱线，双峰、浅色测点和波长横轴。 样图使用模拟输入。",
   "canvas_px": [
     711,
     800
@@ -21,7 +21,7 @@
     "facet"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/KA6UW4q-BzmnIdpqvoI5lQ",
     "article_title": "Nature 复现 | 散点图+平滑曲线（3种方法）",
@@ -107,5 +107,7 @@
     ],
     "variant_note": "",
     "images_in_article": 3
-  }
+  },
+  "reference_review": "两组谱线，双峰、浅色测点和波长横轴。",
+  "reconstruction_notes": ""
 }

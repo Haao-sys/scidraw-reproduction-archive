@@ -3,8 +3,8 @@
   "section": "correlation-heatmap",
   "title": "位点饱和突变能量热图",
   "category": "相关性图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "位点与替换字母矩阵，热图平滑，上方横色标及叠加均值线。 样图使用模拟输入。",
   "canvas_px": [
     800,
     400
@@ -19,7 +19,7 @@
     "mark"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/tUMyotJO99TeRRJFYbzG6g",
     "article_title": "Science 复现 | 位点饱和突变能量热图",
@@ -83,5 +83,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "位点与替换字母矩阵，热图平滑，上方横色标及叠加均值线。",
+  "reconstruction_notes": ""
 }

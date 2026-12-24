@@ -3,8 +3,8 @@
   "section": "correlation-heatmap",
   "title": "一维变量(corrplot包)+柱形图",
   "category": "相关性图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 相关矩阵，柱形注释可另搭配。",
+  "preview_level": "逐图校正",
+  "layout": "下三角相关矩阵，右侧水平条形轨道，左侧键。 样图使用模拟输入。",
   "canvas_px": [
     800,
     476
@@ -13,13 +13,13 @@
   "colors": "#000000 #A69900 #8F1D00 #056258 #6A478F",
   "template": "correlation-heatmap",
   "input_columns": [
-    "x",
-    "y",
-    "size",
-    "w"
+    "row",
+    "column",
+    "value",
+    "mark"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/SmmaxcZTpNbV5E3L2yAzzA",
     "article_title": "Nature 复现 | 被导师夸的相关性热图",
@@ -83,5 +83,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "下三角相关矩阵，右侧水平条形轨道，左侧键。",
+  "reconstruction_notes": ""
 }

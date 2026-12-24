@@ -126,5 +126,7 @@
   "reference_layout_checked": true,
   "tutorial_input_files": [
     "data_facet3.xlsx"
-  ]
+  ],
+  "reference_review": "八个横向比较，中央比较标签色轨。",
+  "reconstruction_notes": ""
 }

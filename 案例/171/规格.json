@@ -3,8 +3,8 @@
   "section": "other-plot",
   "title": "分面-散点饼图",
   "category": "其他未分类图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "上下两分面网格，在各行列坐标见成分散点饼。 样图使用模拟输入。",
   "canvas_px": [
     800,
     305
@@ -13,15 +13,17 @@
   "colors": "#3ccc3e #e39541 #ed4ba2 #3c3be0 #868686",
   "template": "spatial-pie",
   "input_columns": [
-    "site",
-    "x",
-    "y",
-    "category",
+    "module",
+    "feature",
+    "column",
+    "fraction",
     "value",
-    "facet"
+    "part_1",
+    "part_2",
+    "part_3"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/tU4NvjPzjzDxUxHjuSAW6Q",
     "article_title": "Nature 复现 | 分面散点饼图全网最详细教程（附代码，文末有福利）",
@@ -67,5 +69,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "上下两分面网格，在各行列坐标见成分散点饼。",
+  "reconstruction_notes": ""
 }

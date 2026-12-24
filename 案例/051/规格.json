@@ -3,8 +3,8 @@
   "section": "exp-diff",
   "title": "垂直线火山图",
   "category": "基因/蛋白表达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "经典双竖阈值，紫灰散点、描边与少数基因标注。 样图使用模拟输入。",
   "canvas_px": [
     800,
     666
@@ -20,7 +20,7 @@
     "label"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照统计.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/mDUBhuWkYBN8XwPxJozEhw",
     "article_title": "顶刊复现 | 双曲线火山图",
@@ -96,5 +96,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "经典双竖阈值，紫灰散点、描边与少数基因标注。",
+  "reconstruction_notes": ""
 }

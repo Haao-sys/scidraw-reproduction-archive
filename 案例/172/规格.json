@@ -3,8 +3,8 @@
   "section": "other-plot",
   "title": "模型参数恢复验证图",
   "category": "其他未分类图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "三行四列小图，上密度下点区间并按列着色。 样图使用模拟输入。",
   "canvas_px": [
     800,
     342
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/4JTm5XooEv8B4CdQ2lqsGg",
     "article_title": "一张宝藏图，展示模型的准确性和可靠性",
@@ -56,5 +60,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "三行四列小图，上密度下点区间并按列着色。",
+  "reconstruction_notes": ""
 }

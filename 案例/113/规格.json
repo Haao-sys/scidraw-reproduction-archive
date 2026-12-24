@@ -3,8 +3,8 @@
   "section": "stacked-bar",
   "title": "分组-堆积柱形图",
   "category": "柱形图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "按时间做组别堆积柱，虚线分区，右侧分类键。 样图使用模拟输入。",
   "canvas_px": [
     800,
     376
@@ -20,7 +20,7 @@
     "facet"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照组成.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/sAUdbGpTR4TvReQu-a1DkA",
     "article_title": "Nature 复现 | 分面堆积柱形图+误差线+显著性",
@@ -116,5 +116,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "按时间做组别堆积柱，虚线分区，右侧分类键。",
+  "reconstruction_notes": ""
 }

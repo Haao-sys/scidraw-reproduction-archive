@@ -3,8 +3,8 @@
   "section": "ridge",
   "title": "分面-山脊图+垂直刻度",
   "category": "山脊/峰峦图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 分面山脊图；特殊刻度可以随后用 Matplotlib 调整。",
+  "preview_level": "逐图校正",
+  "layout": "两列上下两段的山脊，竖中位参考。 样图使用模拟输入。",
   "canvas_px": [
     800,
     761
@@ -14,13 +14,11 @@
   "template": "ridge",
   "input_columns": [
     "group",
-    "pair",
-    "facet",
-    "feature",
-    "value"
+    "value",
+    "facet"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/mrJxSycWi9Gv3vmAddK0Jw",
     "article_title": "Nature 复现 | 分面山脊图 + 垂直刻度",
@@ -75,5 +73,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "两列上下两段的山脊，竖中位参考。",
+  "reconstruction_notes": ""
 }

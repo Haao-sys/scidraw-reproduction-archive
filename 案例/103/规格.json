@@ -30,5 +30,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 0
-  }
+  },
+  "reference_review": "双层三维图，四组，独立投影角度。",
+  "reconstruction_notes": "使用模拟网格和示意边界。"
 }

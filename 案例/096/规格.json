@@ -3,8 +3,8 @@
   "section": "time",
   "title": "时序图4：重复测量方差分析+事后检验",
   "category": "时间序列图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 展现已有区间；重复测量检验由分析步骤提供。",
+  "preview_level": "逐图校正",
+  "layout": "黄黑两组误差线，左右阶段灰蓝底色。 样图使用模拟输入。",
   "canvas_px": [
     800,
     533
@@ -21,7 +21,7 @@
     "facet"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照分布.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/mAOgsMJJJnHVHHMteS5O_A",
     "article_title": "Nature 复现 | 绝美时间序列图",
@@ -153,5 +153,7 @@
     ],
     "variant_note": "",
     "images_in_article": 4
-  }
+  },
+  "reference_review": "黄黑两组误差线，左右阶段灰蓝底色。",
+  "reconstruction_notes": ""
 }

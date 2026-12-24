@@ -3,8 +3,8 @@
   "section": "exp-heatmap",
   "title": "基础热图-对称风格",
   "category": "基因/蛋白表达图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "黑背景对称双三角，左红橙右蓝紫，白色对角。 样图使用模拟输入。",
   "canvas_px": [
     800,
     676
@@ -19,7 +19,7 @@
     "mark"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/7vEXy51vXTHczgRcNg6o7g",
     "article_title": "Cell 复现 | 高手用基础函数也能玩出花",
@@ -124,5 +124,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "黑背景对称双三角，左红橙右蓝紫，白色对角。",
+  "reconstruction_notes": ""
 }

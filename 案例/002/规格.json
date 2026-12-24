@@ -192,5 +192,7 @@
   "reference_layout_checked": true,
   "tutorial_input_files": [
     "data_2.csv"
-  ]
+  ],
+  "reference_review": "十个六轴雷达分面，四列排列，逐图着色。",
+  "reconstruction_notes": ""
 }

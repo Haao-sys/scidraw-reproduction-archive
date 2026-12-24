@@ -3,8 +3,8 @@
   "section": "cytoscape",
   "title": "火山图+EnrichmentMap-GSEA",
   "category": "网络关系图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "左竖火山，右紫黑富集关系与边际色条。 样图使用模拟输入。",
   "canvas_px": [
     799,
     302
@@ -19,14 +19,12 @@
   ],
   "auxiliary": {
     "genes": [
-      "panel",
       "effect",
-      "p",
       "q",
-      "label"
+      "p"
     ]
   },
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/对照结构.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/WaDaKwnXgHvdVwn09AuHAA",
     "article_title": "让我看看谁还不会用GSEA的富集结果做网络图？",
@@ -72,5 +70,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "左竖火山，右紫黑富集关系与边际色条。",
+  "reconstruction_notes": ""
 }

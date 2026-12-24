@@ -3,8 +3,8 @@
   "section": "correlation-heatmap",
   "title": "一维变量(ComplexHeatmap包)+上/下三角为2个分组（不同配色）",
   "category": "相关性图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 上下三角分别读取数据，共用一套色阶。",
+  "preview_level": "逐图校正",
+  "layout": "上/下三角不同发散配色，圆点编码、矩阵格线和两个色标。 样图使用模拟输入。",
   "canvas_px": [
     735,
     800
@@ -15,16 +15,18 @@
   "input_columns": [
     "row",
     "column",
-    "value"
+    "value",
+    "mark"
   ],
   "auxiliary": {
     "second": [
       "row",
       "column",
-      "value"
+      "value",
+      "mark"
     ]
   },
-  "local_implementation": "共用代码/comparisons.py",
+  "local_implementation": "共用代码/对照矩阵.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/KVctDUes-A30fYwss8r1jQ",
     "article_title": "Cell 复现 | 上/下三角相关性双热图",
@@ -91,5 +93,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "上/下三角不同发散配色，圆点编码、矩阵格线和两个色标。",
+  "reconstruction_notes": ""
 }

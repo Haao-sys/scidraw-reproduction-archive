@@ -15,13 +15,13 @@
 <nav aria-label="主导航"><a href="../../index.html#catalog">案例目录</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive">GitHub</a></nav>
 </div></header>
 <main id="main" class="frame"><div class="crumb"><a href="../../index.html#catalog">案例目录</a> / 样本地理分布图 / <span class="number">099</span></div>
-<header class="case-head"><p><span class="number">099</span> 样本地理分布图 / 通用图型示例</p><h1>世界地图3</h1></header>
+<header class="case-head"><p><span class="number">099</span> 样本地理分布图 / 逐图校正</p><h1>世界地图3</h1></header>
 <div class="case-layout"><figure class="case-figure">
 <img src="../../samples/099.png" width="800" height="444" alt="世界地图3的本地模拟样图" fetchpriority="high">
 <figcaption><span>本站模拟样图 · 800 × 444 px</span><nav><a href="https://scidraw.msttnote.cn/figure/sampling_map_scatterpie_v3.png" target="_blank" rel="noopener noreferrer">打开原图 ↗</a><a href="../../samples/099.png">PNG</a><a href="../../samples/099.pdf">PDF</a></nav></figcaption>
 </figure><aside class="case-aside" aria-label="案例规格">
-<h2>本地复现</h2><p>样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 使用提供经纬度与边界线，不含在线地图底图。</p>
-<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/099/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/registry.py">绘图实现 ↗</a></nav>
+<h2>本地复现</h2><p>白色世界底图、局部蓝色行政分区和地理气泡。 样图使用模拟输入。</p><p>使用 Natural Earth 底图和模拟分区填色。</p>
+<nav><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E6%A1%88%E4%BE%8B/099/%E5%A4%8D%E7%8E%B0.py">运行入口 ↗</a><a href="https://github.com/Haao-sys/scidraw-reproduction-archive/blob/main/%E5%85%B1%E7%94%A8%E4%BB%A3%E7%A0%81/%E5%AF%B9%E7%85%A7%E7%BB%93%E6%9E%84.py">绘图实现 ↗</a></nav>
 <h3>数据字段</h3><dl class="fields"><div class="field-line"><dt>主表</dt><dd><code>site</code> <code>x</code> <code>y</code> <code>category</code> <code>value</code> <code>facet</code></dd></div><div class="field-line"><dt>boundaries</dt><dd><code>segment</code> <code>x</code> <code>y</code></dd></div></dl><h3>原站配色</h3><div class="swatches"><span style="--swatch:#f6c45f"><i aria-hidden="true"></i>#f6c45f</span><span style="--swatch:#66c9b4"><i aria-hidden="true"></i>#66c9b4</span><span style="--swatch:#5188af"><i aria-hidden="true"></i>#5188af</span></div>
 </aside></div>
 <section class="detail-block" id="tutorial"><h2>原图与教程</h2><nav class="source-links"><a href="https://scidraw.msttnote.cn/figure/sampling_map_scatterpie_v3.png">SciDraw 原图 ↗</a><a href="https://mp.weixin.qq.com/s/mvTk5wcc_N7l5l4kHm3G0w">公众号教程 ↗</a><a href="https://github.com/Haao-sys/scidraw-gallery">完整代码归档 ↗</a></nav><p>下方为上游教程代码。本站的 PNG 和 PDF 由本地 Python 例程生成。</p><p>本教程关联 3 张图。已定位的区段在代码列表中标记为对应本图。</p><details class="source-code" id="source-code">
@@ -34,6 +34,6 @@
 <pre class="terminal"><code>python -m pip install -r requirements.txt
 python 复现.py 099
 python 复现.py 099 --export-inputs 示例输入/099</code></pre><a href="https://github.com/Haao-sys/scidraw-reproduction-archive#本地运行">替换输入表 ↗</a></section></main>
-<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a></nav></footer>
+<footer class="frame footer"><span>图表来源与教程版权归 MsTt 笔记及原作者所有。</span><nav aria-label="资料来源"><a href="https://scidraw.msttnote.cn/">SciDraw 原站</a><a href="https://github.com/Haao-sys/scidraw-gallery">上游归档副本</a><a href="../../calibration.tsv">逐图校正清单</a></nav></footer>
 </body>
 </html>

@@ -3,8 +3,8 @@
   "section": "scatter-bubble",
   "title": "散点图+拟合曲线+均值+双向误差线",
   "category": "散点/气泡图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 支持给定 x/y 误差与可选拟合；主函数不估计双向误差。",
+  "preview_level": "逐图校正",
+  "layout": "按尺寸彩色点、水平垂直误差线与黑色拟合。 样图使用模拟输入。",
   "canvas_px": [
     800,
     685
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/g9SKePDDacxj-VFMo4T38g",
     "article_title": "如何把普通的散点图，做成顶刊里的样子？",
@@ -83,5 +87,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "按尺寸彩色点、水平垂直误差线与黑色拟合。",
+  "reconstruction_notes": ""
 }

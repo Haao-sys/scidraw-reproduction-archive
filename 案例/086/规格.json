@@ -3,8 +3,8 @@
   "section": "swimmer-plot",
   "title": "患者泳道图(Python版)",
   "category": "三元图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "蓝色事件点与不同时间点标记，横向长跨度和顶部/右侧图例。 样图使用模拟输入。",
   "canvas_px": [
     800,
     733
@@ -21,7 +21,7 @@
     "ongoing"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/structures.py",
+  "local_implementation": "共用代码/对照结构.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/AjqW9d1oztmewDVt58zoHQ",
     "article_title": "跟着 Nature 学作图 | 泳道图",
@@ -85,5 +85,7 @@
     "variant_blocks": [],
     "variant_note": "",
     "images_in_article": 1
-  }
+  },
+  "reference_review": "蓝色事件点与不同时间点标记，横向长跨度和顶部/右侧图例。",
+  "reconstruction_notes": "已实现事件标记和状态列。原论文事件种类、发生时间需原数据。"
 }

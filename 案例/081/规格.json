@@ -3,8 +3,8 @@
   "section": "ternary",
   "title": "三元图(CD4 T 细胞状态)",
   "category": "三元图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "颜色连续年龄标尺，点集中在较低三角区域。 样图使用模拟输入。",
   "canvas_px": [
     800,
     800
@@ -16,10 +16,12 @@
     "A",
     "B",
     "C",
-    "group"
+    "group",
+    "size",
+    "age"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照结构.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/r8eg8BJffDzg9FCDmbT6Zg",
     "article_title": "从 Cell 到 Nature：5 篇顶刊里的三元图怎么画、怎么看",
@@ -94,5 +96,7 @@
     ],
     "variant_note": "",
     "images_in_article": 5
-  }
+  },
+  "reference_review": "颜色连续年龄标尺，点集中在较低三角区域。",
+  "reconstruction_notes": ""
 }

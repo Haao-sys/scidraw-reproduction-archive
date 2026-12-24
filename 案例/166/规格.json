@@ -3,8 +3,8 @@
   "section": "contour",
   "title": "渐变型：等高线颜色随密度水平渐变",
   "category": "等高线/核密度图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。",
+  "preview_level": "逐图校正",
+  "layout": "斜向黑色等高线，外侧分类点和少量标签。 样图使用模拟输入。",
   "canvas_px": [
     800,
     585
@@ -16,10 +16,14 @@
     "x",
     "y",
     "group",
-    "size"
+    "facet",
+    "size",
+    "label",
+    "xerr",
+    "yerr"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照散点.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/9e0xS2_mVg4DXiAwwgJbiQ",
     "article_title": "Nature 复现 | 等高线图也可以很炫酷！",
@@ -87,5 +91,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "斜向黑色等高线，外侧分类点和少量标签。",
+  "reconstruction_notes": ""
 }

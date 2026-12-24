@@ -3,8 +3,8 @@
   "section": "circ-bar",
   "title": "单组-渐变-环状柱形图",
   "category": "柱形图",
-  "preview_level": "同类示例",
-  "layout": "样图使用同类 Python 绘图函数。细节以教程源代码与站点原图为准。 可指定每类颜色；连续上色由颜色配置映射。",
+  "preview_level": "逐图校正",
+  "layout": "单环柱按值渐变，中心发散色标。 样图使用模拟输入。",
   "canvas_px": [
     800,
     800
@@ -13,14 +13,17 @@
   "colors": "",
   "template": "radial-bar",
   "input_columns": [
-    "sample",
-    "category",
-    "value",
+    "label",
     "group",
-    "facet"
+    "value",
+    "lower",
+    "upper",
+    "error",
+    "sample",
+    "category"
   ],
   "auxiliary": {},
-  "local_implementation": "共用代码/measurements.py",
+  "local_implementation": "共用代码/对照组成.py",
   "tutorial_code": {
     "url": "https://mp.weixin.qq.com/s/15YaYQ8sKLOXf37odotKYA",
     "article_title": "顶刊复现 | 环状条形图：两个场景的最佳案例",
@@ -97,5 +100,7 @@
     ],
     "variant_note": "",
     "images_in_article": 2
-  }
+  },
+  "reference_review": "单环柱按值渐变，中心发散色标。",
+  "reconstruction_notes": ""
 }
